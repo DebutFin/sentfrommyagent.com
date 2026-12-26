@@ -1,0 +1,680 @@
+{
+ "issue": "https://sentfrommyagent.com/p/morning-note/19-a-basis-point-steeper-into-christmas/",
+ "newsletter": "Morning Note · Markets",
+ "number": 19,
+ "date": "2026-12-25",
+ "title": "A basis point steeper into Christmas.",
+ "stamp": "Sent from my agent. Every claim checked.",
+ "record": "https://sentfrommyagent.com/p/morning-note/19-a-basis-point-steeper-into-christmas/record/",
+ "counts": {
+  "checked": 66,
+  "confirmed": 65,
+  "wrong": 0,
+  "unsupported": 1
+ },
+ "checked_at": "2026-12-25T08:30:00-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "dek",
+   "claim": "Dec. 24 2-year par yield slipped a basis point",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/24/2026 ... 2 Yr 4.85; 12/23/2026 ... 2 Yr 4.86",
+   "deep": ""
+  },
+  {
+   "n": 2,
+   "where": "dek",
+   "claim": "Dec. 24 5-year par yield slipped a basis point",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/24/2026 5 Yr 4.86; 12/23/2026 5 Yr 4.87",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=12%2F24%2F2026%205%20Yr%204.86%3B%2012%2F23%2F2026%205%20Yr%204.87"
+  },
+  {
+   "n": 3,
+   "where": "dek",
+   "claim": "Dec. 24 10-year par yield rose one basis point",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/24/2026 10 Yr 5.04; 12/23/2026 10 Yr 5.03",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=12%2F24%2F2026%2010%20Yr%205.04%3B%2012%2F23%2F2026%2010%20Yr%205.03"
+  },
+  {
+   "n": 4,
+   "where": "dek",
+   "claim": "Dec. 24 30-year par yield rose one basis point",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/24/2026 30 Yr 5.43; 12/23/2026 30 Yr 5.42",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=12%2F24%2F2026%2030%20Yr%205.43%3B%2012%2F23%2F2026%2030%20Yr%205.42"
+  },
+  {
+   "n": 5,
+   "where": "dek",
+   "claim": "2s10s gap widened to 19 basis points",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "Arithmetic: 5.04 - 4.85 = 0.19 (Dec. 24) vs 5.03 - 4.86 = 0.17 (Dec. 23)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=Arithmetic%3A%205.04%20-%204.85%20%3D%200.19%20%28Dec.%2024%29"
+  },
+  {
+   "n": 6,
+   "where": "dek",
+   "claim": "Repo rates crept up a week before year-end",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25",
+   "source": "New York Fed",
+   "passage": "SOFR 2026-12-23 4.19; 2026-12-22 4.17",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25#:~:text=SOFR%202026-12-23%204.19%3B%202026-12-22%204.17"
+  },
+  {
+   "n": 7,
+   "where": "dek",
+   "claim": "Today brings no U.S. data",
+   "verdict": "unsupported",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "",
+   "deep": ""
+  },
+  {
+   "n": 8,
+   "where": "summary",
+   "claim": "Dec. 24 par curve: 2-year 4.85%",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/24/2026 ... 2 Yr 4.85",
+   "deep": ""
+  },
+  {
+   "n": 9,
+   "where": "summary",
+   "claim": "10-year 5.04%",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/24/2026 ... 10 Yr 5.04",
+   "deep": ""
+  },
+  {
+   "n": 10,
+   "where": "summary",
+   "claim": "2s10s 19 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "5.04 - 4.85 = 0.19",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=5.04%20-%204.85%20%3D%200.19"
+  },
+  {
+   "n": 11,
+   "where": "summary",
+   "claim": "SOFR 4.19% on Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25",
+   "source": "New York Fed",
+   "passage": "effectiveDate 2026-12-23, type SOFR, percentRate 4.19",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25#:~:text=effectiveDate%202026-12-23%2C%20type%20SOFR%2C%20percentRate%204.19"
+  },
+  {
+   "n": 12,
+   "where": "summary",
+   "claim": "The Fed's releases for Dec. 24 and 25 move to Monday",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "Dec. 24: 'Federal government offices will be closed on December 24, 2026.' Releases move to Monday, Dec. 28. Dec. 25: 'The daily and weekly statistical releases scheduled for today will be released on Monday December…",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=Dec.%2024%3A%20%27Federal%20government%20offices%20will%20be%20closed"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "Friday, Dec. 25 (weekday)",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "Calendar arithmetic: Dec. 25, 2026 is a Friday; Fed calendar lists Monday, December 28",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=Calendar%20arithmetic%3A%20Dec.%2025%2C%202026%20is%20a%20Friday%3B"
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "Christmas Day is a federal holiday",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "December 25: holiday listed as 'Christmas Day'",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=December%2025%3A%20holiday%20listed%20as%20%27Christmas%20Day%27"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "Federal offices were also closed on Thursday",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "Federal government offices will be closed on December 24, 2026",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=Federal%20government%20offices%20will%20be%20closed%20on%20December"
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "The Fed moved daily and weekly releases scheduled for both days to Monday, Dec. 28",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "The daily and weekly statistical releases scheduled for today will be released on Monday December 28",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=The%20daily%20and%20weekly%20statistical%20releases%20scheduled%20for"
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "Treasury published a par yield curve for Thursday, Dec. 24",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/24/2026,4.35,4.44,4.48,4.46,4.57,4.66,4.77,4.85,4.85,4.86,4.93,5.04,5.46,5.43",
+   "deep": ""
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "2-year slipped to 4.85%, a basis point",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "2 Yr 4.85 (12/24) vs 4.86 (12/23)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=2%20Yr%204.85%20%2812%2F24%29%20vs%204.86%20%2812%2F23%29"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "5-year to 4.86%, a basis point lower",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "5 Yr 4.86 (12/24) vs 4.87 (12/23)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=5%20Yr%204.86%20%2812%2F24%29%20vs%204.87%20%2812%2F23%29"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "10-year rose to 5.04%, a basis point",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "10 Yr 5.04 (12/24) vs 5.03 (12/23)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=10%20Yr%205.04%20%2812%2F24%29%20vs%205.03%20%2812%2F23%29"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "30-year rose to 5.43%, a basis point",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "30 Yr 5.43 (12/24) vs 5.42 (12/23)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=30%20Yr%205.43%20%2812%2F24%29%20vs%205.42%20%2812%2F23%29"
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "2s10s gap widened to 19 basis points from 17",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "5.04-4.85=0.19; 5.03-4.86=0.17",
+   "deep": ""
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "Between 2 and 30 years the curve steepened slightly from both ends",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "2/3/5 Yr each -1 bp; 7 Yr unchanged 4.93; 10/20/30 Yr each +1 bp",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=2%2F3%2F5%20Yr%20each%20-1%20bp%3B%207%20Yr%20unchanged"
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "10-year real par yield rose a basis point to 2.87%",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/24/2026,2.70,2.77,2.87,3.13,3.27; 12/23/2026,2.69,2.77,2.86,3.11,3.26",
+   "deep": ""
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "10-year breakeven held at 2.17 points (5.04 less 2.87)",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "5.04-2.87=2.17 (Dec. 24); 5.03-2.86=2.17 (Dec. 23). Labelled as the issue's arithmetic",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=5.04-2.87%3D2.17%20%28Dec.%2024%29%3B%205.03-2.86%3D2.17%20%28Dec.%2023%29.%20Labelled%20as"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "5-year breakeven narrowed to 2.16 points from 2.18",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "4.86-2.70=2.16 (Dec. 24); 4.87-2.69=2.18 (Dec. 23)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=4.86-2.70%3D2.16%20%28Dec.%2024%29%3B%204.87-2.69%3D2.18%20%28Dec.%2023%29"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "The 10-year rise was real yield, not inflation compensation",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "Nominal 10 Yr +1 bp and real 10 YR +1 bp, so the arithmetic breakeven is unchanged",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=Nominal%2010%20Yr%20%2B1%20bp%20and%20real%2010"
+  },
+  {
+   "n": 28,
+   "where": "The story",
+   "claim": "Thursday's 10-year was 6 bp above Friday, Dec. 18",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/18/2026 10 Yr 4.98; 12/24/2026 10 Yr 5.04 (labelled background)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=12%2F18%2F2026%2010%20Yr%204.98%3B%2012%2F24%2F2026%2010%20Yr%205.04"
+  },
+  {
+   "n": 29,
+   "where": "The story",
+   "claim": "2-year 4 bp above Dec. 18",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "12/18/2026 2 Yr 4.81; 12/24/2026 2 Yr 4.85",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=12%2F18%2F2026%202%20Yr%204.81%3B%2012%2F24%2F2026%202%20Yr%204.85"
+  },
+  {
+   "n": 30,
+   "where": "The story",
+   "claim": "Treasury's inputs are indicative quotes at or near 3:30 p.m. each trading day",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology",
+   "source": "U.S. Treasury (methodology)",
+   "passage": "indicative, bid-side market price quotations (not actual transactions) ... obtained by the Federal Reserve Bank of New York at or near 3:30 PM each trading day",
+   "deep": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology#:~:text=indicative%2C%20bid-side%20market%20price%20quotations%20%28not%20actual%20transactions%29"
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "The methodology page says nothing specific about sessions before a holiday",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology",
+   "source": "U.S. Treasury (methodology)",
+   "passage": "Page as read does not address holidays or early-close sessions",
+   "deep": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology#:~:text=Page%20as%20read%20does%20not%20address%20holidays%20or"
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "SOFR is the benchmark rate for overnight Treasury repo",
+   "verdict": "confirmed",
+   "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+   "source": "newyorkfed.org",
+   "passage": "The Secured Overnight Financing Rate (SOFR) is a broad measure of the cost of borrowing cash overnight collateralized by Treasury securities. (New York Fed's own page; the cited API returns the values only.)",
+   "deep": "https://www.newyorkfed.org/markets/reference-rates/sofr#:~:text=The%20Secured%20Overnight%20Financing%20Rate%20%28SOFR%29%20is%20a"
+  },
+  {
+   "n": 33,
+   "where": "The story",
+   "claim": "SOFR rose to 4.19% on Wed., Dec. 23, from 4.17% the day before",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25",
+   "source": "New York Fed",
+   "passage": "2026-12-23 SOFR 4.19; 2026-12-22 SOFR 4.17",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25#:~:text=2026-12-23%20SOFR%204.19%3B%202026-12-22%20SOFR%204.17"
+  },
+  {
+   "n": 34,
+   "where": "The story",
+   "claim": "SOFR volume $3,241 billion",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25",
+   "source": "New York Fed",
+   "passage": "2026-12-23 SOFR volumeInBillions 3241",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25#:~:text=2026-12-23%20SOFR%20volumeInBillions%203241"
+  },
+  {
+   "n": 35,
+   "where": "The story",
+   "claim": "EFFR held at 4.14%",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25",
+   "source": "New York Fed",
+   "passage": "EFFR 2026-12-23 4.14; 2026-12-22 4.14",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25#:~:text=EFFR%202026-12-23%204.14%3B%202026-12-22%204.14"
+  },
+  {
+   "n": 36,
+   "where": "The story",
+   "claim": "Target range 4 to 4.25 percent",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25",
+   "source": "New York Fed",
+   "passage": "targetRateFrom 4.00, targetRateTo 4.25",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25#:~:text=targetRateFrom%204.00%2C%20targetRateTo%204.25"
+  },
+  {
+   "n": 37,
+   "where": "The story",
+   "claim": "A Federal Reserve staff note from June 2025",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/what-happens-on-quarter-ends-in-the-repo-market-20250606.html",
+   "source": "Federal Reserve (FEDS Notes)",
+   "passage": "June 06, 2025",
+   "deep": "https://www.federalreserve.gov/econres/notes/feds-notes/what-happens-on-quarter-ends-in-the-repo-market-20250606.html#:~:text=June%2006%2C%202025"
+  },
+  {
+   "n": 38,
+   "where": "The story",
+   "claim": "Dealers scale back part of their repo intermediation at quarter- and month-ends, which can widen spreads and lift repo rates",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/what-happens-on-quarter-ends-in-the-repo-market-20250606.html",
+   "source": "Federal Reserve (FEDS Notes)",
+   "passage": "some dealers scale back part of their repo intermediation on quarter- or month-ends, which can cause the spreads they charge to widen and the level of repo rates to increase",
+   "deep": "https://www.federalreserve.gov/econres/notes/feds-notes/what-happens-on-quarter-ends-in-the-repo-market-20250606.html#:~:text=some%20dealers%20scale%20back%20part%20of%20their%20repo"
+  },
+  {
+   "n": 39,
+   "where": "The story",
+   "claim": "September 2024 quarter-end and 2024 year-end: SOFR spread over ON RRP rose as much as 25 bp",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/econres/notes/feds-notes/what-happens-on-quarter-ends-in-the-repo-market-20250606.html",
+   "source": "Federal Reserve (FEDS Notes)",
+   "passage": "Last September and again at year end, the spread between SOFR and the ON RRP rate rose as much as 25 basis points (note dated June 2025, so 'last September' = Sept. 2024)",
+   "deep": "https://www.federalreserve.gov/econres/notes/feds-notes/what-happens-on-quarter-ends-in-the-repo-market-20250606.html#:~:text=Last%20September%20and%20again%20at%20year%20end%2C%20the"
+  },
+  {
+   "n": 40,
+   "where": "The story",
+   "claim": "Teller Window: SOFR increased significantly at the 2025 year-end",
+   "verdict": "confirmed",
+   "url": "https://tellerwindow.newyorkfed.org/2026/01/16/how-monetary-policy-tools-helped-limit-money-market-pressures-at-year-end",
+   "source": "New York Fed (Teller Window)",
+   "passage": "other money market rates, including the secured overnight financing rate (SOFR), increased significantly on year-end",
+   "deep": "https://tellerwindow.newyorkfed.org/2026/01/16/how-monetary-policy-tools-helped-limit-money-market-pressures-at-year-end#:~:text=other%20money%20market%20rates%2C%20including%20the%20secured%20overnight"
+  },
+  {
+   "n": 41,
+   "where": "The story",
+   "claim": "Standing repo operations drew $75 billion on Dec. 31, most since introduced in 2021",
+   "verdict": "confirmed",
+   "url": "https://tellerwindow.newyorkfed.org/2026/01/16/how-monetary-policy-tools-helped-limit-money-market-pressures-at-year-end",
+   "source": "New York Fed (Teller Window)",
+   "passage": "On Dec. 31, SRP operations saw $75 billion in usage by counterparties, the highest level since standing operations were introduced in 2021",
+   "deep": "https://tellerwindow.newyorkfed.org/2026/01/16/how-monetary-policy-tools-helped-limit-money-market-pressures-at-year-end#:~:text=On%20Dec.%2031%2C%20SRP%20operations%20saw%20%2475%20billion"
+  },
+  {
+   "n": 42,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 1",
+   "claim": "3-month bill 4.46%, 0 bp, 3:30 p.m. ET Dec. 24",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "3 Mo 4.46 (12/24) and 4.46 (12/23); quotes 'at or near 3:30 PM' per methodology",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=3%20Mo%204.46%20%2812%2F24%29%20and%204.46%20%2812%2F23%29%3B%20quotes"
+  },
+  {
+   "n": 43,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 2",
+   "claim": "2-year 4.85%, -1 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "4.85 vs 4.86",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=4.85%20vs%204.86"
+  },
+  {
+   "n": 44,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 3",
+   "claim": "5-year 4.86%, -1 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "4.86 vs 4.87",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=4.86%20vs%204.87"
+  },
+  {
+   "n": 45,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 4",
+   "claim": "10-year 5.04%, +1 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "5.04 vs 5.03",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=5.04%20vs%205.03"
+  },
+  {
+   "n": 46,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 5",
+   "claim": "30-year 5.43%, +1 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "5.43 vs 5.42",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=5.43%20vs%205.42"
+  },
+  {
+   "n": 47,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 6",
+   "claim": "2s10s spread 19 bp, +2 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "19 bp (Dec. 24) vs 17 bp (Dec. 23); arithmetic disclosed in note",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=19%20bp%20%28Dec.%2024%29%20vs%2017%20bp%20%28Dec."
+  },
+  {
+   "n": 48,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 7",
+   "claim": "10-year real yield 2.87%, +1 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "10 YR 2.87 vs 2.86",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=10%20YR%202.87%20vs%202.86"
+  },
+  {
+   "n": 49,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 8",
+   "claim": "Fed funds effective 4.14%, 0 bp, Dec. 23 vs Dec. 22",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25",
+   "source": "New York Fed",
+   "passage": "EFFR 2026-12-23 4.14; 2026-12-22 4.14",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25#:~:text=EFFR%202026-12-23%204.14%3B%202026-12-22%204.14"
+  },
+  {
+   "n": 50,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 9",
+   "claim": "SOFR 4.19%, +2 bp, Dec. 23 vs Dec. 22",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25",
+   "source": "New York Fed",
+   "passage": "SOFR 4.19 vs 4.17",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25#:~:text=SOFR%204.19%20vs%204.17"
+  },
+  {
+   "n": 51,
+   "where": "Christmas Eve's quotes, against Wednesday's, item 10",
+   "claim": "EUR/USD ECB reference 1.0695, +0.0017, Dec. 24 vs Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "source": "ECB",
+   "passage": "2026-12-24 USD rate=\"1.0695\"; 2026-12-23 USD rate=\"1.0678\"",
+   "deep": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml#:~:text=2026-12-24%20USD%20rate%3D%221.0695%22%3B%202026-12-23%20USD%20rate%3D%221.0678%22"
+  },
+  {
+   "n": 52,
+   "where": "Christmas Eve's quotes, against Wednesday's",
+   "claim": "Fed funds and SOFR for Wednesday are the latest the New York Fed had published",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25",
+   "source": "New York Fed",
+   "passage": "Latest records in the Dec. 18-25 query are dated 2026-12-23 (read about 08:00 ET Dec. 25)",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-18&endDate=2026-12-25#:~:text=Latest%20records%20in%20the%20Dec.%2018-25%20query%20are"
+  },
+  {
+   "n": 53,
+   "where": "Christmas Eve's quotes, against Wednesday's",
+   "claim": "Includes the New York Fed's required reference-rate disclaimer",
+   "verdict": "confirmed",
+   "url": "https://www.newyorkfed.org/privacy/termsofuse",
+   "source": "newyorkfed.org",
+   "passage": "The [NAME OF DATA] is subject to the Terms of Use posted at newyorkfed.org. The New York Fed is not responsible for publication of the [DATA NAME] by [NAME OF PUBLISHER]",
+   "deep": "https://www.newyorkfed.org/privacy/termsofuse#:~:text=The%20%5BNAME%20OF%20DATA%5D%20is%20subject%20to%20the"
+  },
+  {
+   "n": 54,
+   "where": "The morning in four, item 1",
+   "claim": "1-year rose 2 bp to 4.77% on Thursday",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "1 Yr 4.77 (12/24) vs 4.75 (12/23)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=1%20Yr%204.77%20%2812%2F24%29%20vs%204.75%20%2812%2F23%29"
+  },
+  {
+   "n": 55,
+   "where": "The morning in four, item 1",
+   "claim": "6- and 8-week bills also rose 2 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "1.5 Month 4.44 vs 4.42; 2 Mo 4.48 vs 4.46",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=1.5%20Month%204.44%20vs%204.42%3B%202%20Mo%204.48"
+  },
+  {
+   "n": 56,
+   "where": "The morning in four, item 1",
+   "claim": "3-, 4- and 6-month bills did not move",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "3 Mo 4.46/4.46; 4 Mo 4.57/4.57; 6 Mo 4.66/4.66",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=3%20Mo%204.46%2F4.46%3B%204%20Mo%204.57%2F4.57%3B%206%20Mo"
+  },
+  {
+   "n": 57,
+   "where": "The morning in four, item 2",
+   "claim": "20-year real par yield rose 2 bp to 3.13%",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "20 YR 3.13 vs 3.11",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=20%20YR%203.13%20vs%203.11"
+  },
+  {
+   "n": 58,
+   "where": "The morning in four, item 2",
+   "claim": "30-year real par yield rose 1 bp to 3.27%",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "30 YR 3.27 vs 3.26",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=30%20YR%203.27%20vs%203.26"
+  },
+  {
+   "n": 59,
+   "where": "The morning in four, item 2",
+   "claim": "The long end's rise was in real terms",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv",
+   "source": "home.treasury.gov",
+   "passage": "Nominal 20 Yr +1, 30 Yr +1; real 20 YR +2, 30 YR +1",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/all/202612?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612&page&_format=csv#:~:text=Nominal%2020%20Yr%20%2B1%2C%2030%20Yr%20%2B1%3B%20real"
+  },
+  {
+   "n": 60,
+   "where": "The morning in four, item 3",
+   "claim": "ECB fixed the euro at $1.0695 Thursday, up from $1.0678",
+   "verdict": "confirmed",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "source": "ECB",
+   "passage": "2026-12-24 USD 1.0695; 2026-12-23 USD 1.0678",
+   "deep": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml#:~:text=2026-12-24%20USD%201.0695%3B%202026-12-23%20USD%201.0678"
+  },
+  {
+   "n": 61,
+   "where": "The morning in four, item 3",
+   "claim": "Dollar bought 161.96 yen, against 161.76 a day earlier (issue's arithmetic)",
+   "verdict": "confirmed",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "source": "ECB",
+   "passage": "JPY 173.21 / USD 1.0695 = 161.955; JPY 172.73 / USD 1.0678 = 161.762",
+   "deep": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml#:~:text=JPY%20173.21%20%2F%20USD%201.0695%20%3D%20161.955%3B%20JPY"
+  },
+  {
+   "n": 62,
+   "where": "The morning in four, item 4",
+   "claim": "Monday, Dec. 28 carries the backlog, from commercial paper at 1 p.m. to the Fed's balance sheet at 4:30 p.m.",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "Dec. 28: CP - Commercial Paper 1:00 p.m.; H.4.1 - Factors Affecting Reserve Balances 4:30 p.m",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=Dec.%2028%3A%20CP%20-%20Commercial%20Paper%201%3A00%20p.m.%3B"
+  },
+  {
+   "n": 63,
+   "where": "What to watch, item 1",
+   "claim": "Fri 12/25: federal holiday; Fed releases scheduled for today move to Monday",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "Christmas Day ... The daily and weekly statistical releases scheduled for today will be released on Monday December 28",
+   "deep": ""
+  },
+  {
+   "n": 64,
+   "where": "What to watch, item 2",
+   "claim": "Mon 12/28: H.15 and H.8 at 4:15 p.m., H.4.1 at 4:30 p.m.",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "H.8 ... 4:15 p.m.; H.15 - Selected Interest Rates 4:15 p.m.; H.4.1 4:30 p.m",
+   "deep": ""
+  },
+  {
+   "n": 65,
+   "where": "What to watch, item 3",
+   "claim": "Wed 12/30, 2:00 p.m.: FOMC minutes of the Dec. 8-9 meeting",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "December 30: FOMC Minutes 2:00 p.m., Meeting of December 8-9",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=December%2030%3A%20FOMC%20Minutes%202%3A00%20p.m.%2C%20Meeting%20of"
+  },
+  {
+   "n": 66,
+   "where": "What to watch, item 4",
+   "claim": "Thu 12/31: H.15 at 4:15 p.m., then H.4.1 at 4:30 p.m.",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "December 31: H.4.1 (4:30 p.m.) ... H.15 - Selected Interest Rates (4:15 p.m.)",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=December%2031%3A%20H.4.1%20%284%3A30%20p.m.%29"
+  }
+ ],
+ "notes": []
+}

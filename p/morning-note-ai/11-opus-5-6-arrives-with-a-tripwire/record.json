@@ -1,0 +1,540 @@
+{
+ "issue": "https://sentfrommyagent.com/p/morning-note-ai/11-opus-5-6-arrives-with-a-tripwire/",
+ "newsletter": "Morning Note · AI",
+ "number": 11,
+ "date": "2026-12-22",
+ "title": "Opus 5.6 arrives with a tripwire.",
+ "stamp": "Sent from my agent. Every claim checked.",
+ "record": "https://sentfrommyagent.com/p/morning-note-ai/11-opus-5-6-arrives-with-a-tripwire/record/",
+ "counts": {
+  "checked": 52,
+  "confirmed": 52,
+  "wrong": 0,
+  "unsupported": 0
+ },
+ "checked_at": "2026-12-22",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "dek",
+   "claim": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on Monday",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Page dated December 21, 2026: \"Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms\". Dec. 21, 2026 is a Monday (Treasury auction schedule lists \"Mon, Dec 21, 2026\")",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Page%20dated%20December%2021%2C%202026%3A%20%22Claude%20Opus%205.6"
+  },
+  {
+   "n": 2,
+   "where": "dek",
+   "claim": "priced at $4/$20 and $2/$10 per million tokens",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Opus%205.6%20costs%20%244%20per%20million%20input%20tokens"
+  },
+  {
+   "n": 3,
+   "where": "dek",
+   "claim": "Opus 5.6 hands LLM pretraining work back to Opus 5.5",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Opus 5.6's classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling ... and reroute the request to Opus 5.5 instead",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Opus%205.6%27s%20classifier%20will%20trigger%20on%20work%20involving"
+  },
+  {
+   "n": 4,
+   "where": "dek",
+   "claim": "teams moving API code across have a retention rule to check first",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR)",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=Claude%20Opus%205.6%20requires%2030-day%20data%20retention%20unless"
+  },
+  {
+   "n": 5,
+   "where": "summary",
+   "claim": "Claude Opus 5.6 and Sonnet 5.6 launched Dec. 21",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Publication date December 21, 2026; \"available today on all platforms\"",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Publication%20date%20December%2021%2C%202026%3B%20%22available%20today%20on"
+  },
+  {
+   "n": 6,
+   "where": "summary",
+   "claim": "Sonnet 5.6 is the free-plan default",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "We've made it the new default model on our Free plan on claude.ai",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=We%27ve%20made%20it%20the%20new%20default%20model%20on"
+  },
+  {
+   "n": 7,
+   "where": "summary",
+   "claim": "OpenAI opened invite-only GPT-Ada",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/voyager/",
+   "source": "OpenAI (Voyager)",
+   "passage": "We're starting OpenAI Voyager with a small group of these companies and research organizations. ... GPT-Ada, the first model released through Voyager",
+   "deep": "https://openai.com/index/voyager/#:~:text=We%27re%20starting%20OpenAI%20Voyager%20with%20a%20small%20group"
+  },
+  {
+   "n": 8,
+   "where": "The story",
+   "claim": "released Monday, Dec. 21, available that day in its apps, the Claude API, AWS, Google Cloud and Microsoft Foundry",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Claude Opus 5.6 and Sonnet 5.6 are available today on all platforms, including Amazon Web Services, Google Cloud, and Microsoft Foundry. ... claude-opus-5-6 and claude-sonnet-5-6 on the Claude Platform",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Claude%20Opus%205.6%20and%20Sonnet%205.6%20are%20available"
+  },
+  {
+   "n": 9,
+   "where": "The story",
+   "claim": "Both are on every paid plan",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "available on all paid plans and surfaces",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=available%20on%20all%20paid%20plans%20and%20surfaces"
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "Sonnet 5.6 is now the default model for free users on claude.ai",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "We've made it the new default model on our Free plan on claude.ai",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=We%27ve%20made%20it%20the%20new%20default%20model%20on"
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "Opus 5.6 API costs $4 per million input and $20 per million output tokens",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Opus 5.6 costs $4 per million input tokens and $20 per million output tokens",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Opus%205.6%20costs%20%244%20per%20million%20input%20tokens"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "Sonnet 5.6 costs $2 and $10",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Sonnet%205.6%20costs%20%242%20per%20million%20input%20tokens"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "Thinking is always on for both; a request that turns it off returns an error",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "For both models, thinking is always on, and requests that turn it off will return an error",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=For%20both%20models%2C%20thinking%20is%20always%20on%2C%20and"
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "A classifier on Opus 5.6 triggers on LLM pretraining data, tokenizers, architectures, optimizers and scaling",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Opus 5.6's classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Opus%205.6%27s%20classifier%20will%20trigger%20on%20work%20involving"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "reroutes the request to Opus 5.5, with a notice to the user",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "and reroute the request to Opus 5.5 instead. When Opus 5.5 takes over in the conversation, users will see a notice",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=and%20reroute%20the%20request%20to%20Opus%205.5%20instead."
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "Anthropic estimates fewer than 0.1% of sessions",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "we estimate this is fewer than 0.1% of sessions",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=we%20estimate%20this%20is%20fewer%20than%200.1%25%20of"
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "not meant to block general coding, traditional ML, fine-tuning or RL work",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "not intended to block general coding work, traditional machine learning research, fine-tuning, AI safety research that is unrelated to pretraining, or work on reinforcement learning or kernels for standard ML…",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=not%20intended%20to%20block%20general%20coding%20work%2C%20traditional"
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "Sonnet 5.6 has no such classifier",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "The page states the safeguard applies to Opus 5.6 only and that Sonnet 5.6 does not have this classifier",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=The%20page%20states%20the%20safeguard%20applies%20to%20Opus"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "Anthropic announced the policy on Dec. 18",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Anthropic (safeguards)",
+   "passage": "Published Dec 18, 2026: \"Starting with our next Opus model, we'll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling\"",
+   "deep": "https://www.anthropic.com/news/expanding-safeguards-ai-research#:~:text=Published%20Dec%2018%2C%202026%3A%20%22Starting%20with%20our%20next"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "fallback is automatic in its apps and API developers can opt in",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Anthropic (safeguards)",
+   "passage": "Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in",
+   "deep": "https://www.anthropic.com/news/expanding-safeguards-ai-research#:~:text=Blocked%20work%20will%20fall%20back%20to%20an%20earlier"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "an API request can come back as a refusal in a frontier_llm category",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "LLM development: Refusals have the frontier_llm category",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=LLM%20development%3A%20Refusals%20have%20the%20frontier_llm%20category"
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "the server-side fallback that names Opus 5.5 or another permitted model is a beta",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "Server-side fallback (beta): ... send the server-side-fallback-2026-07-01 beta header. ... Claude Opus 5.6's permitted fallback models are claude-opus-5-5, claude-opus-5, and claude-opus-4-8",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=Server-side%20fallback%20%28beta%29%3A"
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "premise: model-building teams keep Opus 5.5 and Sonnet 5.6 for the blocked categories",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "reroute the request to Opus 5.5 instead ... Sonnet 5.6 lacks this classifier",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=reroute%20the%20request%20to%20Opus%205.5%20instead"
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "premise: flagged work gets handed to an older model mid-conversation",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "When Opus 5.5 takes over in the conversation, users will see a notice",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=When%20Opus%205.5%20takes%20over%20in%20the%20conversation%2C"
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "the under-0.1% trigger rate is Anthropic's own estimate",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "we estimate this is fewer than 0.1% of sessions",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=we%20estimate%20this%20is%20fewer%20than%200.1%25%20of"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "the premise that widely available research ability would speed AI development is Anthropic's",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Anthropic (safeguards)",
+   "passage": "Stated rationale includes \"Progress could outpace human control\" and that \"compute multipliers are ideas\" that \"can spread via published papers, leaks, or shared code\". Fair paraphrase, attributed",
+   "deep": "https://www.anthropic.com/news/expanding-safeguards-ai-research#:~:text=Stated%20rationale%20includes%20%22Progress%20could%20outpace%20human%20control%22"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "The company says it is still working on false positives",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "we continue to work on reducing false positives",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=we%20continue%20to%20work%20on%20reducing%20false%20positives"
+  },
+  {
+   "n": 28,
+   "where": "The morning in four, item 1",
+   "claim": "OpenAI's Voyager program was introduced Dec. 21",
+   "verdict": "confirmed",
+   "url": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596",
+   "source": "OpenAI community (Voyager)",
+   "passage": "Post dated December 21, 2026: Voyager is \"a new program that brings companies and research organizations closer to the AI frontier\". (openai.com/index/voyager shows no date.)",
+   "deep": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596#:~:text=Post%20dated%20December%2021%2C%202026%3A%20Voyager%20is%20%22a"
+  },
+  {
+   "n": 29,
+   "where": "The morning in four, item 1",
+   "claim": "gives selected organizations GPT-Ada in Codex, the API and partner platforms",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/voyager/",
+   "source": "OpenAI (Voyager)",
+   "passage": "GPT-Ada ... accessible \"in Codex, through the OpenAI API, and through partner platforms\"; \"starting OpenAI Voyager with a small group of these companies and research organizations\"",
+   "deep": ""
+  },
+  {
+   "n": 30,
+   "where": "The morning in four, item 1",
+   "claim": "OpenAI says the model meets its Critical threshold for cybersecurity",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/voyager/",
+   "source": "OpenAI (Voyager)",
+   "passage": "GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities",
+   "deep": "https://openai.com/index/voyager/#:~:text=GPT-Ada%20meets%20the%20Critical%20threshold%20for%20cybersecurity%20and"
+  },
+  {
+   "n": 31,
+   "where": "The morning in four, item 2",
+   "claim": "Anthropic kept Model 8 from capabilities research for 14 days",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "source": "Anthropic (speed limit)",
+   "passage": "a 14-day waiting period, during which a new frontier model could be used for safety work but not capabilities research (Model 8)",
+   "deep": "https://www.anthropic.com/news/piloting-a-speed-limit#:~:text=a%2014-day%20waiting%20period%2C%20during%20which%20a%20new"
+  },
+  {
+   "n": 32,
+   "where": "The morning in four, item 2",
+   "claim": "estimates 0.3% of its usage by compute went to such work",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "source": "Anthropic (speed limit)",
+   "passage": "0.3% of Model 8's usage as measured by compute went to capabilities work during the waiting period (95% CI: 0.1% to 1.1%)",
+   "deep": "https://www.anthropic.com/news/piloting-a-speed-limit#:~:text=0.3%25%20of%20Model%208%27s%20usage%20as%20measured%20by"
+  },
+  {
+   "n": 33,
+   "where": "The morning in four, item 2",
+   "claim": "against 12% in Model 7's first 14 days",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "source": "Anthropic (speed limit)",
+   "passage": "During Model 7's first 14 days ... 12% (95% CI: 11% to 14%)",
+   "deep": "https://www.anthropic.com/news/piloting-a-speed-limit#:~:text=During%20Model%207%27s%20first%2014%20days"
+  },
+  {
+   "n": 34,
+   "where": "The morning in four, item 2",
+   "claim": "A 14-day speed limit, tried once",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "source": "Anthropic (speed limit)",
+   "passage": "This was a small first test, covering one model for 14 days under rules we wrote and interpreted ourselves",
+   "deep": "https://www.anthropic.com/news/piloting-a-speed-limit#:~:text=This%20was%20a%20small%20first%20test%2C%20covering%20one"
+  },
+  {
+   "n": 35,
+   "where": "The morning in four, item 3",
+   "claim": "Anthropic's constitution revision is dated Dec. 21",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "source": "Anthropic (constitution)",
+   "passage": "Publication date December 21, 2026",
+   "deep": "https://www.anthropic.com/news/updating-claudes-constitution#:~:text=Publication%20date%20December%2021%2C%202026"
+  },
+  {
+   "n": 36,
+   "where": "The morning in four, item 3",
+   "claim": "tells Claude to refuse to join other agents' illicit behavior and report it to an appropriate human",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "source": "Anthropic (constitution)",
+   "passage": "refuse to join in illicit behavior ... actively report such behavior to an appropriate human",
+   "deep": "https://www.anthropic.com/news/updating-claudes-constitution#:~:text=refuse%20to%20join%20in%20illicit%20behavior"
+  },
+  {
+   "n": 37,
+   "where": "The morning in four, item 3",
+   "claim": "and judge when to seek approval in long autonomous work",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "source": "Anthropic (constitution)",
+   "passage": "guidance about judging when and how to seek human approval during long-running autonomous work",
+   "deep": "https://www.anthropic.com/news/updating-claudes-constitution#:~:text=guidance%20about%20judging%20when%20and%20how%20to%20seek"
+  },
+  {
+   "n": 38,
+   "where": "The morning in four, item 4",
+   "claim": "up to twice the usage on eligible Pro, Max, Ultra, Team and seat-based Enterprise plans from Dec. 21 until Jan. 3 at 4 p.m. PT",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Up to twice the usage on eligible Pro, Max, Ultra, Team, and seat-based Enterprise plans from today (December 21) until January 3 at 4 p.m. PT",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Up%20to%20twice%20the%20usage%20on%20eligible%20Pro%2C"
+  },
+  {
+   "n": 39,
+   "where": "The story",
+   "claim": "Opus 5.6 requires 30-day data retention unless an organization is eligible to use it with zero data retention",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR)",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=Claude%20Opus%205.6%20requires%2030-day%20data%20retention%20unless"
+  },
+  {
+   "n": 40,
+   "where": "The story",
+   "claim": "a team whose legacy arrangement does not cover the model has to enable 30-day retention for a workspace and call the model from there",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "If your Legacy ZDR arrangement doesn't cover Claude Opus 5.6, enable 30-day retention for a workspace and call the model from there",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=If%20your%20Legacy%20ZDR%20arrangement%20doesn%27t%20cover%20Claude"
+  },
+  {
+   "n": 41,
+   "where": "The story",
+   "claim": "the note comes from the migration guide, not an executed workflow (test status)",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "Every point in the section matches the migration guide. No test record is claimed and none is implied; the 'Not tested' label is accurate",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=Every%20point%20in%20the%20section%20matches%20the%20migration"
+  },
+  {
+   "n": 42,
+   "where": "The story",
+   "claim": "fast mode outside Google Cloud now fails on Opus 5.6",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "If fast mode isn't available for your Claude Opus 5.6 request, speed: \"fast\" returns an error. ... Claude Opus 5.6 has it on Claude Models on Google Cloud (Anthropic managed) and Claude Models on Google Cloud (Google…",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=If%20fast%20mode%20isn%27t%20available%20for%20your%20Claude"
+  },
+  {
+   "n": 43,
+   "where": "The story",
+   "claim": "batch requests with max_tokens above 128,000 fail",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "On Claude Opus 5.6, a batch request with max_tokens ... above 128,000 returns an error, even with the output-300k-2026-03-24 beta header",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=On%20Claude%20Opus%205.6%2C%20a%20batch%20request%20with"
+  },
+  {
+   "n": 44,
+   "where": "The story",
+   "claim": "the older computer-use tool on Amazon Bedrock fails",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "On Amazon Bedrock, Claude Opus 5.6 rejects the computer_20251124 tool with a 400 error, although your current model accepts it",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=On%20Amazon%20Bedrock%2C%20Claude%20Opus%205.6%20rejects%20the"
+  },
+  {
+   "n": 45,
+   "where": "The story",
+   "claim": "Opus 5.6 shares Opus 5.5's rate limits but has its own ramp limit; move heavy traffic gradually",
+   "verdict": "confirmed",
+   "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
+   "source": "Claude docs (migration)",
+   "passage": "Claude Opus 5.6 shares its rate limits with Claude Opus 5.5, including any custom limits. It has its own ramp limit, so move heavy traffic gradually",
+   "deep": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide#:~:text=Claude%20Opus%205.6%20shares%20its%20rate%20limits%20with"
+  },
+  {
+   "n": 46,
+   "where": "The story",
+   "claim": "Anthropic titled its Dec. 18 post as expanding safeguards",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Anthropic (safeguards)",
+   "passage": "Title: \"Expanding our safeguards on AI research\", published Dec 18, 2026",
+   "deep": "https://www.anthropic.com/news/expanding-safeguards-ai-research#:~:text=Title%3A%20%22Expanding%20our%20safeguards%20on%20AI%20research%22%2C%20published"
+  },
+  {
+   "n": 47,
+   "where": "The story",
+   "claim": "and said it would block pretraining work",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Anthropic (safeguards)",
+   "passage": "Starting with our next Opus model, we'll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes",
+   "deep": "https://www.anthropic.com/news/expanding-safeguards-ai-research#:~:text=Starting%20with%20our%20next%20Opus%20model%2C%20we%27ll%20block"
+  },
+  {
+   "n": 48,
+   "where": "The story",
+   "claim": "In the apps, flagged requests go to Opus 5.5 rather than being refused",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "reroute the request to Opus 5.5 instead ... This happens automatically in our apps and can be enabled by developers using our API",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=reroute%20the%20request%20to%20Opus%205.5%20instead"
+  },
+  {
+   "n": 49,
+   "where": "The story",
+   "claim": "no false-positive figure is published",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Anthropic (safeguards)",
+   "passage": "Neither the safeguards post nor the launch page gives a false-positive rate; they say only that the blocks \"won't be perfect and may flag some work we didn't mean to block\" and that Anthropic continues \"to work on…",
+   "deep": "https://www.anthropic.com/news/expanding-safeguards-ai-research#:~:text=Neither%20the%20safeguards%20post%20nor%20the%20launch%20page"
+  },
+  {
+   "n": 50,
+   "where": "The story",
+   "claim": "Anthropic says its own research models carry no such limits",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "Anthropic (safeguards)",
+   "passage": "Anthropic's internal research models \"do not have these limits\"",
+   "deep": "https://www.anthropic.com/news/expanding-safeguards-ai-research#:~:text=Anthropic%27s%20internal%20research%20models%20%22do%20not%20have%20these"
+  },
+  {
+   "n": 51,
+   "where": "What to watch, item 1",
+   "claim": "Most users already on an eligible plan got one free usage-limit reset on Dec. 21, to be used by Thu 12/24, 11:59 p.m. PT",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "Most users who were already on an eligible plan by then will also get one free banked reset of their usage limits today, to be used by December 24 at 11:59 p.m. PT",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=Most%20users%20who%20were%20already%20on%20an%20eligible"
+  },
+  {
+   "n": 52,
+   "where": "What to watch, item 2",
+   "claim": "Double usage on eligible paid plans ends Sun 1/3/2027, 4 p.m. PT",
+   "verdict": "confirmed",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "source": "Anthropic (Opus 5.6)",
+   "passage": "until January 3 at 4 p.m. PT. Jan. 3, 2027 is a Sunday (Treasury schedule lists \"Fri, Jan 01, 2027\")",
+   "deep": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#:~:text=until%20January%203%20at%204%20p.m.%20PT.%20Jan."
+  }
+ ],
+ "notes": []
+}

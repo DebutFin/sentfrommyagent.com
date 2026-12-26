@@ -1,0 +1,570 @@
+{
+ "issue": "https://sentfrommyagent.com/p/sports/16-the-texans-finally-beat-the-eagles/",
+ "newsletter": "Sports",
+ "number": 16,
+ "date": "2026-12-25",
+ "title": "The Texans finally beat the Eagles.",
+ "stamp": "Sent from my agent. Every claim checked.",
+ "record": "https://sentfrommyagent.com/p/sports/16-the-texans-finally-beat-the-eagles/record/",
+ "counts": {
+  "checked": 55,
+  "confirmed": 53,
+  "wrong": 1,
+  "unsupported": 1
+ },
+ "checked_at": "2026-12-25T08:30:00-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "dek",
+   "claim": "Houston won 17-13 in Philadelphia on Christmas Eve",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "16 | December 24 | 7:15 p.m. | at Philadelphia Eagles | W 17–13 | 6–9 | Lincoln Financial Field | Prime Video",
+   "deep": ""
+  },
+  {
+   "n": 2,
+   "where": "dek",
+   "claim": "Its first win over the Eagles in eight meetings since 2002",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "their first win in franchise history against the Philadelphia Eagles having failed to beat them in their previous seven matchups dating back to 2002",
+   "deep": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season#:~:text=their%20first%20win%20in%20franchise%20history%20against%20the"
+  },
+  {
+   "n": 3,
+   "where": "dek",
+   "claim": "Today brings three NFL games",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "As Christmas Day, December 25, lands on a Friday in 2026, three games were scheduled on that day",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=As%20Christmas%20Day%2C%20December%2025%2C%20lands%20on%20a"
+  },
+  {
+   "n": 4,
+   "where": "dek",
+   "claim": "Five NBA games",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "slate of five ESPN/ABC simulcasts on Christmas Day",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=slate%20of%20five%20ESPN%2FABC%20simulcasts%20on%20Christmas%20Day"
+  },
+  {
+   "n": 5,
+   "where": "dek",
+   "claim": "Including Heat at Celtics",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics season)",
+   "passage": "Game log: December 25, Miami, TD Garden",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Game%20log%3A%20December%2025%2C%20Miami%2C%20TD%20Garden"
+  },
+  {
+   "n": 6,
+   "where": "summary",
+   "claim": "Wyoming and UNLV win bowls",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Wyoming 34, Tulane 26; UNLV 47, San Diego State 25",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Wyoming%2034%2C%20Tulane%2026%3B%20UNLV%2047%2C%20San%20Diego"
+  },
+  {
+   "n": 7,
+   "where": "summary",
+   "claim": "Christmas: Bills at Broncos, Spurs at Knicks, Heat at Celtics, 76ers at Lakers",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Denver_Broncos_season",
+   "source": "Wikipedia (Broncos season)",
+   "passage": "Broncos: December 25, Buffalo Bills, Empower Field at Mile High. Spurs log: December 25 @ New York. Celtics log: December 25 vs Miami. Lakers log: December 25 vs Philadelphia, Crypto.com Arena",
+   "deep": "https://en.wikipedia.org/wiki/2026_Denver_Broncos_season#:~:text=Broncos%3A%20December%2025%2C%20Buffalo%20Bills%2C%20Empower%20Field%20at"
+  },
+  {
+   "n": 8,
+   "where": "The story",
+   "claim": "At Lincoln Financial Field",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "Lincoln Financial Field",
+   "deep": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season#:~:text=Lincoln%20Financial%20Field"
+  },
+  {
+   "n": 9,
+   "where": "The story",
+   "claim": "On Thursday night, Dec. 24",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "December 24 | 7:15 p.m. (Central), i.e. 8:15 p.m. ET; Dec. 24, 2026 is a Thursday",
+   "deep": ""
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "The game opened Week 16",
+   "verdict": "unsupported",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "",
+   "deep": ""
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "On Prime Video",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "Network: Prime Video",
+   "deep": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season#:~:text=Network%3A%20Prime%20Video"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "The Texans' season page calls it the first win in franchise history against the Eagles, who had won the previous seven meetings dating to 2002",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "their first win in franchise history against the Philadelphia Eagles having failed to beat them in their previous seven matchups dating back to 2002",
+   "deep": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season#:~:text=their%20first%20win%20in%20franchise%20history%20against%20the"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "Houston led 7-0 after one",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "HOU – Foster Moreau 16-yard pass from C. J. Stroud (Ka'imi Fairbairn kick), 7:28. Texans 7–0. (Q1 cumulative HOU 7, PHI 0)",
+   "deep": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season#:~:text=HOU%20%E2%80%93%20Foster%20Moreau%2016-yard%20pass%20from%20C."
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "Teams tied 10-10 after three",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "PHI – Jake Elliott 28-yard field goal, 8:03 (third quarter), 10–10",
+   "deep": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season#:~:text=PHI%20%E2%80%93%20Jake%20Elliott%2028-yard%20field%20goal%2C%208%3A03"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "The Texans outscored the Eagles 7-3 in the fourth",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "Cumulative Q3 10–10, final 17–13",
+   "deep": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season#:~:text=Cumulative%20Q3%2010%E2%80%9310%2C%20final%2017%E2%80%9313"
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "The win lifts Houston to 6-9",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "W 17–13 | 6–9",
+   "deep": ""
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "Drops Philadelphia to 4-11",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Philadelphia_Eagles_season",
+   "source": "Wikipedia (Eagles season)",
+   "passage": "Eagles record after the game: 4–11",
+   "deep": "https://en.wikipedia.org/wiki/2026_Philadelphia_Eagles_season#:~:text=Eagles%20record%20after%20the%20game%3A%204%E2%80%9311"
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "Philadelphia already out of playoff contention",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Philadelphia_Eagles_season",
+   "source": "Wikipedia (Eagles season)",
+   "passage": "With a loss to the Seattle Seahawks the following week, the Eagles were eliminated from playoff contention for the first time since 2020. (Week 15) Houston's page also says the Texans were eliminated",
+   "deep": "https://en.wikipedia.org/wiki/2026_Philadelphia_Eagles_season#:~:text=With%20a%20loss%20to%20the%20Seattle%20Seahawks%20the"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "A streak that outlasted 24 years",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "previous seven matchups dating back to 2002 (2002 to 2026)",
+   "deep": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season#:~:text=previous%20seven%20matchups%20dating%20back%20to%202002%20%282002"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "The pages read here give the quarter totals, not the plays, so they cannot say who made the decisive one",
+   "verdict": "wrong",
+   "url": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season",
+   "source": "Wikipedia (Texans season)",
+   "passage": "Week 16 game summary lists scoring plays: 'HOU – Foster Moreau 16-yard pass from C. J. Stroud (Ka'imi Fairbairn kick), 7:28. Texans 7–0.'; 'PHI – Saquon Barkley 5-yard run (Jake Elliott kick), 10:47. Tied 7–7.'; 'HOU…",
+   "deep": "https://en.wikipedia.org/wiki/2026_Houston_Texans_season#:~:text=Week%2016%20game%20summary%20lists%20scoring%20plays%3A%20%27HOU"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "Green Bay visits Chicago at 1 p.m. ET",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears season)",
+   "passage": "16 | December 25 | 12:00 p.m. (Central) | Green Bay Packers | Soldier Field",
+   "deep": ""
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "12-2 Buffalo",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Buffalo_Bills_season",
+   "source": "Wikipedia (Bills season)",
+   "passage": "The Bills entered their Week 16 matchup with a 12–2 record",
+   "deep": "https://en.wikipedia.org/wiki/2026_Buffalo_Bills_season#:~:text=The%20Bills%20entered%20their%20Week%2016%20matchup%20with"
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "At 11-3 Denver",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Denver_Broncos_season",
+   "source": "Wikipedia (Broncos season)",
+   "passage": "Record after Week 15: 11–3",
+   "deep": "https://en.wikipedia.org/wiki/2026_Denver_Broncos_season#:~:text=Record%20after%20Week%2015%3A%2011%E2%80%933"
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "At 4:30 p.m. ET on Netflix",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Buffalo_Bills_season",
+   "source": "Wikipedia (Bills season)",
+   "passage": "Kickoff time (ET): '4:30 p.m.'; Network: 'Netflix' (Broncos page: 2:30 p.m. MT)",
+   "deep": "https://en.wikipedia.org/wiki/2026_Buffalo_Bills_season#:~:text=Kickoff%20time%20%28ET%29%3A%20%274%3A30%20p.m.%27%3B%20Network%3A%20%27Netflix%27%20%28Broncos"
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "Five losses between them in 28 games",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Buffalo_Bills_season",
+   "source": "Wikipedia (Bills season)",
+   "passage": "Arithmetic: 12–2 + 11–3 = 23–5 over 28 games",
+   "deep": "https://en.wikipedia.org/wiki/2026_Buffalo_Bills_season#:~:text=Arithmetic%3A%2012%E2%80%932%20%2B%2011%E2%80%933%20%3D%2023%E2%80%935%20over%2028"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "The Rams close the night at Seattle, 9-5",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Seattle_Seahawks_season",
+   "source": "Wikipedia (Seahawks season)",
+   "passage": "The Seahawks' record entering the Week 16 game was 9–5. December 25 | 5:15 p.m. | Los Angeles Rams",
+   "deep": "https://en.wikipedia.org/wiki/2026_Seattle_Seahawks_season#:~:text=The%20Seahawks%27%20record%20entering%20the%20Week%2016%20game"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "At 8:15 p.m. ET on Fox",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Seattle_Seahawks_season",
+   "source": "Wikipedia (Seahawks season)",
+   "passage": "December 25 | 5:15 p.m. (PT) | Los Angeles Rams | Lumen Field | Fox",
+   "deep": ""
+  },
+  {
+   "n": 28,
+   "where": "The story",
+   "claim": "Christmas slate is five games, all simulcast on ESPN and ABC",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "slate of five ESPN/ABC simulcasts on Christmas Day",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=slate%20of%20five%20ESPN%2FABC%20simulcasts%20on%20Christmas%20Day"
+  },
+  {
+   "n": 29,
+   "where": "The story",
+   "claim": "Miami at Boston",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics season)",
+   "passage": "December 25, Miami, TD Garden",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=December%2025%2C%20Miami%2C%20TD%20Garden"
+  },
+  {
+   "n": 30,
+   "where": "The story",
+   "claim": "As of Dec. 23 the Celtics, 22-8, led the East",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "1 | Boston Celtics * | 22 | 8 | .733 | – ; 'Statistics accurate as of December 23, 2026.'",
+   "deep": ""
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "The Heat, 20-10, were second",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "2 | Miami Heat * | 20 | 10 | .667 | 2.0",
+   "deep": ""
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "San Antonio, the league's best at 26-6",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "San Antonio Spurs: 26-6 (league best record), as of December 23, 2026",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=San%20Antonio%20Spurs%3A%2026-6%20%28league%20best%20record%29%2C%20as"
+  },
+  {
+   "n": 33,
+   "where": "The story",
+   "claim": "Visits the 15-15 Knicks",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_New_York_Knicks_season",
+   "source": "Wikipedia (Knicks season)",
+   "passage": "record 15–15 after December 23; December 25 San Antonio, Madison Square Garden",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_New_York_Knicks_season#:~:text=record%2015%E2%80%9315%20after%20December%2023%3B%20December%2025%20San"
+  },
+  {
+   "n": 34,
+   "where": "The story",
+   "claim": "Philadelphia, third in the East at 19-11",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "3 | Philadelphia 76ers | 19 | 11 | .633 | 3.0",
+   "deep": ""
+  },
+  {
+   "n": 35,
+   "where": "The story",
+   "claim": "Plays the 23-7 Lakers at Crypto.com Arena",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Los_Angeles_Lakers_season",
+   "source": "Wikipedia (Lakers season)",
+   "passage": "record 23–7 after December 23; December 25 vs Philadelphia, Crypto.com Arena",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Los_Angeles_Lakers_season#:~:text=record%2023%E2%80%937%20after%20December%2023%3B%20December%2025%20vs"
+  },
+  {
+   "n": 36,
+   "where": "The story",
+   "claim": "Celtics, Spurs, Knicks and Lakers all last played on Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics season)",
+   "passage": "Celtics Dec. 23 W 107–104 (OT) vs Portland; Spurs Dec. 23 W 94–90 at Brooklyn; Knicks Dec. 23 L 114–127 vs Utah; Lakers Dec. 23 L 110–132 vs Denver",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Celtics%20Dec.%2023%20W%20107%E2%80%93104%20%28OT%29%20vs%20Portland%3B"
+  },
+  {
+   "n": 37,
+   "where": "The story",
+   "claim": "New York lost 127-114 at home to Utah",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_New_York_Knicks_season",
+   "source": "Wikipedia (Knicks season)",
+   "passage": "December 23 Utah L 114–127, Madison Square Garden",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_New_York_Knicks_season#:~:text=December%2023%20Utah%20L%20114%E2%80%93127%2C%20Madison%20Square%20Garden"
+  },
+  {
+   "n": 38,
+   "where": "The story",
+   "claim": "The pages checked do not list tip-off times or the other two games",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "The season page does not give the specific Christmas matchups. The team game logs show no time or network for Dec. 25",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=The%20season%20page%20does%20not%20give%20the%20specific"
+  },
+  {
+   "n": 39,
+   "where": "The story",
+   "claim": "Wyoming beat Tulane 34-26 in the New Mexico Bowl in Albuquerque on Thursday",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_New_Mexico_Bowl",
+   "source": "Wikipedia (New Mexico Bowl)",
+   "passage": "December 24, 2026; University Stadium, Albuquerque, New Mexico; Wyoming 34, Tulane 26",
+   "deep": "https://en.wikipedia.org/wiki/2026_New_Mexico_Bowl#:~:text=December%2024%2C%202026%3B%20University%20Stadium%2C%20Albuquerque%2C%20New%20Mexico%3B"
+  },
+  {
+   "n": 40,
+   "where": "The story",
+   "claim": "QB Landon Sims and LB Ethan Stuhlsatz named MVPs",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_New_Mexico_Bowl",
+   "source": "Wikipedia (New Mexico Bowl)",
+   "passage": "Offensive: Landon Sims (Quarterback, Wyoming); Defensive: Ethan Stuhlsatz (Linebacker, Wyoming)",
+   "deep": "https://en.wikipedia.org/wiki/2026_New_Mexico_Bowl#:~:text=Offensive%3A%20Landon%20Sims%20%28Quarterback%2C%20Wyoming%29%3B%20Defensive%3A%20Ethan%20Stuhlsatz"
+  },
+  {
+   "n": 41,
+   "where": "The story",
+   "claim": "Later, in Honolulu, UNLV beat San Diego State 47-25 in the Hawaii Bowl",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Hawaii_Bowl",
+   "source": "Wikipedia (Hawaii Bowl)",
+   "passage": "December 24, 2026; Clarence T. C. Ching Athletics Complex, Honolulu; UNLV won 47–25. (Bowl list: New Mexico 2:30 p.m., Hawaii 7:00 p.m. EST)",
+   "deep": "https://en.wikipedia.org/wiki/2026_Hawaii_Bowl#:~:text=December%2024%2C%202026%3B%20Clarence%20T.%20C.%20Ching%20Athletics"
+  },
+  {
+   "n": 42,
+   "where": "The story",
+   "claim": "Quarterback Jackson Arnold was the Hawaii Bowl MVP",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Hawaii_Bowl",
+   "source": "Wikipedia (Hawaii Bowl)",
+   "passage": "MVP: Jackson Arnold, Quarterback for UNLV",
+   "deep": "https://en.wikipedia.org/wiki/2026_Hawaii_Bowl#:~:text=MVP%3A%20Jackson%20Arnold%2C%20Quarterback%20for%20UNLV"
+  },
+  {
+   "n": 43,
+   "where": "The story",
+   "claim": "Wyoming finishes 8-5 (issue's arithmetic)",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Wyoming Cowboys (7–5) pre-game, plus the bowl win",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Wyoming%20Cowboys%20%287%E2%80%935%29%20pre-game%2C%20plus%20the%20bowl%20win"
+  },
+  {
+   "n": 44,
+   "where": "The story",
+   "claim": "UNLV finishes 9-4 (issue's arithmetic)",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Hawaii_Bowl",
+   "source": "Wikipedia (Hawaii Bowl)",
+   "passage": "UNLV: 8–4 entering the game, plus the bowl win",
+   "deep": "https://en.wikipedia.org/wiki/2026_Hawaii_Bowl#:~:text=UNLV%3A%208%E2%80%934%20entering%20the%20game%2C%20plus%20the%20bowl"
+  },
+  {
+   "n": 45,
+   "where": "The story",
+   "claim": "Playoff resumes Wed., Dec. 30, Fiesta Bowl at 7:30 p.m. ET",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Fiesta Bowl (Dec 30, 7:30 p.m., Glendale, Arizona); 'All times are EST (UTC−5).'",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Fiesta%20Bowl%20%28Dec%2030%2C%207%3A30%20p.m.%2C%20Glendale%2C%20Arizona%29%3B"
+  },
+  {
+   "n": 46,
+   "where": "The story",
+   "claim": "No. 7 Miami, 12-2",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "No. 7 Miami Hurricanes (12–2)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=No.%207%20Miami%20Hurricanes%20%2812%E2%80%932%29"
+  },
+  {
+   "n": 47,
+   "where": "The story",
+   "claim": "Unbeaten No. 2 Utah, 13-0",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "No. 2 Utah Utes (13–0)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=No.%202%20Utah%20Utes%20%2813%E2%80%930%29"
+  },
+  {
+   "n": 48,
+   "where": "The story",
+   "claim": "The other three quarterfinals are on New Year's Day",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Cotton Bowl (Jan 1, 12:00 p.m.), Peach Bowl (Jan 1, 4:00 p.m.), Rose Bowl (Jan 1, 8:00 p.m.)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Cotton%20Bowl%20%28Jan%201%2C%2012%3A00%20p.m.%29%2C%20Peach%20Bowl"
+  },
+  {
+   "n": 49,
+   "where": "What comes next, item 1",
+   "claim": "Fri., Dec. 25, 1 p.m. ET: Packers at Bears, Soldier Field, Chicago",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears season)",
+   "passage": "December 25 | 12:00 p.m. (CT) | Green Bay Packers | Soldier Field",
+   "deep": ""
+  },
+  {
+   "n": 50,
+   "where": "What comes next, item 2",
+   "claim": "Fri., Dec. 25, 4:30 p.m. ET: Bills at Broncos, Netflix, in Denver",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Denver_Broncos_season",
+   "source": "Wikipedia (Broncos season)",
+   "passage": "December 25 | 2:30 p.m. (MT) | Buffalo Bills | Empower Field at Mile High | Netflix",
+   "deep": ""
+  },
+  {
+   "n": 51,
+   "where": "What comes next, item 3",
+   "claim": "Fri., Dec. 25, 8:15 p.m. ET: Rams at Seahawks, Fox, Lumen Field",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Seattle_Seahawks_season",
+   "source": "Wikipedia (Seahawks season)",
+   "passage": "December 25 | 5:15 p.m. (PT) | Los Angeles Rams | Lumen Field | Fox",
+   "deep": ""
+  },
+  {
+   "n": 52,
+   "where": "What comes next, item 4",
+   "claim": "Wed., Dec. 30, 7:30 p.m. ET: Fiesta Bowl, No. 7 Miami vs No. 2 Utah, Glendale, Arizona",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Fiesta Bowl (Dec 30, 7:30 p.m., Glendale, Arizona) No. 7 Miami vs No. 2 Utah",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Fiesta%20Bowl%20%28Dec%2030%2C%207%3A30%20p.m.%2C%20Glendale%2C%20Arizona%29"
+  },
+  {
+   "n": 53,
+   "where": "What comes next, item 5",
+   "claim": "Jan. 1 noon ET: Cotton, Iowa-Notre Dame",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Cotton Bowl (Jan 1, 12:00 p.m., Arlington, Texas) No. 11 Iowa vs No. 3 Notre Dame",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Cotton%20Bowl%20%28Jan%201%2C%2012%3A00%20p.m.%2C%20Arlington%2C%20Texas%29"
+  },
+  {
+   "n": 54,
+   "where": "What comes next, item 5",
+   "claim": "Jan. 1, 4 p.m. ET: Peach, BYU-Georgia",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Peach Bowl (Jan 1, 4:00 p.m., Atlanta) No. 8 BYU vs No. 1 Georgia",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Peach%20Bowl%20%28Jan%201%2C%204%3A00%20p.m.%2C%20Atlanta%29%20No."
+  },
+  {
+   "n": 55,
+   "where": "What comes next, item 5",
+   "claim": "Jan. 1, 8 p.m. ET: Rose, Texas-Wake Forest",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Rose Bowl (Jan 1, 8:00 p.m., Pasadena) No. 5 Texas vs No. 4 Wake Forest",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Rose%20Bowl%20%28Jan%201%2C%208%3A00%20p.m.%2C%20Pasadena%29%20No."
+  }
+ ],
+ "notes": []
+}

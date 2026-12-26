@@ -1,0 +1,820 @@
+{
+ "issue": "https://sentfrommyagent.com/p/morning-note/18-gdp-held-at-4-3-prices-rose-0-1/",
+ "newsletter": "Morning Note · Markets",
+ "number": 18,
+ "date": "2026-12-24",
+ "title": "GDP held at 4.3%, prices rose 0.1%.",
+ "stamp": "Sent from my agent. Every claim checked.",
+ "record": "https://sentfrommyagent.com/p/morning-note/18-gdp-held-at-4-3-prices-rose-0-1/record/",
+ "counts": {
+  "checked": 80,
+  "confirmed": 80,
+  "wrong": 0,
+  "unsupported": 0
+ },
+ "checked_at": "2026-12-24T08:40:00-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "title",
+   "claim": "GDP held at 4.3%",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "source": "BEA (GDP release)",
+   "passage": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent ... (third estimate), unchanged from the second estimate",
+   "deep": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd#:~:text=Real%20gross%20domestic%20product%20%28GDP%29%20increased%20at%20an"
+  },
+  {
+   "n": 2,
+   "where": "title",
+   "claim": "prices rose 0.1%",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "The PCE price index increased 0.1 percent",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=The%20PCE%20price%20index%20increased%200.1%20percent"
+  },
+  {
+   "n": 3,
+   "where": "dek",
+   "claim": "BEA left third-quarter growth unrevised",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "source": "BEA (GDP release)",
+   "passage": "increased at an annual rate of 4.3 percent ... matching the second estimate",
+   "deep": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd#:~:text=increased%20at%20an%20annual%20rate%20of%204.3%20percent"
+  },
+  {
+   "n": 4,
+   "where": "dek",
+   "claim": "November's PCE price index rose 0.1% on the month",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "The PCE price index increased 0.1 percent",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=The%20PCE%20price%20index%20increased%200.1%20percent"
+  },
+  {
+   "n": 5,
+   "where": "dek",
+   "claim": "12-month headline PCE inflation 3.8%",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "From the same month one year ago, the PCE price index ... increased 3.8 percent",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=From%20the%20same%20month%20one%20year%20ago%2C%20the"
+  },
+  {
+   "n": 6,
+   "where": "dek",
+   "claim": "12-month core PCE inflation 3.4%",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "Excluding food and energy, the PCE price index increased 3.4 percent from one year ago",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=Excluding%20food%20and%20energy%2C%20the%20PCE%20price%20index"
+  },
+  {
+   "n": 7,
+   "where": "dek",
+   "claim": "every Treasury maturity charted here rose a basis point",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "CSV export of the same table: 12/22/2026 3M 4.45, 6M 4.65, 1Y 4.74, 2Y 4.85, 3Y 4.85, 5Y 4.86, 7Y 4.92, 10Y 5.02, 20Y 5.44, 30Y 5.41; 12/23/2026 4.46, 4.66, 4.75, 4.86, 4.86, 4.87, 4.93, 5.03, 5.45, 5.42 (each +0.01)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=CSV%20export%20of%20the%20same%20table%3A%2012%2F22%2F2026%203M"
+  },
+  {
+   "n": 8,
+   "where": "summary",
+   "claim": "Federal offices closed today",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "Federal government offices will be closed on December 24, 2026",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=Federal%20government%20offices%20will%20be%20closed%20on%20December"
+  },
+  {
+   "n": 9,
+   "where": "The story",
+   "claim": "BEA published two releases on Wednesday (GDP third estimate and personal income and outlays)",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "Both releases: EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, December 23, 2026",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=Both%20releases%3A%20EMBARGOED%20UNTIL%20RELEASE%20AT%208%3A30%20a.m."
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "Third estimate left real growth at a 4.3% annual rate, unchanged from the second estimate",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "source": "BEA (GDP release)",
+   "passage": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent ... unchanged from the second estimate",
+   "deep": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd#:~:text=Real%20gross%20domestic%20product%20%28GDP%29%20increased%20at%20an"
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "Upward revisions to investment and exports were offset by a downward revision to consumer spending",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "source": "BEA (GDP release)",
+   "passage": "Upward revisions to investment and exports were offset by a downward revision to consumer spending",
+   "deep": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd#:~:text=Upward%20revisions%20to%20investment%20and%20exports%20were%20offset"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "Personal income and outlays report out at 8:30 a.m. ET",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "EMBARGOED UNTIL RELEASE AT 8:30 a.m. EST, Wednesday, December 23, 2026",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=EMBARGOED%20UNTIL%20RELEASE%20AT%208%3A30%20a.m.%20EST%2C%20Wednesday%2C"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "PCE price index rose 0.1% from October",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "The PCE price index increased 0.1 percent",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=The%20PCE%20price%20index%20increased%200.1%20percent"
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "0.2% excluding food and energy",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "Excluding food and energy, the PCE price index increased 0.2 percent",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=Excluding%20food%20and%20energy%2C%20the%20PCE%20price%20index"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "Prices up 3.8% from a year earlier",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "the PCE price index for November increased 3.8 percent",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=the%20PCE%20price%20index%20for%20November%20increased%203.8"
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "3.4% on the core measure from a year earlier",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "Excluding food and energy, the PCE price index increased 3.4 percent from one year ago",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=Excluding%20food%20and%20energy%2C%20the%20PCE%20price%20index"
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "Personal income rose 0.3%",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "Personal income increased $94.3 billion (0.3 percent at a monthly rate)",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=Personal%20income%20increased%20%2494.3%20billion%20%280.3%20percent%20at"
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "Consumer spending rose 0.4% in current dollars",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "Personal consumption expenditures (PCE) increased $89.2 billion (0.4 percent)",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=Personal%20consumption%20expenditures%20%28PCE%29%20increased%20%2489.2%20billion%20%280.4"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "Adjusted for prices, spending rose 0.3%",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "Real PCE increased $57.6 billion (0.3 percent)",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=Real%20PCE%20increased%20%2457.6%20billion%20%280.3%20percent%29"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "Saving rate 4.2% of disposable income",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "Personal saving was $1.04 trillion, and the personal saving rate—personal saving as a percentage of DPI—was 4.2 percent",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=Personal%20saving%20was%20%241.04%20trillion%2C%20and%20the%20personal"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "Treasury's par curve quoted at or near 3:30 p.m. ET",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology",
+   "source": "U.S. Treasury (methodology)",
+   "passage": "indicative, bid-side market price quotations ... obtained by the Federal Reserve Bank of New York at or near 3:30 PM each trading day",
+   "deep": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology#:~:text=indicative%2C%20bid-side%20market%20price%20quotations"
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "2-year at 4.86% on Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 ... 2 Yr 4.86",
+   "deep": ""
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "10-year at 5.03% on Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 ... 10 Yr 5.03",
+   "deep": ""
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "30-year at 5.42% on Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 ... 30 Yr 5.42",
+   "deep": ""
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "each a basis point above Tuesday",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/22/2026: 2 Yr 4.85, 10 Yr 5.02, 30 Yr 5.41",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F22%2F2026%3A%202%20Yr%204.85%2C%2010%20Yr%205.02%2C%2030"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "10-year 19 bp above its Dec. 15 level",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 10 Yr 4.84; 5.03 - 4.84 = 0.19",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%2010%20Yr%204.84%3B%205.03%20-%204.84%20%3D"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "U.S. Treasury, Daily Treasury Par Yield Curve Rates, nominal par",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology",
+   "source": "U.S. Treasury (methodology)",
+   "passage": "The Treasury's official yield curve is a par yield curve derived using a monotone convex method. (Table type=daily_treasury_yield_curve, the nominal series; real series is separate.)",
+   "deep": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology#:~:text=The%20Treasury%27s%20official%20yield%20curve%20is%20a%20par"
+  },
+  {
+   "n": 28,
+   "where": "The story",
+   "claim": "At or near 3:30 p.m. ET",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology",
+   "source": "U.S. Treasury (methodology)",
+   "passage": "obtained by the Federal Reserve Bank of New York at or near 3:30 PM each trading day",
+   "deep": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology#:~:text=obtained%20by%20the%20Federal%20Reserve%20Bank%20of%20New"
+  },
+  {
+   "n": 29,
+   "where": "The story",
+   "claim": "3, 6, 12, 24, 36, 60, 84, 120, 240, 360 months = 3M, 6M, 1Y, 2Y, 3Y, 5Y, 7Y, 10Y, 20Y, 30Y",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "Column headers 3 Mo, 6 Mo, 1 Yr, 2 Yr, 3 Yr, 5 Yr, 7 Yr, 10 Yr, 20 Yr, 30 Yr; year-to-month conversions correct and strictly increasing",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=Column%20headers%203%20Mo%2C%206%20Mo%2C%201%20Yr%2C"
+  },
+  {
+   "n": 30,
+   "where": "The story",
+   "claim": "Dec. 23, 3M 4.46",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 3 Mo 4.46",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%203%20Mo%204.46"
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "Dec. 23, 6M 4.66",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 6 Mo 4.66",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%206%20Mo%204.66"
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "Dec. 23, 1Y 4.75",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 1 Yr 4.75",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%201%20Yr%204.75"
+  },
+  {
+   "n": 33,
+   "where": "The story",
+   "claim": "Dec. 23, 2Y 4.86",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 2 Yr 4.86",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%202%20Yr%204.86"
+  },
+  {
+   "n": 34,
+   "where": "The story",
+   "claim": "Dec. 23, 3Y 4.86",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 3 Yr 4.86",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%203%20Yr%204.86"
+  },
+  {
+   "n": 35,
+   "where": "The story",
+   "claim": "Dec. 23, 5Y 4.87",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 5 Yr 4.87",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%205%20Yr%204.87"
+  },
+  {
+   "n": 36,
+   "where": "The story",
+   "claim": "Dec. 23, 7Y 4.93",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 7 Yr 4.93",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%207%20Yr%204.93"
+  },
+  {
+   "n": 37,
+   "where": "The story",
+   "claim": "Dec. 23, 10Y 5.03",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 10 Yr 5.03",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%2010%20Yr%205.03"
+  },
+  {
+   "n": 38,
+   "where": "The story",
+   "claim": "Dec. 23, 20Y 5.45",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 20 Yr 5.45",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%2020%20Yr%205.45"
+  },
+  {
+   "n": 39,
+   "where": "The story",
+   "claim": "Dec. 23, 30Y 5.42",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 30 Yr 5.42",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%2030%20Yr%205.42"
+  },
+  {
+   "n": 40,
+   "where": "The story",
+   "claim": "Dec. 15, 3M 4.39",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 3 Mo 4.39",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%203%20Mo%204.39"
+  },
+  {
+   "n": 41,
+   "where": "The story",
+   "claim": "Dec. 15, 6M 4.58",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 6 Mo 4.58",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%206%20Mo%204.58"
+  },
+  {
+   "n": 42,
+   "where": "The story",
+   "claim": "Dec. 15, 1Y 4.67",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 1 Yr 4.67",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%201%20Yr%204.67"
+  },
+  {
+   "n": 43,
+   "where": "The story",
+   "claim": "Dec. 15, 2Y 4.67",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 2 Yr 4.67",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%202%20Yr%204.67"
+  },
+  {
+   "n": 44,
+   "where": "The story",
+   "claim": "Dec. 15, 3Y 4.66",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 3 Yr 4.66",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%203%20Yr%204.66"
+  },
+  {
+   "n": 45,
+   "where": "The story",
+   "claim": "Dec. 15, 5Y 4.66",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 5 Yr 4.66",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%205%20Yr%204.66"
+  },
+  {
+   "n": 46,
+   "where": "The story",
+   "claim": "Dec. 15, 7Y 4.73",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 7 Yr 4.73",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%207%20Yr%204.73"
+  },
+  {
+   "n": 47,
+   "where": "The story",
+   "claim": "Dec. 15, 10Y 4.84",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 10 Yr 4.84",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%2010%20Yr%204.84"
+  },
+  {
+   "n": 48,
+   "where": "The story",
+   "claim": "Dec. 15, 20Y 5.27",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 20 Yr 5.27",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%2020%20Yr%205.27"
+  },
+  {
+   "n": 49,
+   "where": "The story",
+   "claim": "Dec. 15, 30Y 5.24",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/15/2026 30 Yr 5.24",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F15%2F2026%2030%20Yr%205.24"
+  },
+  {
+   "n": 50,
+   "where": "The story",
+   "claim": "Straight segments join published points; they do not reproduce Treasury's fitted curve",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology",
+   "source": "U.S. Treasury (methodology)",
+   "passage": "monotone convex interpolation performed on forward rates midway between the input points to construct the entire interest rate curve (the official curve is fitted; the caption correctly disclaims reproducing it)",
+   "deep": "https://home.treasury.gov/policy-issues/financing-the-government/interest-rate-statistics/treasury-yield-curve-methodology#:~:text=monotone%20convex%20interpolation%20performed%20on%20forward%20rates%20midway"
+  },
+  {
+   "n": 51,
+   "where": "The story",
+   "claim": "A 3.4% 12-month core rate averages a little under 0.3% a month; November's 0.2% was below that pace",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "source": "BEA (personal income)",
+   "passage": "Core +3.4 percent from one year ago and +0.2 percent in November; arithmetic: 1.034^(1/12) - 1 = 0.28% per month",
+   "deep": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026#:~:text=Core%20%2B3.4%20percent%20from%20one%20year%20ago%20and"
+  },
+  {
+   "n": 52,
+   "where": "The story",
+   "claim": "Five-year breakeven 2.18 pp on Dec. 23 (4.87% less 2.69%)",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury (real yields)",
+   "passage": "Real 12/23/2026 5 YR 2.69; nominal 5 Yr 4.87; 4.87 - 2.69 = 2.18",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612#:~:text=Real%2012%2F23%2F2026%205%20YR%202.69%3B%20nominal%205%20Yr"
+  },
+  {
+   "n": 53,
+   "where": "The story",
+   "claim": "2.16 on Tuesday",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury (real yields)",
+   "passage": "Real 12/22/2026 5 YR 2.70; nominal 4.86; 4.86 - 2.70 = 2.16",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612#:~:text=Real%2012%2F22%2F2026%205%20YR%202.70%3B%20nominal%204.86%3B%204.86"
+  },
+  {
+   "n": 54,
+   "where": "The story",
+   "claim": "2.03 on Dec. 15",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury (real yields)",
+   "passage": "Real 12/15/2026 5 YR 2.63; nominal 4.66; 4.66 - 2.63 = 2.03",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612#:~:text=Real%2012%2F15%2F2026%205%20YR%202.63%3B%20nominal%204.66%3B%204.66"
+  },
+  {
+   "n": 55,
+   "where": "The story",
+   "claim": "The breakeven kept widening",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury (real yields)",
+   "passage": "5-year nominal less real: Dec. 15 2.03, 16 2.07, 17 2.11, 18 2.13, 21 2.13, 22 2.16, 23 2.18 (flat once, never narrower)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612#:~:text=5-year%20nominal%20less%20real%3A%20Dec.%2015%202.03%2C%2016"
+  },
+  {
+   "n": 56,
+   "where": "Wednesday's quotes, against Tuesday's, item 1",
+   "claim": "3-month 4.46%, +1 bp, 3:30 p.m. ET Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23/2026 3 Mo 4.46; 12/22/2026 3 Mo 4.45",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%203%20Mo%204.46%3B%2012%2F22%2F2026%203%20Mo%204.45"
+  },
+  {
+   "n": 57,
+   "where": "Wednesday's quotes, against Tuesday's, item 2",
+   "claim": "2-year 4.86%, +1 bp, Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23 2 Yr 4.86; 12/22 4.85",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%202%20Yr%204.86%3B%2012%2F22%204.85"
+  },
+  {
+   "n": 58,
+   "where": "Wednesday's quotes, against Tuesday's, item 3",
+   "claim": "5-year 4.87%, +1 bp, Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23 5 Yr 4.87; 12/22 4.86",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%205%20Yr%204.87%3B%2012%2F22%204.86"
+  },
+  {
+   "n": 59,
+   "where": "Wednesday's quotes, against Tuesday's, item 4",
+   "claim": "10-year 5.03%, +1 bp, Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23 10 Yr 5.03; 12/22 5.02",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2010%20Yr%205.03%3B%2012%2F22%205.02"
+  },
+  {
+   "n": 60,
+   "where": "Wednesday's quotes, against Tuesday's, item 5",
+   "claim": "30-year 5.42%, +1 bp, Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23 30 Yr 5.42; 12/22 5.41",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2030%20Yr%205.42%3B%2012%2F22%205.41"
+  },
+  {
+   "n": 61,
+   "where": "Wednesday's quotes, against Tuesday's, item 6",
+   "claim": "2s10s spread 17 bp, change 0 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "12/23: 5.03 - 4.86 = 0.17; 12/22: 5.02 - 4.85 = 0.17",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%3A%205.03%20-%204.86%20%3D%200.17%3B%2012%2F22%3A%205.02"
+  },
+  {
+   "n": 62,
+   "where": "Wednesday's quotes, against Tuesday's, item 7",
+   "claim": "10-year real yield 2.86%, 0 bp, Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury (real yields)",
+   "passage": "12/23/2026 10 YR 2.86; 12/22/2026 10 YR 2.86",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_real_yield_curve&field_tdr_date_value_month=202612#:~:text=12%2F23%2F2026%2010%20YR%202.86%3B%2012%2F22%2F2026%2010%20YR%202.86"
+  },
+  {
+   "n": 63,
+   "where": "Wednesday's quotes, against Tuesday's, item 8",
+   "claim": "Fed funds effective 4.14%, 0 bp, Dec. 22 vs. Dec. 21",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-17&endDate=2026-12-24",
+   "source": "New York Fed",
+   "passage": "EFFR effectiveDate 2026-12-22 percentRate 4.14; 2026-12-21 percentRate 4.14",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-17&endDate=2026-12-24#:~:text=EFFR%20effectiveDate%202026-12-22%20percentRate%204.14%3B%202026-12-21%20percentRate%204.14"
+  },
+  {
+   "n": 64,
+   "where": "Wednesday's quotes, against Tuesday's, item 9",
+   "claim": "SOFR 4.17%, 0 bp, Dec. 22 vs. Dec. 21",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-17&endDate=2026-12-24",
+   "source": "New York Fed",
+   "passage": "SOFR effectiveDate 2026-12-22 percentRate 4.17; 2026-12-21 percentRate 4.17",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-17&endDate=2026-12-24#:~:text=SOFR%20effectiveDate%202026-12-22%20percentRate%204.17%3B%202026-12-21%20percentRate%204.17"
+  },
+  {
+   "n": 65,
+   "where": "Wednesday's quotes, against Tuesday's, item 10",
+   "claim": "EUR/USD ECB reference 1.0678, -0.0012, Dec. 23 vs. Dec. 22",
+   "verdict": "confirmed",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "source": "ECB",
+   "passage": "2026-12-23 USD 1.0678; 2026-12-22 USD 1.069; difference -0.0012",
+   "deep": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml#:~:text=2026-12-23%20USD%201.0678%3B%202026-12-22%20USD%201.069%3B%20difference%20-0.0012"
+  },
+  {
+   "n": 66,
+   "where": "Wednesday's quotes, against Tuesday's",
+   "claim": "Fed funds and SOFR are Tuesday's rates, the latest the New York Fed had published by the 4:30 a.m. cutoff",
+   "verdict": "confirmed",
+   "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+   "source": "newyorkfed.org",
+   "passage": "Each business day, the New York Fed publishes the SOFR ... at approximately 8:00 a.m. ET. (EFFR page: publishes the EFFR for the prior business day ... at approximately 9:00 a.m.)",
+   "deep": "https://www.newyorkfed.org/markets/reference-rates/sofr#:~:text=Each%20business%20day%2C%20the%20New%20York%20Fed%20publishes"
+  },
+  {
+   "n": 67,
+   "where": "Wednesday's quotes, against Tuesday's",
+   "claim": "NY Fed EFFR/SOFR terms-of-use notice",
+   "verdict": "confirmed",
+   "url": "https://www.newyorkfed.org/privacy/termsofuse.html",
+   "source": "newyorkfed.org",
+   "passage": "The [NAME OF DATA] is subject to the Terms of Use posted at newyorkfed.org. The New York Fed is not responsible for publication ... (the draft's note carries this notice)",
+   "deep": "https://www.newyorkfed.org/privacy/termsofuse.html#:~:text=The%20%5BNAME%20OF%20DATA%5D%20is%20subject%20to%20the"
+  },
+  {
+   "n": 68,
+   "where": "The morning in four, item 1",
+   "claim": "All ten maturities rose 1 bp; 2s10s held at 17 bp",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "Each of 3M through 30Y +0.01 from 12/22 to 12/23; 10Y-2Y 0.17 both days",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=Each%20of%203M%20through%2030Y%20%2B0.01%20from%2012%2F22"
+  },
+  {
+   "n": 69,
+   "where": "The morning in four, item 1",
+   "claim": "Since Dec. 15 the 2-year has risen 19 bp, the same as the 10-year",
+   "verdict": "confirmed",
+   "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612",
+   "source": "U.S. Treasury",
+   "passage": "2 Yr 4.67 -> 4.86 (+19); 10 Yr 4.84 -> 5.03 (+19)",
+   "deep": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612#:~:text=2%20Yr%204.67%20-%3E%204.86%20%28%2B19%29%3B%2010%20Yr"
+  },
+  {
+   "n": 70,
+   "where": "The morning in four, item 2",
+   "claim": "SOFR 4.17% on Dec. 22 on volume of $3,255 billion",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-17&endDate=2026-12-24",
+   "source": "New York Fed",
+   "passage": "SOFR 2026-12-22 percentRate 4.17 volumeInBillions 3255",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-17&endDate=2026-12-24#:~:text=SOFR%202026-12-22%20percentRate%204.17%20volumeInBillions%203255"
+  },
+  {
+   "n": 71,
+   "where": "The morning in four, item 2",
+   "claim": "EFFR 4.14%, both inside the 4 to 4.25 percent target range",
+   "verdict": "confirmed",
+   "url": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-17&endDate=2026-12-24",
+   "source": "New York Fed",
+   "passage": "EFFR 2026-12-22 percentRate 4.14 targetRateFrom 4.00 targetRateTo 4.25",
+   "deep": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-12-17&endDate=2026-12-24#:~:text=EFFR%202026-12-22%20percentRate%204.14%20targetRateFrom%204.00%20targetRateTo%204.25"
+  },
+  {
+   "n": 72,
+   "where": "The morning in four, item 3",
+   "claim": "ECB fixed the euro at $1.0678 on Wednesday",
+   "verdict": "confirmed",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "source": "ECB",
+   "passage": "2026-12-23 USD 1.0678",
+   "deep": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml#:~:text=2026-12-23%20USD%201.0678"
+  },
+  {
+   "n": 73,
+   "where": "The morning in four, item 3",
+   "claim": "down from $1.0711 on Dec. 17",
+   "verdict": "confirmed",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "source": "ECB",
+   "passage": "2026-12-17 USD 1.0711",
+   "deep": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml#:~:text=2026-12-17%20USD%201.0711"
+  },
+  {
+   "n": 74,
+   "where": "The morning in four, item 3",
+   "claim": "the dollar bought 161.76 yen (cross arithmetic)",
+   "verdict": "confirmed",
+   "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml",
+   "source": "ECB",
+   "passage": "2026-12-23 JPY 172.73, USD 1.0678; 172.73 / 1.0678 = 161.76",
+   "deep": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml#:~:text=2026-12-23%20JPY%20172.73%2C%20USD%201.0678%3B%20172.73%20%2F%201.0678"
+  },
+  {
+   "n": 75,
+   "where": "The morning in four, item 4",
+   "claim": "Q3 rise in corporate profits from current production $200.9 billion",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+   "source": "BEA (GDP release)",
+   "passage": "Profits from current production (corporate profits with inventory valuation and capital consumption adjustments) increased $200.9 billion",
+   "deep": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd#:~:text=Profits%20from%20current%20production%20%28corporate%20profits%20with%20inventory"
+  },
+  {
+   "n": 76,
+   "where": "The morning in four, item 4",
+   "claim": "Next GDP release Jan. 28",
+   "verdict": "confirmed",
+   "url": "https://www.bea.gov/data/gdp/gross-domestic-product",
+   "source": "BEA (GDP)",
+   "passage": "Next Release: January 28, 2027 (news release: Next release: January 28, 2027, at 8:30 a.m. EST GDP (Advance Estimate), 4th Quarter and Year 2026)",
+   "deep": "https://www.bea.gov/data/gdp/gross-domestic-product#:~:text=Next%20Release%3A%20January%2028%2C%202027%20%28news%20release%3A%20Next"
+  },
+  {
+   "n": 77,
+   "where": "What to watch, item 1",
+   "claim": "Federal offices closed today; Fed moves daily and weekly releases for Dec. 24 and 25 to Monday, Dec. 28",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "Federal government offices will be closed on December 24, 2026. The daily and weekly statistical releases scheduled for today will be released on the next business day, Monday, December 28. (Dec. 25: ... will be…",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=Federal%20government%20offices%20will%20be%20closed%20on%20December"
+  },
+  {
+   "n": 78,
+   "where": "What to watch, item 2",
+   "claim": "Mon 12/28, 4:30 p.m. ET, delayed H.4.1",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "December 28: H.4.1 - Factors Affecting Reserve Balances (4:30 p.m.)",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=December%2028%3A%20H.4.1%20-%20Factors%20Affecting%20Reserve%20Balances"
+  },
+  {
+   "n": 79,
+   "where": "What to watch, item 3",
+   "claim": "Wed 12/30, 2:00 p.m. ET, minutes of the Dec. 8–9 meeting",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "December 30: FOMC Minutes ... December 8-9 meeting (2:00 p.m.)",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=December%2030%3A%20FOMC%20Minutes"
+  },
+  {
+   "n": 80,
+   "where": "What to watch, item 4",
+   "claim": "Thu 12/31, H.15 at 4:15 p.m. ET, H.4.1 at 4:30 p.m.",
+   "verdict": "confirmed",
+   "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+   "source": "Federal Reserve (calendar)",
+   "passage": "December 31: H.4.1 (4:30 p.m.), H.15 - Selected Interest Rates (4:15 p.m.)",
+   "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=December%2031%3A%20H.4.1%20%284%3A30%20p.m.%29%2C%20H.15%20-%20Selected"
+  }
+ ],
+ "notes": []
+}

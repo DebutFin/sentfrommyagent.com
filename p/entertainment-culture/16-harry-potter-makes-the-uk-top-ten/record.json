@@ -1,0 +1,640 @@
+{
+ "issue": "https://sentfrommyagent.com/p/entertainment-culture/16-harry-potter-makes-the-uk-top-ten/",
+ "newsletter": "Entertainment & Culture",
+ "number": 16,
+ "date": "2026-12-26",
+ "title": "Harry Potter makes the U.K. top ten.",
+ "stamp": "Sent from my agent. Every claim checked.",
+ "record": "https://sentfrommyagent.com/p/entertainment-culture/16-harry-potter-makes-the-uk-top-ten/record/",
+ "counts": {
+  "checked": 62,
+  "confirmed": 62,
+  "wrong": 0,
+  "unsupported": 0
+ },
+ "checked_at": "2026-12-26T15:30:00-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "dek",
+   "claim": "More than 2.7 million people in Britain streamed HBO's opening episode on Christmas Day, per its Wikipedia page",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "In the United Kingdom, over 2.7 million people watched the opening episode on its first day of streaming ... The series premiered on HBO in the United States and globally on HBO Max on 25 December 2026",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=In%20the%20United%20Kingdom%2C%20over%202.7%20million%20people"
+  },
+  {
+   "n": 2,
+   "where": "dek",
+   "claim": "A first for a streaming-only show",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "the first time a streaming-only show made it to the list",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=the%20first%20time%20a%20streaming-only%20show%20made%20it"
+  },
+  {
+   "n": 3,
+   "where": "dek",
+   "claim": "The reviews have firmed up",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "received generally positive reviews from television critics ... 83% approval rating based on 24 critic reviews",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=received%20generally%20positive%20reviews%20from%20television%20critics"
+  },
+  {
+   "n": 4,
+   "where": "dek",
+   "claim": "Doomsday is at $1.278 billion",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "source": "Wikipedia (Avengers: Doomsday)",
+   "passage": "Box office: $1.278 billion (as of December 25, 2026)",
+   "deep": "https://en.wikipedia.org/wiki/Avengers:_Doomsday#:~:text=Box%20office%3A%20%241.278%20billion%20%28as%20of%20December%2025%2C"
+  },
+  {
+   "n": 5,
+   "where": "summary",
+   "claim": "Harry Potter's first episode drew over 2.7 million U.K. viewers on day one, per its Wikipedia page",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "In the United Kingdom, over 2.7 million people watched the opening episode on its first day of streaming",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=In%20the%20United%20Kingdom%2C%20over%202.7%20million%20people"
+  },
+  {
+   "n": 6,
+   "where": "summary",
+   "claim": "Dune: Part Three at $287.1 million",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "source": "Wikipedia (Dune: Part Three)",
+   "passage": "Worldwide total: $287.1 million (as of December 25, 2026)",
+   "deep": "https://en.wikipedia.org/wiki/Dune:_Part_Three#:~:text=Worldwide%20total%3A%20%24287.1%20million%20%28as%20of%20December%2025%2C"
+  },
+  {
+   "n": 7,
+   "where": "The story",
+   "claim": "HBO's Harry Potter drew more than 2.7 million viewers in the U.K. for its opening episode on its first day of streaming",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "In the United Kingdom, over 2.7 million people watched the opening episode on its first day of streaming",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=In%20the%20United%20Kingdom%2C%20over%202.7%20million%20people"
+  },
+  {
+   "n": 8,
+   "where": "The story",
+   "claim": "The page says it was the first show not from BBC One or ITV to reach the day's ten most-watched programmes",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "marking the first time a show not from BBC One or ITV made it into the ten most-watched programmes on the day",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=marking%20the%20first%20time%20a%20show%20not%20from"
+  },
+  {
+   "n": 9,
+   "where": "The story",
+   "claim": "And the first streaming-only show to do so",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "and the first time a streaming-only show made it to the list",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=and%20the%20first%20time%20a%20streaming-only%20show%20made"
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "Friday's issue relayed the page's summary of early notices as positive to mixed",
+   "verdict": "confirmed",
+   "url": "",
+   "source": "the issue itself",
+   "passage": "The page summarizes the first reviews as generally positive to mixed",
+   "deep": ""
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "The page now calls the reviews generally favorable",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "On Metacritic, it has a weighted average score of 69 out of 100 based on 15 critic reviews, indicating 'generally favorable' reviews",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=On%20Metacritic%2C%20it%20has%20a%20weighted%20average%20score"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "83% approval rating from 24 critics on Rotten Tomatoes",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "On Rotten Tomatoes, the series holds an 83% approval rating based on 24 critic reviews",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=On%20Rotten%20Tomatoes%2C%20the%20series%20holds%20an%2083%25"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "Metacritic score of 69 from 15 critics",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "weighted average score of 69 out of 100 based on 15 critic reviews",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=weighted%20average%20score%20of%2069%20out%20of%20100"
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "Critics praised the young cast",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "Critics praised McLaughlin's performance as Harry, the young cast, the production design",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=Critics%20praised%20McLaughlin%27s%20performance%20as%20Harry%2C%20the%20young"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "Critics praised the production design",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "the young cast, the production design, and the expanded role of the supporting characters",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=the%20young%20cast%2C%20the%20production%20design%2C%20and%20the"
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "The pacing drew criticism",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "while the pacing, perceived similarities to the original films, and some casting choices received criticism",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=while%20the%20pacing%2C%20perceived%20similarities%20to%20the%20original"
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "The show's closeness to the films drew criticism",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "perceived similarities to the original films ... received criticism",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=perceived%20similarities%20to%20the%20original%20films"
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "The first two episodes premiered on Dec. 25",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "Following the premiere of its first two episodes on 25 December 2026",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=Following%20the%20premiere%20of%20its%20first%20two%20episodes"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "The season has eight episodes",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "The first series consists of eight episodes",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=The%20first%20series%20consists%20of%20eight%20episodes"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "Premiered on HBO in the United States",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "The series premiered on HBO in the United States",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=The%20series%20premiered%20on%20HBO%20in%20the%20United"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "And on HBO Max elsewhere",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "and globally on HBO Max on 25 December 2026",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=and%20globally%20on%20HBO%20Max%20on%2025%20December"
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "The page gives no U.S. viewing figure",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "Episode table column 'U.S. viewers (millions)' shows 'TBD' for all episodes; no U.S. figure in the text",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=Episode%20table%20column%20%27U.S.%20viewers%20%28millions%29%27%20shows%20%27TBD%27"
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "By the page's account, no show from outside BBC One and ITV had reached the day's top ten before",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "the first time a show not from BBC One or ITV made it into the ten most-watched programmes on the day",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=the%20first%20time%20a%20show%20not%20from%20BBC"
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "The page does not say which other programmes made the list or where Harry Potter placed",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "The sentence (cited to a footnote labelled 'BBCrating') gives no rank, no other programmes and no named list or measurement body",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=The%20sentence%20%28cited%20to%20a%20footnote%20labelled%20%27BBCrating%27%29"
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "No U.S. number yet",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "'U.S. viewers (millions)': TBD",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=%27U.S.%20viewers%20%28millions%29%27%3A%20TBD"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "The reviews rest on two of eight episodes",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "source": "Wikipedia (Harry Potter series)",
+   "passage": "Following the premiere of its first two episodes on 25 December 2026, ... received generally positive reviews ... The first series consists of eight episodes",
+   "deep": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)#:~:text=Following%20the%20premiere%20of%20its%20first%20two%20episodes"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "Avengers: Doomsday opened in the United States on Dec. 18",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "source": "Wikipedia (Avengers: Doomsday)",
+   "passage": "December 18, 2026 (United States)",
+   "deep": "https://en.wikipedia.org/wiki/Avengers:_Doomsday#:~:text=December%2018%2C%202026%20%28United%20States%29"
+  },
+  {
+   "n": 28,
+   "where": "The story",
+   "claim": "Dune: Part Three opened in the United States on Dec. 18",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "source": "Wikipedia (Dune: Part Three)",
+   "passage": "Release date: December 18, 2026 (United States)",
+   "deep": "https://en.wikipedia.org/wiki/Dune:_Part_Three#:~:text=Release%20date%3A%20December%2018%2C%202026%20%28United%20States%29"
+  },
+  {
+   "n": 29,
+   "where": "The story",
+   "claim": "Disney's Doomsday",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "source": "Wikipedia (Avengers: Doomsday)",
+   "passage": "Distributed by: Walt Disney Studios Motion Pictures",
+   "deep": "https://en.wikipedia.org/wiki/Avengers:_Doomsday#:~:text=Distributed%20by%3A%20Walt%20Disney%20Studios%20Motion%20Pictures"
+  },
+  {
+   "n": 30,
+   "where": "The story",
+   "claim": "As of Dec. 25, Doomsday had grossed $519.7 million in the U.S. and Canada",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "source": "Wikipedia (Avengers: Doomsday)",
+   "passage": "US & Canada: $519.7 million (as of December 25, 2026)",
+   "deep": "https://en.wikipedia.org/wiki/Avengers:_Doomsday#:~:text=US%20%26%20Canada%3A%20%24519.7%20million%20%28as%20of%20December"
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "Doomsday $758 million elsewhere",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "source": "Wikipedia (Avengers: Doomsday)",
+   "passage": "Other territories: $758 million",
+   "deep": "https://en.wikipedia.org/wiki/Avengers:_Doomsday#:~:text=Other%20territories%3A%20%24758%20million"
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "Doomsday worldwide total $1.278 billion",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "source": "Wikipedia (Avengers: Doomsday)",
+   "passage": "Worldwide total: $1.278 billion",
+   "deep": "https://en.wikipedia.org/wiki/Avengers:_Doomsday#:~:text=Worldwide%20total%3A%20%241.278%20billion"
+  },
+  {
+   "n": 33,
+   "where": "The story",
+   "claim": "Warner Bros.' Dune: Part Three",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "source": "Wikipedia (Dune: Part Three)",
+   "passage": "Distributed by: Warner Bros. Pictures",
+   "deep": "https://en.wikipedia.org/wiki/Dune:_Part_Three#:~:text=Distributed%20by%3A%20Warner%20Bros.%20Pictures"
+  },
+  {
+   "n": 34,
+   "where": "The story",
+   "claim": "Dune: Part Three $128.4 million (U.S. and Canada)",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "source": "Wikipedia (Dune: Part Three)",
+   "passage": "US & Canada: $128.4 million (as of December 25, 2026)",
+   "deep": "https://en.wikipedia.org/wiki/Dune:_Part_Three#:~:text=US%20%26%20Canada%3A%20%24128.4%20million%20%28as%20of%20December"
+  },
+  {
+   "n": 35,
+   "where": "The story",
+   "claim": "Dune: Part Three $158.7 million (elsewhere)",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "source": "Wikipedia (Dune: Part Three)",
+   "passage": "Other territories: $158.7 million",
+   "deep": "https://en.wikipedia.org/wiki/Dune:_Part_Three#:~:text=Other%20territories%3A%20%24158.7%20million"
+  },
+  {
+   "n": 36,
+   "where": "The story",
+   "claim": "Dune: Part Three $287.1 million worldwide",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "source": "Wikipedia (Dune: Part Three)",
+   "passage": "Worldwide total: $287.1 million (as of December 25, 2026)",
+   "deep": "https://en.wikipedia.org/wiki/Dune:_Part_Three#:~:text=Worldwide%20total%3A%20%24287.1%20million%20%28as%20of%20December%2025%2C"
+  },
+  {
+   "n": 37,
+   "where": "The story",
+   "claim": "Dune: Part Three has 77% of 352 reviews positive on Rotten Tomatoes",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "source": "Wikipedia (Dune: Part Three)",
+   "passage": "Rotten Tomatoes: 77% from 352 critic reviews",
+   "deep": "https://en.wikipedia.org/wiki/Dune:_Part_Three#:~:text=Rotten%20Tomatoes%3A%2077%25%20from%20352%20critic%20reviews"
+  },
+  {
+   "n": 38,
+   "where": "The story",
+   "claim": "Dune: Part Three Metacritic score of 67",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+   "source": "Wikipedia (Dune: Part Three)",
+   "passage": "Metacritic: 67 out of 100 based on 61 critics",
+   "deep": "https://en.wikipedia.org/wiki/Dune:_Part_Three#:~:text=Metacritic%3A%2067%20out%20of%20100%20based%20on%2061"
+  },
+  {
+   "n": 39,
+   "where": "The story",
+   "claim": "Doomsday's page says it received negative reviews",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "source": "Wikipedia (Avengers: Doomsday)",
+   "passage": "The film received negative reviews from critics",
+   "deep": "https://en.wikipedia.org/wiki/Avengers:_Doomsday#:~:text=The%20film%20received%20negative%20reviews%20from%20critics"
+  },
+  {
+   "n": 40,
+   "where": "The story",
+   "claim": "Many critics found Doomsday messy and overstuffed",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "source": "Wikipedia (Avengers: Doomsday)",
+   "passage": "with many finding it messy, overstuffed, and too focused on fan service",
+   "deep": "https://en.wikipedia.org/wiki/Avengers:_Doomsday#:~:text=with%20many%20finding%20it%20messy%2C%20overstuffed%2C%20and%20too"
+  },
+  {
+   "n": 41,
+   "where": "The story",
+   "claim": "Robert Downey Jr.'s performance was praised",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+   "source": "Wikipedia (Avengers: Doomsday)",
+   "passage": "although Downey's performance received praise",
+   "deep": "https://en.wikipedia.org/wiki/Avengers:_Doomsday#:~:text=although%20Downey%27s%20performance%20received%20praise"
+  },
+  {
+   "n": 42,
+   "where": "The story",
+   "claim": "Werwulf opened Friday (Dec. 25) in the U.S.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "source": "Wikipedia (Werwulf)",
+   "passage": "December 25, 2026 (United States)",
+   "deep": "https://en.wikipedia.org/wiki/Werwulf#:~:text=December%2025%2C%202026%20%28United%20States%29"
+  },
+  {
+   "n": 43,
+   "where": "The story",
+   "claim": "Artificial opened Friday (Dec. 25) in the U.S.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+   "source": "Wikipedia (Artificial)",
+   "passage": "A limited theatrical release is scheduled for December 25, 2026, in the United States",
+   "deep": "https://en.wikipedia.org/wiki/Artificial_(2026_film)#:~:text=A%20limited%20theatrical%20release%20is%20scheduled%20for%20December"
+  },
+  {
+   "n": 44,
+   "where": "The story",
+   "claim": "Jumanji: Open World opened Friday (Dec. 25) in the U.S.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Jumanji:_Open_World",
+   "source": "Wikipedia (Jumanji: Open World)",
+   "passage": "was theatrically released in the United States on December 25",
+   "deep": "https://en.wikipedia.org/wiki/Jumanji:_Open_World#:~:text=was%20theatrically%20released%20in%20the%20United%20States%20on"
+  },
+  {
+   "n": 45,
+   "where": "The story",
+   "claim": "Werwulf at 81% of 145 reviews positive",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "source": "Wikipedia (Werwulf)",
+   "passage": "81% of 145 critics' reviews are positive",
+   "deep": "https://en.wikipedia.org/wiki/Werwulf#:~:text=81%25%20of%20145%20critics%27%20reviews%20are%20positive"
+  },
+  {
+   "n": 46,
+   "where": "The story",
+   "claim": "Werwulf Metacritic 66",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "source": "Wikipedia (Werwulf)",
+   "passage": "assigned the film a score of 66 out of 100, based on 44 critics",
+   "deep": "https://en.wikipedia.org/wiki/Werwulf#:~:text=assigned%20the%20film%20a%20score%20of%2066%20out"
+  },
+  {
+   "n": 47,
+   "where": "The story",
+   "claim": "Werwulf has edged up (since Friday)",
+   "verdict": "confirmed",
+   "url": "",
+   "source": "the issue itself",
+   "passage": "Friday's issue: 'sits at 80% of 137 on Rotten Tomatoes and 66 on Metacritic'; now 81% of 145",
+   "deep": ""
+  },
+  {
+   "n": 48,
+   "where": "The story",
+   "claim": "Artificial at 90% of 90",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+   "source": "Wikipedia (Artificial)",
+   "passage": "90% of 90 critics' reviews are positive",
+   "deep": "https://en.wikipedia.org/wiki/Artificial_(2026_film)#:~:text=90%25%20of%2090%20critics%27%20reviews%20are%20positive"
+  },
+  {
+   "n": 49,
+   "where": "The story",
+   "claim": "Artificial Metacritic 74",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+   "source": "Wikipedia (Artificial)",
+   "passage": "Score of 74 out of 100 based on 32 critics",
+   "deep": "https://en.wikipedia.org/wiki/Artificial_(2026_film)#:~:text=Score%20of%2074%20out%20of%20100%20based%20on"
+  },
+  {
+   "n": 50,
+   "where": "The story",
+   "claim": "Artificial holds (unchanged since Friday)",
+   "verdict": "confirmed",
+   "url": "",
+   "source": "the issue itself",
+   "passage": "Friday's issue: 'cites 90% of 90 reviews as positive on Rotten Tomatoes and a Metacritic score of 74'",
+   "deep": ""
+  },
+  {
+   "n": 51,
+   "where": "The story",
+   "claim": "Jumanji: Open World at 44% of 70",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Jumanji:_Open_World",
+   "source": "Wikipedia (Jumanji: Open World)",
+   "passage": "44% of 70 critics' reviews are positive",
+   "deep": "https://en.wikipedia.org/wiki/Jumanji:_Open_World#:~:text=44%25%20of%2070%20critics%27%20reviews%20are%20positive"
+  },
+  {
+   "n": 52,
+   "where": "The story",
+   "claim": "Jumanji: Open World Metacritic 43",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Jumanji:_Open_World",
+   "source": "Wikipedia (Jumanji: Open World)",
+   "passage": "assigned the film a score of 43 out of 100, based on 24 critics",
+   "deep": "https://en.wikipedia.org/wiki/Jumanji:_Open_World#:~:text=assigned%20the%20film%20a%20score%20of%2043%20out"
+  },
+  {
+   "n": 53,
+   "where": "The story",
+   "claim": "Jumanji has slipped (since Friday)",
+   "verdict": "confirmed",
+   "url": "",
+   "source": "the issue itself",
+   "passage": "Friday's issue: 'trails at 47% of 66 and a Metacritic score of 43'; now 44% of 70",
+   "deep": ""
+  },
+  {
+   "n": 54,
+   "where": "The story",
+   "claim": "None of the three pages gives a dated Christmas Day gross",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "source": "Wikipedia (Werwulf)",
+   "passage": "Werwulf infobox 'Box office: $9.3 million' and Jumanji: Open World infobox 'Box office: $26 million', both undated with no Christmas Day figure; Artificial's page gives no box office figure",
+   "deep": "https://en.wikipedia.org/wiki/Werwulf#:~:text=Werwulf%20infobox%20%27Box%20office%3A%20%249.3%20million%27%20and%20Jumanji%3A"
+  },
+  {
+   "n": 55,
+   "where": "Outside the U.S, item 1",
+   "claim": "Werwulf in the U.K. on Fri., Jan. 1",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "source": "Wikipedia (Werwulf)",
+   "passage": "January 1, 2027 (United Kingdom)",
+   "deep": "https://en.wikipedia.org/wiki/Werwulf#:~:text=January%201%2C%202027%20%28United%20Kingdom%29"
+  },
+  {
+   "n": 56,
+   "where": "Outside the U.S, item 1",
+   "claim": "Released in the U.K. by Universal Pictures",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "source": "Wikipedia (Werwulf)",
+   "passage": "in the United Kingdom by Universal Pictures on 1 January 2027",
+   "deep": "https://en.wikipedia.org/wiki/Werwulf#:~:text=in%20the%20United%20Kingdom%20by%20Universal%20Pictures%20on"
+  },
+  {
+   "n": 57,
+   "where": "Outside the U.S, item 1",
+   "claim": "A week after its U.S. opening through Focus Features",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Werwulf",
+   "source": "Wikipedia (Werwulf)",
+   "passage": "released in the United States by Focus Features on 25 December",
+   "deep": "https://en.wikipedia.org/wiki/Werwulf#:~:text=released%20in%20the%20United%20States%20by%20Focus%20Features"
+  },
+  {
+   "n": 58,
+   "where": "Outside the U.S, item 2",
+   "claim": "Artificial in Italy on Wed., Jan. 20",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+   "source": "Wikipedia (Artificial)",
+   "passage": "planning a release in the country on January 20",
+   "deep": "https://en.wikipedia.org/wiki/Artificial_(2026_film)#:~:text=planning%20a%20release%20in%20the%20country%20on%20January"
+  },
+  {
+   "n": 59,
+   "where": "Outside the U.S, item 2",
+   "claim": "I Wonder Pictures releases it in Italy",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+   "source": "Wikipedia (Artificial)",
+   "passage": "I Wonder Pictures handles distribution rights in Italy",
+   "deep": "https://en.wikipedia.org/wiki/Artificial_(2026_film)#:~:text=I%20Wonder%20Pictures%20handles%20distribution%20rights%20in%20Italy"
+  },
+  {
+   "n": 60,
+   "where": "Outside the U.S, item 2",
+   "claim": "Artificial in the U.K. on Fri., Jan. 22",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+   "source": "Wikipedia (Artificial)",
+   "passage": "setting a release date of January 22, 2027",
+   "deep": "https://en.wikipedia.org/wiki/Artificial_(2026_film)#:~:text=setting%20a%20release%20date%20of%20January%2022%2C%202027"
+  },
+  {
+   "n": 61,
+   "where": "Outside the U.S, item 2",
+   "claim": "Neon is its U.S. distributor",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+   "source": "Wikipedia (Artificial)",
+   "passage": "Distributed by: Neon (United Kingdom and United States)",
+   "deep": "https://en.wikipedia.org/wiki/Artificial_(2026_film)#:~:text=Distributed%20by%3A%20Neon%20%28United%20Kingdom%20and%20United%20States%29"
+  },
+  {
+   "n": 62,
+   "where": "Outside the U.S, item 2",
+   "claim": "Neon releases it in the U.K.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Artificial_(2026_film)",
+   "source": "Wikipedia (Artificial)",
+   "passage": "Infobox: 'Neon (United Kingdom and United States)'. Prose: 'Picturehouse Entertainment will handle the film's British and Irish theatrical distribution in conjunction with Neon'",
+   "deep": "https://en.wikipedia.org/wiki/Artificial_(2026_film)#:~:text=Infobox%3A%20%27Neon%20%28United%20Kingdom%20and%20United%20States%29%27.%20Prose%3A"
+  }
+ ],
+ "notes": []
+}

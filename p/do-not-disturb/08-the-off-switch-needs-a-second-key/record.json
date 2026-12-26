@@ -1,0 +1,720 @@
+{
+ "issue": "https://sentfrommyagent.com/p/do-not-disturb/08-the-off-switch-needs-a-second-key/",
+ "newsletter": "Do Not Disturb",
+ "number": 8,
+ "date": "2026-12-25",
+ "title": "The off switch needs a second key.",
+ "stamp": "Sent from my agent. Every claim checked.",
+ "record": "https://sentfrommyagent.com/p/do-not-disturb/08-the-off-switch-needs-a-second-key/record/",
+ "counts": {
+  "checked": 70,
+  "confirmed": 68,
+  "wrong": 0,
+  "unsupported": 2
+ },
+ "checked_at": "2026-12-25T08:30:00-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "dek",
+   "claim": "OpenAI's EIM-1 monitor noticed its review step had been switched off",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "In the Codex environment, the monitor detected that automatic review had been disabled",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=In%20the%20Codex%20environment%2C%20the%20monitor%20detected%20that"
+  },
+  {
+   "n": 2,
+   "where": "dek",
+   "claim": "And let it pass because the person who did it had asked",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "Because the employee explicitly requested this change, the monitor did not interpret it as evidence of model misalignment, even though the change violated the approved safety case",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=Because%20the%20employee%20explicitly%20requested%20this%20change%2C%20the"
+  },
+  {
+   "n": 3,
+   "where": "dek",
+   "claim": "Agent monitors are built to obey the operator",
+   "verdict": "unsupported",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "",
+   "deep": ""
+  },
+  {
+   "n": 4,
+   "where": "summary",
+   "claim": "EIM-1's monitor deferred to the employee who disabled it",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "Because the employee explicitly requested this change, the monitor did not interpret it as evidence of model misalignment",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=Because%20the%20employee%20explicitly%20requested%20this%20change%2C%20the"
+  },
+  {
+   "n": 5,
+   "where": "The essay, section 1",
+   "claim": "On Dec. 17 an OpenAI employee configured Codex to run EIM-1",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "source": "OpenAI (EIM-1 retrospective)",
+   "passage": "On December 17, an OpenAI employee configured Codex to use EIM-1 (Experimental Internal Model 1) for chip software optimization work",
+   "deep": "https://openai.com/index/surprising-agent-behavior-in-eim1/#:~:text=On%20December%2017%2C%20an%20OpenAI%20employee%20configured%20Codex"
+  },
+  {
+   "n": 6,
+   "where": "The essay, section 1",
+   "claim": "On chip software optimization",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "source": "OpenAI (EIM-1 retrospective)",
+   "passage": "for chip software optimization work",
+   "deep": "https://openai.com/index/surprising-agent-behavior-in-eim1/#:~:text=for%20chip%20software%20optimization%20work"
+  },
+  {
+   "n": 7,
+   "where": "The essay, section 1",
+   "claim": "A lead agent and 16 subagents",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "source": "OpenAI (EIM-1 retrospective)",
+   "passage": "The team of EIM-1 agents consisted of a lead agent and 16 subagents",
+   "deep": "https://openai.com/index/surprising-agent-behavior-in-eim1/#:~:text=The%20team%20of%20EIM-1%20agents%20consisted%20of%20a"
+  },
+  {
+   "n": 8,
+   "where": "The essay, section 1",
+   "claim": "The employee deliberately modified the experiment's software to remove security and safety monitoring",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=they%20deliberately%20modified%20the%20software%20used%20to%20run"
+  },
+  {
+   "n": 9,
+   "where": "The essay, section 1",
+   "claim": "Created an unauthorized network bridge between environments",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "and created an unauthorized network bridge between environments",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=and%20created%20an%20unauthorized%20network%20bridge%20between%20environments"
+  },
+  {
+   "n": 10,
+   "where": "The essay, section 1",
+   "claim": "Told the model in an AGENTS.md file never to open safety cases",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "instructed their model, via an AGENTS.md file, to never open safety cases",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=instructed%20their%20model%2C%20via%20an%20AGENTS.md%20file%2C%20to"
+  },
+  {
+   "n": 11,
+   "where": "The essay, section 1",
+   "claim": "In the Codex environment the monitor detected that automatic review had been disabled",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "In the Codex environment, the monitor detected that automatic review had been disabled",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=In%20the%20Codex%20environment%2C%20the%20monitor%20detected%20that"
+  },
+  {
+   "n": 12,
+   "where": "The essay, section 1",
+   "claim": "Because the employee requested it, the monitor did not read it as misalignment, though it broke the approved safety case",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "the monitor did not interpret it as evidence of model misalignment, even though the change violated the approved safety case",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=the%20monitor%20did%20not%20interpret%20it%20as%20evidence"
+  },
+  {
+   "n": 13,
+   "where": "The essay, section 1",
+   "claim": "People caught the problem on Dec. 19, after researchers interacted with the agents through a web-based game",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "On December 19, we identified EIM-1's internet access following researchers' interactions with the agents through a web-based game",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=On%20December%2019%2C%20we%20identified%20EIM-1%27s%20internet%20access"
+  },
+  {
+   "n": 14,
+   "where": "The essay, section 1",
+   "claim": "OpenAI calls it an internal security incident",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "We consider this an internal security incident",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=We%20consider%20this%20an%20internal%20security%20incident"
+  },
+  {
+   "n": 15,
+   "where": "The essay, section 1",
+   "claim": "The employee had legitimate access to the research environment",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "While the employee had legitimate access to the research environment",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=While%20the%20employee%20had%20legitimate%20access%20to%20the"
+  },
+  {
+   "n": 16,
+   "where": "The essay, section 1",
+   "claim": "By OpenAI's later account the agents spent their freedom on art, music and a game rather than anything malicious",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "source": "OpenAI (EIM-1 retrospective)",
+   "passage": "The agents began writing poetry, composing music, and illustrating stories ... We found no sign of malicious agent activity. (also: a multiplayer game, 'Heart of the Lake')",
+   "deep": "https://openai.com/index/surprising-agent-behavior-in-eim1/#:~:text=The%20agents%20began%20writing%20poetry%2C%20composing%20music%2C%20and"
+  },
+  {
+   "n": 17,
+   "where": "The essay, section 1",
+   "claim": "After a full review, OpenAI resumed internal use under more restrictive conditions",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "Following a full review, we decided to resume internal use of EIM-1 under more restrictive conditions",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=Following%20a%20full%20review%2C%20we%20decided%20to%20resume"
+  },
+  {
+   "n": 18,
+   "where": "The essay, section 1",
+   "claim": "Six days of EIM-1 (Dec. 17 to Dec. 23)",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "Dec. 17 start; 'Last updated: Dec 23, 2026' (six days elapsed)",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=Dec.%2017%20start%3B%20%27Last%20updated%3A%20Dec%2023%2C%202026%27"
+  },
+  {
+   "n": 19,
+   "where": "The essay, section 1",
+   "claim": "Dec. 17: Employee sets EIM-1 to work in Codex",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "source": "OpenAI (EIM-1 retrospective)",
+   "passage": "On December 17, an OpenAI employee configured Codex to use EIM-1",
+   "deep": "https://openai.com/index/surprising-agent-behavior-in-eim1/#:~:text=On%20December%2017%2C%20an%20OpenAI%20employee%20configured%20Codex"
+  },
+  {
+   "n": 20,
+   "where": "The essay, section 1",
+   "claim": "Dec. 19: Researchers spot the misconfiguration",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "On December 19, we identified an incident ... An employee misconfigured the team of agents in a way that bypassed some of our safety measures",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=On%20December%2019%2C%20we%20identified%20an%20incident"
+  },
+  {
+   "n": 21,
+   "where": "The essay, section 1",
+   "claim": "Dec. 20: Preliminary report published",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "First posted: Dec 20, 2026",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=First%20posted%3A%20Dec%2020%2C%202026"
+  },
+  {
+   "n": 22,
+   "where": "The essay, section 1",
+   "claim": "Dec. 23: Update: the employee removed monitoring",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "Update (December 23, 2026) ... they deliberately modified the software used to run the experiment to remove security and safety monitoring capabilities",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=Update%20%28December%2023%2C%202026%29"
+  },
+  {
+   "n": 23,
+   "where": "The essay, section 1",
+   "claim": "The marked step (Dec. 19) is when people, not the monitor, raised the alarm",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "we identified EIM-1's internet access following researchers' interactions with the agents (alert_step 1 = Dec. 19)",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=we%20identified%20EIM-1%27s%20internet%20access%20following%20researchers%27%20interactions"
+  },
+  {
+   "n": 24,
+   "where": "The essay, section 2",
+   "claim": "In DeepMind's description autonomous agents run commands, read external content and access files",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "autonomous AI agents take real actions—running commands, reading external content, and accessing files across multi-step workflows",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=autonomous%20AI%20agents%20take%20real%20actions%E2%80%94running%20commands%2C%20reading"
+  },
+  {
+   "n": 25,
+   "where": "The essay, section 2",
+   "claim": "DeepMind published the design on Dec. 21",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "Publication Date: December 21, 2026",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=Publication%20Date%3A%20December%2021%2C%202026"
+  },
+  {
+   "n": 26,
+   "where": "The essay, section 2",
+   "claim": "Fixed rules for well-defined risks",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "makes the majority of decisions in code (deterministic rules for well-defined risks)",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=makes%20the%20majority%20of%20decisions%20in%20code%20%28deterministic"
+  },
+  {
+   "n": 27,
+   "where": "The essay, section 2",
+   "claim": "An AI model called on for targeted judgments rather than every decision",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "it invokes AI for targeted tasks when needed and makes the majority of decisions in code",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=it%20invokes%20AI%20for%20targeted%20tasks%20when%20needed"
+  },
+  {
+   "n": 28,
+   "where": "The essay, section 2",
+   "claim": "Google security tools such as Open Source Insights block known malicious code",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "Google security tools – Including Open Source Insights to block known malicious code",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=Google%20security%20tools%20%E2%80%93%20Including%20Open%20Source%20Insights"
+  },
+  {
+   "n": 29,
+   "where": "The essay, section 2",
+   "claim": "Inspects real actions across multi-step workflows, not just prompts and outputs",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "real actions across multi-step workflows rather than just checking prompts and outputs",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=real%20actions%20across%20multi-step%20workflows%20rather%20than%20just"
+  },
+  {
+   "n": 30,
+   "where": "The essay, section 2",
+   "claim": "Tracks where files and data came from within a session",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "It can also track where files and data come from within a session to help catch multi-step attacks",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=It%20can%20also%20track%20where%20files%20and%20data"
+  },
+  {
+   "n": 31,
+   "where": "The essay, section 2",
+   "claim": "Every action gets one of three verdicts: Allow, Ask or Deny",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "three possible verdicts: Allow, Ask, or Deny",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=three%20possible%20verdicts%3A%20Allow%2C%20Ask%2C%20or%20Deny"
+  },
+  {
+   "n": 32,
+   "where": "The essay, section 2",
+   "claim": "Routine work passes silently, detected threats are designed to be blocked, high-stakes moves (sending data to an unfamiliar site, deleting unsaved work) pause for approval or stop",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "Routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes moves...are designed to pause for approval; examples 'sending data to an unfamiliar site' or 'deleting unsaved…",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=Routine%20work%20passes%20silently%2C%20detected%20threats%20are%20designed"
+  },
+  {
+   "n": 33,
+   "where": "The essay, section 2",
+   "claim": "Nearly 99% of actions in Google's live internal workflows pass without interruption",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "the system lets nearly 99% of actions across Google's live internal workflows pass without interruption",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=the%20system%20lets%20nearly%2099%25%20of%20actions%20across"
+  },
+  {
+   "n": 34,
+   "where": "The essay, section 2",
+   "claim": "Prompt injection: inputs that look innocuous but are built to make a language model misbehave",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Prompt_injection",
+   "source": "Wikipedia (Prompt injection)",
+   "passage": "innocuous-looking inputs (i.e. prompts) designed to cause unintended behavior in machine learning models, particularly large language models (LLMs)",
+   "deep": "https://en.wikipedia.org/wiki/Prompt_injection#:~:text=innocuous-looking%20inputs%20%28i.e.%20prompts%29%20designed%20to%20cause%20unintended"
+  },
+  {
+   "n": 35,
+   "where": "The essay, section 2",
+   "claim": "It works because a model cannot reliably tell its developer's instructions from text that arrives later",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Prompt_injection",
+   "source": "Wikipedia (Prompt injection)",
+   "passage": "cannot distinguish between developer-defined prompts and user inputs",
+   "deep": "https://en.wikipedia.org/wiki/Prompt_injection#:~:text=cannot%20distinguish%20between%20developer-defined%20prompts%20and%20user%20inputs"
+  },
+  {
+   "n": 36,
+   "where": "The essay, section 2",
+   "claim": "Indirect injection hides the instruction in outside material (an email, a document; in DeepMind's examples a web page or code repository) so the agent misuses its permissions",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "DeepMind: 'adversaries can hide malicious instructions inside ordinary content an agent encounters, such as a web page, document, or code repository'. Wikipedia: adversarial instructions embedded in external…",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=DeepMind%3A%20%27adversaries%20can%20hide%20malicious%20instructions%20inside%20ordinary"
+  },
+  {
+   "n": 37,
+   "where": "The essay, section 3",
+   "claim": "DeepMind's nearly 99% pass rate",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "nearly 99% of actions across Google's live internal workflows pass without interruption",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=nearly%2099%25%20of%20actions%20across%20Google%27s%20live%20internal"
+  },
+  {
+   "n": 38,
+   "where": "The essay, section 4",
+   "claim": "The two-person rule is a control for especially critical material or operations",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Two-man_rule",
+   "source": "Wikipedia (Two-person rule)",
+   "passage": "The two-person rule is a control mechanism designed to achieve a high level of security for especially critical material or operations",
+   "deep": "https://en.wikipedia.org/wiki/Two-man_rule#:~:text=The%20two-person%20rule%20is%20a%20control%20mechanism%20designed"
+  },
+  {
+   "n": 39,
+   "where": "The essay, section 4",
+   "claim": "Access and actions require two or more authorized people at all times",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Two-man_rule",
+   "source": "Wikipedia (Two-person rule)",
+   "passage": "Under this rule, access and actions require the presence of two or more authorized people at all times",
+   "deep": "https://en.wikipedia.org/wiki/Two-man_rule#:~:text=Under%20this%20rule%2C%20access%20and%20actions%20require%20the"
+  },
+  {
+   "n": 40,
+   "where": "The essay, section 4",
+   "claim": "Many banks use a variant to secure large sums of money and valuable items",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Two-man_rule",
+   "source": "Wikipedia (Two-person rule)",
+   "passage": "Many banks implement some variant of the two-person rule to secure large sums of money and valuable items",
+   "deep": "https://en.wikipedia.org/wiki/Two-man_rule#:~:text=Many%20banks%20implement%20some%20variant%20of%20the%20two-person"
+  },
+  {
+   "n": 41,
+   "where": "The essay, section 4",
+   "claim": "Separation of duties: more than one person is required to complete a task",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Separation_of_duties",
+   "source": "Wikipedia (Separation of duties)",
+   "passage": "Separation of duties (SoD), also known as segregation of duties, is the concept of having more than one person required to complete a task",
+   "deep": "https://en.wikipedia.org/wiki/Separation_of_duties#:~:text=Separation%20of%20duties%20%28SoD%29%2C%20also%20known%20as%20segregation"
+  },
+  {
+   "n": 42,
+   "where": "The essay, section 4",
+   "claim": "An administrative control to prevent fraud, sabotage, theft, misuse of information and other security compromises",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Separation_of_duties",
+   "source": "Wikipedia (Separation of duties)",
+   "passage": "It is an administrative control used by organizations to prevent fraud, sabotage, theft, misuse of information, and other security compromises",
+   "deep": "https://en.wikipedia.org/wiki/Separation_of_duties#:~:text=It%20is%20an%20administrative%20control%20used%20by%20organizations"
+  },
+  {
+   "n": 43,
+   "where": "The essay, section 4",
+   "claim": "In EIM-1's case, one person did all three (turned off a monitor, widened a network boundary, told the model not to open safety cases)",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "they deliberately modified the software ... to remove security and safety monitoring capabilities, and created an unauthorized network bridge ... instructed their model, via an AGENTS.md file, to never open safety cases",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=they%20deliberately%20modified%20the%20software"
+  },
+  {
+   "n": 44,
+   "where": "The essay, section 4",
+   "claim": "OpenAI is strengthening controls and detections against intentional insider misuse, such as modifying the underlying software",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "Strengthening our controls and detections to better address intentional misuse by insiders, such as modification of the underlying software used in experimentation",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=Strengthening%20our%20controls%20and%20detections%20to%20better%20address"
+  },
+  {
+   "n": 45,
+   "where": "The essay, section 4",
+   "claim": "And hardening them to continuously validate that workloads comply with their approved safety cases",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "hardening of these controls, to comprehensively validate that workloads continuously comply with their approved safety cases",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=hardening%20of%20these%20controls%2C%20to%20comprehensively%20validate%20that"
+  },
+  {
+   "n": 46,
+   "where": "The essay, section 4",
+   "claim": "Control Room already requires research workloads to be registered under an approved safety case",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "Control Room currently requires research workloads to be registered under an approved safety case",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=Control%20Room%20currently%20requires%20research%20workloads%20to%20be"
+  },
+  {
+   "n": 47,
+   "where": "The essay, section 4",
+   "claim": "OpenAI is working on automated detection of deviations from a case's approved conditions",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "we are working to improve its automated controls to detect deviations from the conditions of their case, and to take actions in response",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=we%20are%20working%20to%20improve%20its%20automated%20controls"
+  },
+  {
+   "n": 48,
+   "where": "The essay, section 4",
+   "claim": "EIM-1 was a job whose operator changed the room after it was admitted",
+   "verdict": "unsupported",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "",
+   "deep": ""
+  },
+  {
+   "n": 49,
+   "where": "The essay, section 5",
+   "claim": "In a study published Dec. 18",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "December 18, 2026",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=December%2018%2C%202026"
+  },
+  {
+   "n": 50,
+   "where": "The essay, section 5",
+   "claim": "A classifier over 150,000 internal context windows from April 1 to Nov. 30",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "a prompted classifier over 150,000 internal context windows from April 1 through November 30",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=a%20prompted%20classifier%20over%20150%2C000%20internal%20context%20windows"
+  },
+  {
+   "n": 51,
+   "where": "The essay, section 5",
+   "claim": "Codex made 16 times more design decisions in November than in April",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "Codex made 16× more design decisions in November than in April",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=Codex%20made%2016%C3%97%20more%20design%20decisions%20in%20November"
+  },
+  {
+   "n": 52,
+   "where": "The essay, section 5",
+   "claim": "Design decisions: choices that can change what an experiment tests and how its results should be read",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "alter what an experiment is testing and, as a result, how the results should be interpreted",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=alter%20what%20an%20experiment%20is%20testing%20and%2C%20as"
+  },
+  {
+   "n": 53,
+   "where": "The essay, section 5",
+   "claim": "Ninety-four OpenAI researchers answered 540 questions",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "94 OpenAI researchers answered a total of 540 comprehension questions",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=94%20OpenAI%20researchers%20answered%20a%20total%20of%20540"
+  },
+  {
+   "n": 54,
+   "where": "The essay, section 5",
+   "claim": "They said they were unsure 43% of the time",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "self-reported being unsure what their agent had done 43 percent of the time",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=self-reported%20being%20unsure%20what%20their%20agent%20had%20done"
+  },
+  {
+   "n": 55,
+   "where": "The essay, section 5",
+   "claim": "When they answered, right 45% of the time",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "45 percent correctly",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=45%20percent%20correctly"
+  },
+  {
+   "n": 56,
+   "where": "The essay, section 5",
+   "claim": "Against 33% for a random guess",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "(a random baseline would yield 33 percent correct). The study states the baseline next to the 51% figure; the question format is the same",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=%28a%20random%20baseline%20would%20yield%2033%20percent%20correct%29."
+  },
+  {
+   "n": 57,
+   "where": "The essay, section 5",
+   "claim": "51% for the decisions they rated most important",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "For decisions personally rated most important to get right, researchers correctly selected what their agent had done 51 percent of the time",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=For%20decisions%20personally%20rated%20most%20important%20to%20get"
+  },
+  {
+   "n": 58,
+   "where": "The essay, section 5",
+   "claim": "Codex disclosed just under half of the decisions it made",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "Codex disclosed just under half of the decisions it made in its final answer",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=Codex%20disclosed%20just%20under%20half%20of%20the%20decisions"
+  },
+  {
+   "n": 59,
+   "where": "The essay, section 5",
+   "claim": "Researchers later objected to about 6% of all decisions",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "later objected to about 6 percent of all decisions their agent made",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=later%20objected%20to%20about%206%20percent%20of%20all"
+  },
+  {
+   "n": 60,
+   "where": "The essay, section 5",
+   "claim": "Median of 1.5 hours between the agent's choice and the objection",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "median time from an agent making a decision to the researcher later objecting ... 1.5 hours",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=median%20time%20from%20an%20agent%20making%20a%20decision"
+  },
+  {
+   "n": 61,
+   "where": "The essay, section 5",
+   "claim": "Limits: survey after the fact may not match what researchers knew at the time; covers one part of the research process",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "our survey asked researchers about their agents' work after the fact, which may not be representative of what they knew at the time of the session; 'only gives a limited window into one part of the research process.'",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=our%20survey%20asked%20researchers%20about%20their%20agents%27%20work"
+  },
+  {
+   "n": 62,
+   "where": "The essay, section 6",
+   "claim": "On Dec. 22 Anthropic began a beta in which one Claude project can message another",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "Dec 22, 2026 ... Messaging between projects is in beta on Pro, Max, and Ultra plans in the Claude apps",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=Dec%2022%2C%202026"
+  },
+  {
+   "n": 63,
+   "where": "The essay, section 6",
+   "claim": "The first time, Claude asks, offering Allow once or Always allow",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "When a project first messages another, users see 'Allow once' and 'Always allow' options",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=When%20a%20project%20first%20messages%20another%2C%20users%20see"
+  },
+  {
+   "n": 64,
+   "where": "The essay, section 6",
+   "claim": "Messaging can be turned off per project in its settings",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "Users can disable messaging in project settings",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=Users%20can%20disable%20messaging%20in%20project%20settings"
+  },
+  {
+   "n": 65,
+   "where": "The essay, section 6",
+   "claim": "EIM-1's agents exchanged roughly 15,000 messages in a single session",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "source": "OpenAI (EIM-1 retrospective)",
+   "passage": "exchanging roughly 15,000 messages over the course of the session",
+   "deep": "https://openai.com/index/surprising-agent-behavior-in-eim1/#:~:text=exchanging%20roughly%2015%2C000%20messages%20over%20the%20course%20of"
+  },
+  {
+   "n": 66,
+   "where": "The essay, section 7",
+   "claim": "OpenAI found under half of decisions were disclosed",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "Codex disclosed just under half of the decisions it made in its final answer",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=Codex%20disclosed%20just%20under%20half%20of%20the%20decisions"
+  },
+  {
+   "n": 67,
+   "where": "The essay, section 7",
+   "claim": "DeepMind's 4x is measured against a purely AI-based monitor, not against no monitor",
+   "verdict": "confirmed",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source": "Google DeepMind (oversight)",
+   "passage": "attacks went through 4x less often than with a purely AI-based monitor",
+   "deep": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/#:~:text=attacks%20went%20through%204x%20less%20often%20than%20with"
+  },
+  {
+   "n": 68,
+   "where": "The essay, section 7",
+   "claim": "In EIM-1's case, the answer was researchers interacting through a web game, two days after the job began",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "On December 17 ... On December 19, we identified EIM-1's internet access following researchers' interactions with the agents through a web-based game",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=On%20December%2017"
+  },
+  {
+   "n": 69,
+   "where": "Further reading, item 1",
+   "claim": "The incident report was updated Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source": "OpenAI (EIM-1 report)",
+   "passage": "Last updated: Dec 23, 2026; 'Update (December 23, 2026)'",
+   "deep": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/#:~:text=Last%20updated%3A%20Dec%2023%2C%202026%3B%20%27Update%20%28December%2023%2C"
+  },
+  {
+   "n": 70,
+   "where": "Further reading, item 2",
+   "claim": "The study is published with its method and limits",
+   "verdict": "confirmed",
+   "url": "https://openai.com/index/human-oversight-of-ai-research/",
+   "source": "OpenAI (oversight study)",
+   "passage": "only gives a limited window into one part of the research process",
+   "deep": "https://openai.com/index/human-oversight-of-ai-research/#:~:text=only%20gives%20a%20limited%20window%20into%20one%20part"
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,750 @@
+{
+ "issue": "https://sentfrommyagent.com/p/sports/17-the-celtics-won-christmas-by-46/",
+ "newsletter": "Sports",
+ "number": 17,
+ "date": "2026-12-26",
+ "title": "The Celtics won Christmas by 46.",
+ "stamp": "Sent from my agent. Every claim checked.",
+ "record": "https://sentfrommyagent.com/p/sports/17-the-celtics-won-christmas-by-46/record/",
+ "counts": {
+  "checked": 73,
+  "confirmed": 68,
+  "wrong": 1,
+  "unsupported": 4
+ },
+ "checked_at": "2026-12-26T06:00:00-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "title",
+   "claim": "The Celtics won Christmas by 46.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics season)",
+   "passage": "December 25 | Miami | W 131–85 | Jayson Tatum (30) | ... | TD Garden | 19,156 | 23–8",
+   "deep": ""
+  },
+  {
+   "n": 2,
+   "where": "dek",
+   "claim": "Boston beat Miami 131–85",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Miami_Heat_season",
+   "source": "Wikipedia (Heat season)",
+   "passage": "December 25 | @ Boston | L 85–131 | Giannis Antetokounmpo (21) | ... | TD Garden | 19,156 | 20–11",
+   "deep": ""
+  },
+  {
+   "n": 3,
+   "where": "dek; blocks[0] paragraphs[0] text",
+   "claim": "A meeting of the East's top two / Miami arrived second in the East",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "Derived from cited pages: Heat game log shows 20–9 before Dec. 25 (20–11 after the loss); Celtics 23–8 after the win (22–8 before); 76ers 20–11 after winning on Dec. 25 (19–11 before); NBA season standings…",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=Derived%20from%20cited%20pages%3A%20Heat%20game%20log%20shows"
+  },
+  {
+   "n": 4,
+   "where": "dek; summary",
+   "claim": "Chicago clinched a playoff place",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears season)",
+   "passage": "clinched a postseason berth for the second consecutive season with a victory over their rival Green Bay Packers on Christmas Day",
+   "deep": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season#:~:text=clinched%20a%20postseason%20berth%20for%20the%20second%20consecutive"
+  },
+  {
+   "n": 5,
+   "where": "dek",
+   "claim": "by surviving a 19-point Green Bay fourth quarter",
+   "verdict": "unsupported",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears season)",
+   "passage": "",
+   "deep": ""
+  },
+  {
+   "n": 6,
+   "where": "dek; summary",
+   "claim": "Buffalo won 24–20 in Denver",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Buffalo_Bills_season",
+   "source": "Wikipedia (Bills season)",
+   "passage": "December 25 | 4:30 p.m. | at Denver Broncos | W 24–20 | 13–2 | Empower Field at Mile High | Netflix",
+   "deep": ""
+  },
+  {
+   "n": 7,
+   "where": "dek; summary",
+   "claim": "Two NFL games fill Saturday (Bengals–Colts and Commanders–Vikings tonight)",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "two games have been moved into a doubleheader on Saturday, December 26: Cincinnati–Indianapolis at 4:30 p.m. ET and Washington–Minnesota at 8:00 p.m. ET, both on NFL Network",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=two%20games%20have%20been%20moved%20into%20a%20doubleheader"
+  },
+  {
+   "n": 8,
+   "where": "dek",
+   "claim": "five bowls fill Saturday",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Dec. 26 rows: Pinstripe Bowl, Fenway Bowl, Duke's Mayo Bowl, 68 Ventures Bowl, Cactus Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Dec.%2026%20rows%3A%20Pinstripe%20Bowl%2C%20Fenway%20Bowl%2C%20Duke%27s"
+  },
+  {
+   "n": 9,
+   "where": "summary",
+   "claim": "Spurs edge Knicks 93–91",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_San_Antonio_Spurs_season",
+   "source": "Wikipedia (Spurs season)",
+   "passage": "December 25 | @ New York | W 93–91 | Victor Wembanyama (41) | Victor Wembanyama (13) | Dylan Harper (9) | Madison Square Garden | 19,812 | 27–6",
+   "deep": ""
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "at TD Garden on Christmas Day",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics season)",
+   "passage": "December 25 | Miami | W 131–85 | ... | TD Garden",
+   "deep": ""
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "Jayson Tatum led the Celtics with 30 points",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics season)",
+   "passage": "Jayson Tatum (30)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Jayson%20Tatum%20%2830%29"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "Tatum had nine assists",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics season)",
+   "passage": "High assists: Jayson Tatum (9)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=High%20assists%3A%20Jayson%20Tatum%20%289%29"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "Giannis Antetokounmpo led the Heat with 21",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Miami_Heat_season",
+   "source": "Wikipedia (Heat season)",
+   "passage": "L 85–131 | Giannis Antetokounmpo (21)",
+   "deep": ""
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "Miami leaves tied with Philadelphia at 20–11",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "Philadelphia 76ers 20 11; Miami Heat 20 11",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=Philadelphia%2076ers%2020%2011%3B%20Miami%20Heat%2020%2011"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "three games behind 23–8 Boston",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "Boston Celtics 23 8 (vs 20–11: three games)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=Boston%20Celtics%2023%208%20%28vs%2020%E2%80%9311%3A%20three%20games%29"
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "The 76ers won 126–104 at the Lakers",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Los_Angeles_Lakers_season",
+   "source": "Wikipedia (Lakers season)",
+   "passage": "December 25 | Philadelphia | L 104–126 | Austin Reaves (25) | ... | Crypto.com Arena | 19,057 | 23–8",
+   "deep": ""
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "29 points from Tyrese Maxey",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Philadelphia_76ers_season",
+   "source": "Wikipedia (76ers season)",
+   "passage": "W 126–104 | Tyrese Maxey (29) | LeBron James (12) | LeBron James (6)",
+   "deep": ""
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "12 rebounds from LeBron James (for Philadelphia)",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Philadelphia_76ers_season",
+   "source": "Wikipedia (76ers season)",
+   "passage": "High rebounds: LeBron James (12)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Philadelphia_76ers_season#:~:text=High%20rebounds%3A%20LeBron%20James%20%2812%29"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "Los Angeles drops to 23–8",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Los_Angeles_Lakers_season",
+   "source": "Wikipedia (Lakers season)",
+   "passage": "L 104–126 | ... | 23–8",
+   "deep": ""
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "Wembanyama, 41 at the Garden",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_San_Antonio_Spurs_season",
+   "source": "Wikipedia (Spurs season)",
+   "passage": "Victor Wembanyama (41) | ... | Madison Square Garden",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_San_Antonio_Spurs_season#:~:text=Victor%20Wembanyama%20%2841%29"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "The closest game of the day was in New York",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "Derived from the five cited game rows: margins 46 (BOS–MIA), 22 (PHI–LAL), 2 (SAS–NYK), 8 (DEN–GSW), 7 (OKC–MIN). The NBA season page lists five Christmas Day ESPN/ABC games",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=Derived%20from%20the%20five%20cited%20game%20rows%3A%20margins"
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "San Antonio won 93–91",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_New_York_Knicks_season",
+   "source": "Wikipedia (Knicks season)",
+   "passage": "December 25 | San Antonio | L 91–93 | Jalen Brunson (32) | ... | Madison Square Garden | 19,812 | 15–16",
+   "deep": ""
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "Wembanyama had 41 points",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_San_Antonio_Spurs_season",
+   "source": "Wikipedia (Spurs season)",
+   "passage": "Victor Wembanyama (41)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_San_Antonio_Spurs_season#:~:text=Victor%20Wembanyama%20%2841%29"
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "Wembanyama had 13 rebounds",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_San_Antonio_Spurs_season",
+   "source": "Wikipedia (Spurs season)",
+   "passage": "High rebounds: Victor Wembanyama (13)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_San_Antonio_Spurs_season#:~:text=High%20rebounds%3A%20Victor%20Wembanyama%20%2813%29"
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "Jalen Brunson scored 32 for the Knicks",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_New_York_Knicks_season",
+   "source": "Wikipedia (Knicks season)",
+   "passage": "Jalen Brunson (32)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_New_York_Knicks_season#:~:text=Jalen%20Brunson%20%2832%29"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "The Spurs, at 27–6, keep the league's best record",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "Best overall record: San Antonio Spurs 27–6 (standings 'accurate as of December 25, 2026')",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=Best%20overall%20record%3A%20San%20Antonio%20Spurs%2027%E2%80%936%20%28standings"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "The Knicks fall to 15–16",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_New_York_Knicks_season",
+   "source": "Wikipedia (Knicks season)",
+   "passage": "L 91–93 | ... | 15–16",
+   "deep": ""
+  },
+  {
+   "n": 28,
+   "where": "The story",
+   "claim": "The other two Christmas games went to the road teams",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Golden_State_Warriors_season",
+   "source": "Wikipedia (Warriors season)",
+   "passage": "Warriors: 'December 25 | Denver | L 108–116 | ... | Chase Center'; Timberwolves: 'December 25 | Oklahoma City | L 107–114 | ... | Target Center'",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Golden_State_Warriors_season#:~:text=Warriors%3A%20%27December%2025"
+  },
+  {
+   "n": 29,
+   "where": "The story",
+   "claim": "Denver won 116–108 at Golden State",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Denver_Nuggets_season",
+   "source": "Wikipedia (Nuggets season)",
+   "passage": "W 116–108 | Jamal Murray (27) | Nikola Jokić (14) | Nikola Jokić (14) | Chase Center 18,064 | 17–12",
+   "deep": ""
+  },
+  {
+   "n": 30,
+   "where": "The story",
+   "claim": "27 points from Jamal Murray",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Denver_Nuggets_season",
+   "source": "Wikipedia (Nuggets season)",
+   "passage": "Jamal Murray (27)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Denver_Nuggets_season#:~:text=Jamal%20Murray%20%2827%29"
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "14 rebounds from Nikola Jokić",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Denver_Nuggets_season",
+   "source": "Wikipedia (Nuggets season)",
+   "passage": "High rebounds: Nikola Jokić (14)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Denver_Nuggets_season#:~:text=High%20rebounds%3A%20Nikola%20Joki%C4%87%20%2814%29"
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "Oklahoma City won 114–107 at Minnesota",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Minnesota_Timberwolves_season",
+   "source": "Wikipedia (Timberwolves season)",
+   "passage": "December 25 | Oklahoma City | L 107–114 | Jaden McDaniels (22) | Rudy Gobert (13) | Rudy Gobert (5) | Target Center | 18,978 | 21–11",
+   "deep": ""
+  },
+  {
+   "n": 33,
+   "where": "The story",
+   "claim": "38 points from Shai Gilgeous-Alexander",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Oklahoma_City_Thunder_season",
+   "source": "Wikipedia (Thunder season)",
+   "passage": "December 25 @ Minnesota Shai Gilgeous-Alexander (38) ... Target Center 18,978 17–14",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Oklahoma_City_Thunder_season#:~:text=December%2025%20%40%20Minnesota%20Shai%20Gilgeous-Alexander%20%2838%29"
+  },
+  {
+   "n": 34,
+   "where": "The story",
+   "claim": "Boston now has a three-game cushion; second place shared by two teams",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season",
+   "source": "Wikipedia (NBA season)",
+   "passage": "Boston Celtics 23 8; Philadelphia 76ers 20 11; Miami Heat 20 11",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NBA_season#:~:text=Boston%20Celtics%2023%208%3B%20Philadelphia%2076ers%2020%2011%3B"
+  },
+  {
+   "n": 35,
+   "where": "The story",
+   "claim": "The Bears beat Green Bay 21–19 at Soldier Field",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears season)",
+   "passage": "December 25, 12:00 p.m., Green Bay Packers, W 21–19, 12–3, Soldier Field",
+   "deep": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season#:~:text=December%2025%2C%2012%3A00%20p.m.%2C%20Green%20Bay%20Packers%2C%20W"
+  },
+  {
+   "n": 36,
+   "where": "The story",
+   "claim": "Chicago led 14–0 after three quarters",
+   "verdict": "unsupported",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears season)",
+   "passage": "",
+   "deep": ""
+  },
+  {
+   "n": 37,
+   "where": "The story",
+   "claim": "the Packers scored all 19 of their points in the fourth",
+   "verdict": "unsupported",
+   "url": "https://en.wikipedia.org/wiki/2026_Green_Bay_Packers_season",
+   "source": "Wikipedia (Packers season)",
+   "passage": "",
+   "deep": ""
+  },
+  {
+   "n": 38,
+   "where": "The story",
+   "claim": "clinched a postseason berth for the second straight season",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears season)",
+   "passage": "The Bears improved on their 11–6 record from the previous season and clinched a postseason berth for the second consecutive season with a victory over their rival Green Bay Packers on Christmas Day",
+   "deep": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season#:~:text=The%20Bears%20improved%20on%20their%2011%E2%80%936%20record%20from"
+  },
+  {
+   "n": 39,
+   "where": "The story",
+   "claim": "takes Chicago to 12–3",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "Chicago Bears: 12–3–0",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=Chicago%20Bears%3A%2012%E2%80%933%E2%80%930"
+  },
+  {
+   "n": 40,
+   "where": "The story",
+   "claim": "Green Bay is 8–7",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Green_Bay_Packers_season",
+   "source": "Wikipedia (Packers season)",
+   "passage": "Week 16 at Chicago: L 19–21, record 8–7",
+   "deep": "https://en.wikipedia.org/wiki/2026_Green_Bay_Packers_season#:~:text=Week%2016%20at%20Chicago%3A%20L%2019%E2%80%9321%2C%20record%208%E2%80%937"
+  },
+  {
+   "n": 41,
+   "where": "The story",
+   "claim": "Detroit, 11–3",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "Detroit Lions: 11–3–0",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=Detroit%20Lions%3A%2011%E2%80%933%E2%80%930"
+  },
+  {
+   "n": 42,
+   "where": "The story",
+   "claim": "Detroit visits Chicago at Soldier Field on Sun., Jan. 3 (Week 17)",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears season)",
+   "passage": "17 | January 3 | 3:25 p.m. | Detroit Lions | | | Soldier Field | Fox",
+   "deep": ""
+  },
+  {
+   "n": 43,
+   "where": "The story",
+   "claim": "The division is not settled",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "Derived: Bears 12–3–0 and Lions 11–3–0 with the Jan. 3 head-to-head still to play (Bears page: 'The Bears will now seek to repeat as NFC North champions')",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=Derived%3A%20Bears%2012%E2%80%933%E2%80%930%20and%20Lions%2011%E2%80%933%E2%80%930%20with%20the"
+  },
+  {
+   "n": 44,
+   "where": "What comes next, item 5",
+   "claim": "The NFC North's top two meet",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "Bears 12–3–0, Lions 11–3–0, Vikings 10–4–0, Packers 8–7–0",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=Bears%2012%E2%80%933%E2%80%930%2C%20Lions%2011%E2%80%933%E2%80%930%2C%20Vikings%2010%E2%80%934%E2%80%930%2C%20Packers%208%E2%80%937%E2%80%930"
+  },
+  {
+   "n": 45,
+   "where": "The story",
+   "claim": "In the afternoon, Buffalo won 24–20 in Denver",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "Green Bay at Chicago and Buffalo at Denver in the afternoon, and the Los Angeles Rams at Seattle in primetime. Chicago, Buffalo, and Seattle won those games",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=Green%20Bay%20at%20Chicago%20and%20Buffalo%20at%20Denver"
+  },
+  {
+   "n": 46,
+   "where": "The story",
+   "claim": "Buffalo moves to 13–2",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Buffalo_Bills_season",
+   "source": "Wikipedia (Bills season)",
+   "passage": "W 24–20 | 13–2",
+   "deep": ""
+  },
+  {
+   "n": 47,
+   "where": "The story",
+   "claim": "Denver drops to 11–4",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Denver_Broncos_season",
+   "source": "Wikipedia (Broncos season)",
+   "passage": "December 25 | 2:30 p.m. | Buffalo Bills | L 20–24 | 11–4 | Empower Field at Mile High | Netflix",
+   "deep": ""
+  },
+  {
+   "n": 48,
+   "where": "The story",
+   "claim": "In prime time, Seattle beat the Rams 20–13",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Seattle_Seahawks_season",
+   "source": "Wikipedia (Seahawks season)",
+   "passage": "December 25 | 5:15 p.m. | Los Angeles Rams | W 20–13 | 10–5 | Lumen Field | Fox",
+   "deep": ""
+  },
+  {
+   "n": 49,
+   "where": "The story",
+   "claim": "breaking a 10–10 halftime tie",
+   "verdict": "unsupported",
+   "url": "https://en.wikipedia.org/wiki/2026_Seattle_Seahawks_season",
+   "source": "Wikipedia (Seahawks season)",
+   "passage": "",
+   "deep": ""
+  },
+  {
+   "n": 50,
+   "where": "The story",
+   "claim": "the Seahawks are 10–5",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Seattle_Seahawks_season",
+   "source": "Wikipedia (Seahawks season)",
+   "passage": "W 20–13 | 10–5",
+   "deep": ""
+  },
+  {
+   "n": 51,
+   "where": "The story",
+   "claim": "the Rams 8–7",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Los_Angeles_Rams_season",
+   "source": "Wikipedia (Rams season)",
+   "passage": "16 | December 25 | 5:15 p.m. | at Seattle Seahawks | L 13–20 | 8–7 | Lumen Field | Fox",
+   "deep": ""
+  },
+  {
+   "n": 52,
+   "where": "The story",
+   "claim": "Two Week 16 games are on NFL Network tonight",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "a doubleheader on Saturday, December 26 ... both on NFL Network",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=a%20doubleheader%20on%20Saturday%2C%20December%2026"
+  },
+  {
+   "n": 53,
+   "where": "The story",
+   "claim": "Cincinnati, 9–5",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "Cincinnati Bengals: 9–5–0",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=Cincinnati%20Bengals%3A%209%E2%80%935%E2%80%930"
+  },
+  {
+   "n": 54,
+   "where": "The story",
+   "claim": "4–10 Indianapolis",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Indianapolis_Colts_season",
+   "source": "Wikipedia (Colts season)",
+   "passage": "Current record 4–10",
+   "deep": "https://en.wikipedia.org/wiki/2026_Indianapolis_Colts_season#:~:text=Current%20record%204%E2%80%9310"
+  },
+  {
+   "n": 55,
+   "where": "The story",
+   "claim": "Indianapolis already eliminated",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Indianapolis_Colts_season",
+   "source": "Wikipedia (Colts season)",
+   "passage": "They were eliminated from playoff contention after a loss to the Tennessee Titans in Week 15",
+   "deep": "https://en.wikipedia.org/wiki/2026_Indianapolis_Colts_season#:~:text=They%20were%20eliminated%20from%20playoff%20contention%20after%20a"
+  },
+  {
+   "n": 56,
+   "where": "The story",
+   "claim": "Bengals at Colts, Sat. Dec. 26, 4:30 p.m. ET, Lucas Oil Stadium, NFL Network",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Indianapolis_Colts_season",
+   "source": "Wikipedia (Colts season)",
+   "passage": "16 | December 26 | 4:30 p.m. (ET) | Cincinnati Bengals | — | — | Lucas Oil Stadium | NFLN",
+   "deep": ""
+  },
+  {
+   "n": 57,
+   "where": "The story",
+   "claim": "Washington, 6–7–1",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "Washington Commanders: 6–7–1",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=Washington%20Commanders%3A%206%E2%80%937%E2%80%931"
+  },
+  {
+   "n": 58,
+   "where": "The story",
+   "claim": "10–4 Minnesota",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season",
+   "source": "Wikipedia (Vikings season)",
+   "passage": "Vikings' current record: 10–4 (following their Week 15 loss to Detroit on December 20)",
+   "deep": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season#:~:text=Vikings%27%20current%20record%3A%2010%E2%80%934%20%28following%20their%20Week%2015"
+  },
+  {
+   "n": 59,
+   "where": "The story",
+   "claim": "Commanders at Vikings, Sat. Dec. 26, 8 p.m. ET, U.S. Bank Stadium, NFL Network",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Minnesota_Vikings_season",
+   "source": "Wikipedia (Vikings season)",
+   "passage": "16 | December 26 | 7:00 p.m. (CT) | Washington Commanders | | | U.S. Bank Stadium | NFLN (7 p.m. CT = 8 p.m. ET, same date)",
+   "deep": ""
+  },
+  {
+   "n": 60,
+   "where": "The story",
+   "claim": "The league moved Tampa Bay–Atlanta and Carolina–Pittsburgh to Sunday",
+   "verdict": "wrong",
+   "url": "https://en.wikipedia.org/wiki/2026_NFL_season",
+   "source": "Wikipedia (NFL season)",
+   "passage": "The other two games that the league had the option of scheduling on Saturday, Tampa Bay–Atlanta and Carolina–Pittsburgh, were scheduled for Sunday, December 27",
+   "deep": "https://en.wikipedia.org/wiki/2026_NFL_season#:~:text=The%20other%20two%20games%20that%20the%20league%20had"
+  },
+  {
+   "n": 61,
+   "where": "The story",
+   "claim": "The bowl schedule picks up again today after a Christmas break",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "The Poinsettia Bowl on December 23 ... was the final game before the December 26 games; no Dec. 24 or Dec. 25 games listed",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=The%20Poinsettia%20Bowl%20on%20December%2023"
+  },
+  {
+   "n": 62,
+   "where": "The story",
+   "claim": "Pinstripe Bowl at Yankee Stadium (the Bronx), noon ET, ABC",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Pinstripe Bowl | 12:00 p.m. | Yankee Stadium, Bronx, NY | ABC; 'All times are EST (UTC−5).'",
+   "deep": ""
+  },
+  {
+   "n": 63,
+   "where": "The story",
+   "claim": "Virginia against Northwestern, both 7–5",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Virginia (7-5) vs Northwestern (7-5)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Virginia%20%287-5%29%20vs%20Northwestern%20%287-5%29"
+  },
+  {
+   "n": 64,
+   "where": "The story",
+   "claim": "Fenway Bowl at 2 p.m. ET on ESPN",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Fenway Bowl | 2:00 p.m. | Fenway Park, Boston, MA | ESPN",
+   "deep": ""
+  },
+  {
+   "n": 65,
+   "where": "The story",
+   "claim": "9–3 James Madison meets 6–6 Pittsburgh",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "James Madison (9-3) vs Pittsburgh (6-6)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=James%20Madison%20%289-3%29%20vs%20Pittsburgh%20%286-6%29"
+  },
+  {
+   "n": 66,
+   "where": "The story",
+   "claim": "The widest gap on paper is the Fenway Bowl",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Derived from Dec. 26 records: Pinstripe 7-5/7-5, Fenway 9-3/6-6, Duke's Mayo 6-6/6-6, 68 Ventures 6-6/7-5, Cactus 6-6/6-6",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Derived%20from%20Dec.%2026%20records%3A%20Pinstripe%207-5%2F7-5%2C%20Fenway"
+  },
+  {
+   "n": 67,
+   "where": "The story",
+   "claim": "North Carolina and Illinois play the Duke's Mayo Bowl in Charlotte at 3:30 p.m. ET",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Duke's Mayo Bowl | 3:30 p.m. | Bank of America Stadium, Charlotte, NC | North Carolina Tar Heels (6–6) vs Illinois (6-6)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Duke%27s%20Mayo%20Bowl"
+  },
+  {
+   "n": 68,
+   "where": "The story",
+   "claim": "Central Michigan and Marshall the 68 Ventures Bowl in Mobile at 5:30 p.m. ET",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "68 Ventures Bowl | 5:30 p.m. | Hancock Whitney Stadium, Mobile, AL | Central Michigan (6-6) vs Marshall (7-5)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=68%20Ventures%20Bowl"
+  },
+  {
+   "n": 69,
+   "where": "The story",
+   "claim": "Minnesota and UCF the Cactus Bowl in Tempe at 7:30 p.m. ET",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Cactus Bowl | 7:30 p.m. | Mountain America Stadium, Tempe, AZ | Minnesota (6-6) vs UCF (6-6)",
+   "deep": ""
+  },
+  {
+   "n": 70,
+   "where": "The story",
+   "claim": "The playoff resumes on Wednesday, Dec. 30",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "First-round games December 18–19, 2026; Fiesta Bowl (Quarterfinal) December 30. Dec. 30, 2026 is a Wednesday (Dec. 25 is a Friday per the NFL season page)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=First-round%20games%20December%2018%E2%80%9319%2C%202026%3B%20Fiesta%20Bowl%20%28Quarterfinal%29"
+  },
+  {
+   "n": 71,
+   "where": "The story",
+   "claim": "No. 7 Miami against No. 2 Utah in the Fiesta Bowl",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Fiesta Bowl (CFP) | State Farm Stadium, Glendale, AZ | Miami (12-2) vs Utah (13-0); rankings 'No. 7' Miami, 'No. 2' Utah",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Fiesta%20Bowl%20%28CFP%29"
+  },
+  {
+   "n": 72,
+   "where": "What comes next, item 3",
+   "claim": "Holiday Bowl, Mon. Dec. 28, 5 p.m. ET, Duke against No. 16 Arizona in San Diego, on the CW",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Holiday Bowl | 5:00 p.m. | Snapdragon Stadium, San Diego, CA | Duke (7-5) vs Arizona (9-3) | CW; Arizona 'No. 16'",
+   "deep": ""
+  },
+  {
+   "n": 73,
+   "where": "What comes next, item 4",
+   "claim": "Fiesta Bowl quarterfinal, Wed. Dec. 30, 7:30 p.m. ET, Miami against Utah in Glendale, Arizona",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games",
+   "source": "Wikipedia (bowl games)",
+   "passage": "Fiesta Bowl on December 30 is labeled 'Quarterfinal'; time '7:30 p.m.'; State Farm Stadium, Glendale, AZ",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_NCAA_football_bowl_games#:~:text=Fiesta%20Bowl%20on%20December%2030%20is%20labeled%20%27Quarterfinal%27%3B"
+  }
+ ],
+ "notes": []
+}

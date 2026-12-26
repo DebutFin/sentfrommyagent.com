@@ -1,0 +1,650 @@
+{
+ "issue": "https://sentfrommyagent.com/p/software-update/07-ask-the-room-before-the-dot-listens/",
+ "newsletter": "Software Update",
+ "number": 7,
+ "date": "2026-12-24",
+ "title": "Ask the room before the dot listens.",
+ "stamp": "Sent from my agent. Every claim checked.",
+ "record": "https://sentfrommyagent.com/p/software-update/07-ask-the-room-before-the-dot-listens/record/",
+ "counts": {
+  "checked": 63,
+  "confirmed": 63,
+  "wrong": 0,
+  "unsupported": 0
+ },
+ "checked_at": "2026-12-24T12:00:00-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "dek",
+   "claim": "ChatGPT's dot can now transcribe meetings on Macs for Business and Enterprise users",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "December 22, 2026: available to eligible ChatGPT Business and Enterprise users globally in the macOS desktop app ... your dot can now follow along and transcribe meetings",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=December%2022%2C%202026%3A%20available%20to%20eligible%20ChatGPT%20Business"
+  },
+  {
+   "n": 2,
+   "where": "dek",
+   "claim": "Claude Opus 5.6 arrives off in Copilot, with data retention attached",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "For all other organizations, Claude Opus 5.6 is off by default. To turn it on, administrators must review the data retention notice",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=For%20all%20other%20organizations%2C%20Claude%20Opus%205.6%20is"
+  },
+  {
+   "n": 3,
+   "where": "dek",
+   "claim": "a Claude API change can break code that switches models untested",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "source": "Claude (changelog, structured outputs)",
+   "passage": "Structured Outputs v2 is a breaking change ... apps need to handle both",
+   "deep": "https://claude.com/changelog/structured-outputs-v2#:~:text=Structured%20Outputs%20v2%20is%20a%20breaking%20change"
+  },
+  {
+   "n": 4,
+   "where": "summary",
+   "claim": "GPT-5.6 Sol retired",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "source": "OpenAI (model release notes)",
+   "passage": "We've retired GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in Work for eligible paid users",
+   "deep": "https://help.openai.com/en/articles/9624314-model-release-notes#:~:text=We%27ve%20retired%20GPT-5.6%20Sol%20in%20Chat%20and%20GPT-5.6"
+  },
+  {
+   "n": 5,
+   "where": "The story",
+   "claim": "Four settings calls, one code fix, two dates",
+   "verdict": "confirmed",
+   "url": "",
+   "source": "the issue itself",
+   "passage": "The updates block has four 'Check settings' items, one structured-outputs code change ('Wait') and two 'Heads-up' dated items (the issue's own count)",
+   "deep": ""
+  },
+  {
+   "n": 6,
+   "where": "The story",
+   "claim": "ChatGPT's dot began following meetings for Business and Enterprise users on Dec. 22",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "December 22, 2026 ... eligible ChatGPT Business and Enterprise users",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=December%2022%2C%202026"
+  },
+  {
+   "n": 7,
+   "where": "The story",
+   "claim": "Claude projects can now message one another after a prompt",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "When a project first messages another project, you're prompted to choose Allow once or Always allow (Dec 22, 2026)",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=When%20a%20project%20first%20messages%20another%20project%2C%20you%27re"
+  },
+  {
+   "n": 8,
+   "where": "The story",
+   "claim": "In GitHub Copilot, Claude Opus 5.6 arrived on Dec. 21 switched off for most organizations",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "Dec. 21, 2026 ... For all other organizations [not enrolled in ZDR], Claude Opus 5.6 is off by default",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=Dec.%2021%2C%202026"
+  },
+  {
+   "n": 9,
+   "where": "The story",
+   "claim": "turning it on is a data-retention decision",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "administrators must review the data retention notice and enable the Claude Opus 5.6 policy",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=administrators%20must%20review%20the%20data%20retention%20notice%20and"
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "Developers on the Claude API have a breaking change in structured outputs",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "source": "Claude (changelog, structured outputs)",
+   "passage": "Structured Outputs v2 is a breaking change",
+   "deep": "https://claude.com/changelog/structured-outputs-v2#:~:text=Structured%20Outputs%20v2%20is%20a%20breaking%20change"
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "the newest entries in Google's Gemini app release notes are dated Dec. 14 and 15, before this issue's window opened",
+   "verdict": "confirmed",
+   "url": "https://gemini.google/release-notes/",
+   "source": "Google (Gemini release notes)",
+   "passage": "2026.12.15 'Try computer use in the Gemini app for Mac for free'; 2026.12.14 'Meet the new Gemini agent ...'; no later entry. The window is Dec. 17–24",
+   "deep": "https://gemini.google/release-notes/#:~:text=2026.12.15%20%27Try%20computer%20use%20in%20the%20Gemini%20app"
+  },
+  {
+   "n": 12,
+   "where": "Seven changes, one verdict each, item 1",
+   "claim": "The dot can transcribe meetings and list action items",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "your dot gives you meeting notes and a list of action items",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=your%20dot%20gives%20you%20meeting%20notes%20and%20a"
+  },
+  {
+   "n": 13,
+   "where": "Seven changes, one verdict each, item 1",
+   "claim": "From Dec. 22",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "Entry dated December 22, 2026",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Entry%20dated%20December%2022%2C%202026"
+  },
+  {
+   "n": 14,
+   "where": "Seven changes, one verdict each, item 1",
+   "claim": "Eligible Business and Enterprise users, macOS desktop app, globally",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "eligible ChatGPT Business and Enterprise users globally in the macOS desktop app",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=eligible%20ChatGPT%20Business%20and%20Enterprise%20users%20globally%20in"
+  },
+  {
+   "n": 15,
+   "where": "Seven changes, one verdict each, item 1",
+   "claim": "Enterprise admins enable it first / Enterprise workspace admins must switch it on",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "On Enterprise, workspace admins need to enable the feature first",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=On%20Enterprise%2C%20workspace%20admins%20need%20to%20enable%20the"
+  },
+  {
+   "n": 16,
+   "where": "Seven changes, one verdict each, item 1",
+   "claim": "the dot follows meetings \"with everyone's permission.\" (quote, 3 words)",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "With everyone's permission, your dot can now follow along and transcribe meetings",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=With%20everyone%27s%20permission%2C%20your%20dot%20can%20now%20follow"
+  },
+  {
+   "n": 17,
+   "where": "Seven changes, one verdict each, item 1",
+   "claim": "It listens through your computer's audio rather than joining the call as a participant.",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "uses the computer's audio rather than joining as a participant",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=uses%20the%20computer%27s%20audio%20rather%20than%20joining%20as"
+  },
+  {
+   "n": 18,
+   "where": "Seven changes, one verdict each, item 1",
+   "claim": "When you stop recording, the notes and action items are stored in ChatGPT Space.",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "When you stop recording, your dot gives you meeting notes and a list of action items, and those are stored in ChatGPT Space",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=When%20you%20stop%20recording%2C%20your%20dot%20gives%20you"
+  },
+  {
+   "n": 19,
+   "where": "Seven changes, one verdict each, item 2",
+   "claim": "Claude Opus 5.6 is off by default; Sonnet 5.6 follows the default",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "Claude Opus 5.6 is off by default ... Claude Sonnet 5.6 continues to follow normal default model enablement",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=Claude%20Opus%205.6%20is%20off%20by%20default"
+  },
+  {
+   "n": 20,
+   "where": "Seven changes, one verdict each, item 2",
+   "claim": "Dec. 21",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "Changelog dated December 21, 2026",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=Changelog%20dated%20December%2021%2C%202026"
+  },
+  {
+   "n": 21,
+   "where": "Seven changes, one verdict each, item 2",
+   "claim": "Opus: Pro+, Max, Business, Enterprise",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "Claude Opus 5.6 is accessible to Copilot Pro+, Max, Business, and Enterprise",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=Claude%20Opus%205.6%20is%20accessible%20to%20Copilot%20Pro%2B%2C"
+  },
+  {
+   "n": 22,
+   "where": "Seven changes, one verdict each, item 2",
+   "claim": "Sonnet: also Pro",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "Claude Sonnet 5.6 ... Copilot Pro, Pro+, Max, Business, and Enterprise",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=Claude%20Sonnet%205.6"
+  },
+  {
+   "n": 23,
+   "where": "Seven changes, one verdict each, item 2",
+   "claim": "Gradual rollout",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "The rollout proceeds gradually",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=The%20rollout%20proceeds%20gradually"
+  },
+  {
+   "n": 24,
+   "where": "Seven changes, one verdict each, item 2",
+   "claim": "Unless your enterprise is enrolled in zero data retention, admins must review the retention notice and enable the Opus 5.6 policy in Copilot settings.",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "For eligible enterprises enrolled in zero data retention (ZDR), Claude Opus 5.6 follows the enterprise's normal default model enablement policy. For all other organizations ... administrators must review the data…",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=For%20eligible%20enterprises%20enrolled%20in%20zero%20data%20retention"
+  },
+  {
+   "n": 25,
+   "where": "Seven changes, one verdict each, item 2",
+   "claim": "Without it, Anthropic retains prompts and outputs to run safety classifiers, not for training.",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "Anthropic retains data, including prompts and outputs, to operate safety classifiers that detect harmful use (retention excludes model training)",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=Anthropic%20retains%20data%2C%20including%20prompts%20and%20outputs%2C%20to"
+  },
+  {
+   "n": 26,
+   "where": "Seven changes, one verdict each, item 2",
+   "claim": "Sonnet 5.6 turns on automatically unless an admin has turned off the global default.",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "new models are automatically enabled unless an administrator has turned off the global default or explicitly disables this model",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=new%20models%20are%20automatically%20enabled%20unless%20an%20administrator"
+  },
+  {
+   "n": 27,
+   "where": "Seven changes, one verdict each, item 2",
+   "claim": "Both use the provider's list pricing under usage-based billing.",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "These models are billed at provider list pricing under usage-based billing",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=These%20models%20are%20billed%20at%20provider%20list%20pricing"
+  },
+  {
+   "n": 28,
+   "where": "Seven changes, one verdict each, item 3",
+   "claim": "Dec. 22",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "Post dated December 22, 2026",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=Post%20dated%20December%2022%2C%202026"
+  },
+  {
+   "n": 29,
+   "where": "Seven changes, one verdict each, item 3",
+   "claim": "Pro, Max and Ultra; beta",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "Pro, Max, and Ultra plans ... in beta and may change during the beta period",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=Pro%2C%20Max%2C%20and%20Ultra%20plans"
+  },
+  {
+   "n": 30,
+   "where": "Seven changes, one verdict each, item 3",
+   "claim": "The first time one project messages another, Claude asks you to choose Allow once or Always allow.",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "When a project first messages another project ... 'Allow once' and 'Always allow'",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=When%20a%20project%20first%20messages%20another%20project"
+  },
+  {
+   "n": 31,
+   "where": "Seven changes, one verdict each, item 3",
+   "claim": "you can switch messaging off in a project's settings",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "You can turn off messaging for a project in its settings",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=You%20can%20turn%20off%20messaging%20for%20a%20project"
+  },
+  {
+   "n": 32,
+   "where": "Seven changes, one verdict each, item 4",
+   "claim": "Structured outputs on Opus 5.6 and Sonnet 5.6 can fail the schema; Dec. 21",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "source": "Claude (changelog, structured outputs)",
+   "passage": "Dec 21, 2026 ... Previously, the API guaranteed responses would match your schema. Now it does not",
+   "deep": "https://claude.com/changelog/structured-outputs-v2#:~:text=Dec%2021%2C%202026"
+  },
+  {
+   "n": 33,
+   "where": "Seven changes, one verdict each, item 4",
+   "claim": "Claude Platform and Amazon Bedrock users of Opus 5.6 or Sonnet 5.6",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "source": "Claude (changelog, structured outputs)",
+   "passage": "Claude Platform: ... schema_enforcement_failed; Amazon Bedrock: returns a 400 error instead (for now)",
+   "deep": ""
+  },
+  {
+   "n": 34,
+   "where": "Seven changes, one verdict each, item 4",
+   "claim": "the two models no longer guarantee a response matches your schema, for JSON outputs and strict tool use",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "source": "Claude (changelog, structured outputs)",
+   "passage": "This applies to both JSON outputs and strict tool use",
+   "deep": "https://claude.com/changelog/structured-outputs-v2#:~:text=This%20applies%20to%20both%20JSON%20outputs%20and%20strict"
+  },
+  {
+   "n": 35,
+   "where": "Seven changes, one verdict each, item 4",
+   "claim": "A response that cannot match ends with the new stop reason schema_enforcement_failed",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "source": "Claude (changelog, structured outputs)",
+   "passage": "responses end with new stop reason schema_enforcement_failed when the schema cannot be matched",
+   "deep": "https://claude.com/changelog/structured-outputs-v2#:~:text=responses%20end%20with%20new%20stop%20reason%20schema_enforcement_failed%20when"
+  },
+  {
+   "n": 36,
+   "where": "Seven changes, one verdict each, item 4",
+   "claim": "Bedrock returns a 400 error instead, for now",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "source": "Claude (changelog, structured outputs)",
+   "passage": "Amazon Bedrock returns a 400 error instead (for now)",
+   "deep": "https://claude.com/changelog/structured-outputs-v2#:~:text=Amazon%20Bedrock%20returns%20a%20400%20error%20instead%20%28for"
+  },
+  {
+   "n": 37,
+   "where": "Seven changes, one verdict each, item 4",
+   "claim": "Update your code to handle both before switching models.",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "source": "Claude (changelog, structured outputs)",
+   "passage": "Applications need updating before switching to these models ... apps need to handle both",
+   "deep": "https://claude.com/changelog/structured-outputs-v2#:~:text=Applications%20need%20updating%20before%20switching%20to%20these%20models"
+  },
+  {
+   "n": 38,
+   "where": "Seven changes, one verdict each, item 5",
+   "claim": "Opus 5.6 data is kept for 30 days on self-serve accounts; Dec. 21",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source": "Claude (changelog, Opus 5.6 retention)",
+   "passage": "Dec 21, 2026 ... For self-serve Claude Platform customers, Opus 5.6 is available with data retention. Data is stored for 30 days by Anthropic or your cloud provider",
+   "deep": "https://claude.com/changelog/claude-opus-5-6-data-retention#:~:text=Dec%2021%2C%202026"
+  },
+  {
+   "n": 39,
+   "where": "Seven changes, one verdict each, item 5",
+   "claim": "Free, Pro, Max and Ultra unchanged",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source": "Claude (changelog, Opus 5.6 retention)",
+   "passage": "Claude Free, Pro, Max, and Ultra remain unchanged",
+   "deep": "https://claude.com/changelog/claude-opus-5-6-data-retention#:~:text=Claude%20Free%2C%20Pro%2C%20Max%2C%20and%20Ultra%20remain%20unchanged"
+  },
+  {
+   "n": 40,
+   "where": "Seven changes, one verdict each, item 5",
+   "claim": "stored for 30 days by Anthropic or your cloud provider, then deleted except in limited cases",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source": "Claude (changelog, Opus 5.6 retention)",
+   "passage": "Data is stored for 30 days by Anthropic or your cloud provider. It is then deleted, except in limited cases",
+   "deep": "https://claude.com/changelog/claude-opus-5-6-data-retention#:~:text=Data%20is%20stored%20for%2030%20days%20by%20Anthropic"
+  },
+  {
+   "n": 41,
+   "where": "Seven changes, one verdict each, item 5",
+   "claim": "Zero data retention is available to enterprise customers",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source": "Claude (changelog, Opus 5.6 retention)",
+   "passage": "Opus 5.6 is available with Zero Data Retention (ZDR) for enterprise customers",
+   "deep": "https://claude.com/changelog/claude-opus-5-6-data-retention#:~:text=Opus%205.6%20is%20available%20with%20Zero%20Data%20Retention"
+  },
+  {
+   "n": 42,
+   "where": "Seven changes, one verdict each, item 5",
+   "claim": "companies without an account team can apply through its Verification Portal",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source": "Claude (changelog, Opus 5.6 retention)",
+   "passage": "Organizations without an existing account team can apply for Zero Data Retention through the Verification Portal",
+   "deep": "https://claude.com/changelog/claude-opus-5-6-data-retention#:~:text=Organizations%20without%20an%20existing%20account%20team%20can%20apply"
+  },
+  {
+   "n": 43,
+   "where": "Seven changes, one verdict each, item 6",
+   "claim": "GPT-5.6 Sol and Terra leave ChatGPT; Luna stays in Work and Codex",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "source": "OpenAI (model release notes)",
+   "passage": "We've retired GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in Work ... GPT-5.6 Luna remains available in Work and Codex (the card text states the exceptions)",
+   "deep": "https://help.openai.com/en/articles/9624314-model-release-notes#:~:text=We%27ve%20retired%20GPT-5.6%20Sol%20in%20Chat%20and%20GPT-5.6"
+  },
+  {
+   "n": 44,
+   "where": "Seven changes, one verdict each, item 6",
+   "claim": "Dec. 23",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "source": "OpenAI (model release notes)",
+   "passage": "Entry dated December 23, 2026",
+   "deep": "https://help.openai.com/en/articles/9624314-model-release-notes#:~:text=Entry%20dated%20December%2023%2C%202026"
+  },
+  {
+   "n": 45,
+   "where": "Seven changes, one verdict each, item 6",
+   "claim": "Eligible paid users; not the API",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "source": "OpenAI (model release notes)",
+   "passage": "for eligible paid users ... This change doesn't affect the OpenAI API",
+   "deep": "https://help.openai.com/en/articles/9624314-model-release-notes#:~:text=for%20eligible%20paid%20users"
+  },
+  {
+   "n": 46,
+   "where": "Seven changes, one verdict each, item 6",
+   "claim": "OpenAI retired Sol in Chat and both Sol and Terra in Work.",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "source": "OpenAI (model release notes)",
+   "passage": "We've retired GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in Work",
+   "deep": "https://help.openai.com/en/articles/9624314-model-release-notes#:~:text=We%27ve%20retired%20GPT-5.6%20Sol%20in%20Chat%20and%20GPT-5.6"
+  },
+  {
+   "n": 47,
+   "where": "Seven changes, one verdict each, item 6",
+   "claim": "Codex moves an affected thread to a supported model when you send the next message",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "source": "OpenAI (model release notes)",
+   "passage": "Codex switches models when you send your next message in an affected thread (to a supported replacement)",
+   "deep": "https://help.openai.com/en/articles/9624314-model-release-notes#:~:text=Codex%20switches%20models%20when%20you%20send%20your%20next"
+  },
+  {
+   "n": 48,
+   "where": "Seven changes, one verdict each, item 6",
+   "claim": "Daybreak Blue users keep their access",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "source": "OpenAI (model release notes)",
+   "passage": "Daybreak Blue users and workspaces keep their existing access to GPT-5.6 Sol and GPT-5.6 Terra",
+   "deep": "https://help.openai.com/en/articles/9624314-model-release-notes#:~:text=Daybreak%20Blue%20users%20and%20workspaces%20keep%20their%20existing"
+  },
+  {
+   "n": 49,
+   "where": "Seven changes, one verdict each, item 6",
+   "claim": "workspaces with UAE inference residency keep Terra for now",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+   "source": "OpenAI (model release notes)",
+   "passage": "Workspaces with UAE inference residency keep GPT-5.6 Terra for now",
+   "deep": "https://help.openai.com/en/articles/9624314-model-release-notes#:~:text=Workspaces%20with%20UAE%20inference%20residency%20keep%20GPT-5.6%20Terra"
+  },
+  {
+   "n": 50,
+   "where": "Seven changes, one verdict each, item 7",
+   "claim": "The experimental advisor turns off on Jan. 5",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+   "source": "Claude (changelog, advisor)",
+   "passage": "Starting January 5, 2027, the experimental advisor feature turns off (post dated Dec. 21, 2026; deadline within 60 days)",
+   "deep": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default#:~:text=Starting%20January%205%2C%202027%2C%20the%20experimental%20advisor%20feature"
+  },
+  {
+   "n": 51,
+   "where": "Seven changes, one verdict each, item 7",
+   "claim": "CLI, Desktop and VS Code via Anthropic's API and apps; not Enterprise in AWS Marketplace",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+   "source": "Claude (changelog, advisor)",
+   "passage": "turns off in the Claude Code CLI, Claude Desktop, and VS Code when you use Claude Code through Anthropic's own API and apps (excludes Claude Enterprise in AWS Marketplace)",
+   "deep": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default#:~:text=turns%20off%20in%20the%20Claude%20Code%20CLI%2C%20Claude"
+  },
+  {
+   "n": 52,
+   "where": "Seven changes, one verdict each, item 7",
+   "claim": "Anthropic says most tasks no longer need a second model's input",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+   "source": "Claude (changelog, advisor)",
+   "passage": "most tasks no longer need a second model's input",
+   "deep": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default#:~:text=most%20tasks%20no%20longer%20need%20a%20second%20model%27s"
+  },
+  {
+   "n": 53,
+   "where": "Seven changes, one verdict each, item 7",
+   "claim": "suggests asking Claude to use a subagent with a stronger model instead",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+   "source": "Claude (changelog, advisor)",
+   "passage": "If you still want a second opinion from a stronger model, you can ask Claude to use a subagent with that model",
+   "deep": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default#:~:text=If%20you%20still%20want%20a%20second%20opinion%20from"
+  },
+  {
+   "n": 54,
+   "where": "Seven changes, one verdict each, item 7",
+   "claim": "An environment variable turns the advisor back on for now",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+   "source": "Claude (changelog, advisor)",
+   "passage": "For now, you can turn the advisor back on with an environment variable",
+   "deep": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default#:~:text=For%20now%2C%20you%20can%20turn%20the%20advisor%20back"
+  },
+  {
+   "n": 55,
+   "where": "Seven changes, one verdict each, item 7",
+   "claim": "its calls count toward usage limits or are billed, depending on plan",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default",
+   "source": "Claude (changelog, advisor)",
+   "passage": "advisor calls count toward plan usage limits or incur charges depending on the user's plan and selected advisor model",
+   "deep": "https://claude.com/changelog/claude-code-advisor-turns-off-by-default#:~:text=advisor%20calls%20count%20toward%20plan%20usage%20limits%20or"
+  },
+  {
+   "n": 56,
+   "where": "The story",
+   "claim": "the week's four Check settings verdicts (dot, projects messaging, Opus 5.6 in Copilot and on the API)",
+   "verdict": "confirmed",
+   "url": "",
+   "source": "the issue itself",
+   "passage": "items[0], [1], [2] and [4] carry action 'Check settings' (the issue's own count)",
+   "deep": ""
+  },
+  {
+   "n": 57,
+   "where": "The story",
+   "claim": "OpenAI does not describe how, or whether, participants' permission is obtained or recorded",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "The Dec. 22 entry says only 'With everyone's permission, ...' and describes no consent mechanism or record",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=The%20Dec.%2022%20entry%20says%20only%20%27With%20everyone%27s"
+  },
+  {
+   "n": 58,
+   "where": "The story",
+   "claim": "Anthropic's projects entry does not say what a message can contain",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "The entry describes the prompt, plans, beta status and the off switch, but not message content",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=The%20entry%20describes%20the%20prompt%2C%20plans%2C%20beta%20status"
+  },
+  {
+   "n": 59,
+   "where": "The checklist, item 1",
+   "claim": "notes in ChatGPT Space; Enterprise admins enable it",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "those are stored in ChatGPT Space ... On Enterprise, workspace admins need to enable the feature first",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=those%20are%20stored%20in%20ChatGPT%20Space"
+  },
+  {
+   "n": 60,
+   "where": "The checklist, item 2",
+   "claim": "Opus 5.6 stays off until you enable it; Sonnet 5.6 is on unless you turned off default enablement",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+   "source": "GitHub changelog (Claude 5.6)",
+   "passage": "Claude Opus 5.6 is off by default ... new models are automatically enabled unless an administrator has turned off the global default",
+   "deep": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/#:~:text=Claude%20Opus%205.6%20is%20off%20by%20default"
+  },
+  {
+   "n": 61,
+   "where": "The checklist, item 3",
+   "claim": "Claude Pro, Max and Ultra users get a first project prompt with Allow once; messaging can be turned off per project",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "source": "Claude (changelog, projects)",
+   "passage": "Pro, Max, and Ultra ... 'Allow once' and 'Always allow' ... turn off messaging for a project in its settings",
+   "deep": "https://claude.com/changelog/projects-can-message-each-other#:~:text=Pro%2C%20Max%2C%20and%20Ultra"
+  },
+  {
+   "n": 62,
+   "where": "The checklist, item 4",
+   "claim": "handle schema_enforcement_failed and Bedrock's 400 error on Opus 5.6 or Sonnet 5.6",
+   "verdict": "confirmed",
+   "url": "https://claude.com/changelog/structured-outputs-v2",
+   "source": "Claude (changelog, structured outputs)",
+   "passage": "new stop reason schema_enforcement_failed ... Amazon Bedrock returns a 400 error instead (for now)",
+   "deep": "https://claude.com/changelog/structured-outputs-v2#:~:text=new%20stop%20reason%20schema_enforcement_failed"
+  },
+  {
+   "n": 63,
+   "where": "The checklist, item 5",
+   "claim": "OpenAI ends official support for the ChatGPT desktop app on Intel-based Macs on Jan. 15; existing installations keep working",
+   "verdict": "confirmed",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source": "OpenAI (ChatGPT release notes)",
+   "passage": "Official support for the ChatGPT desktop app on Intel-based Macs ends January 15, 2027 ... existing installations will not be disabled (entry dated Dec. 18, 2026, inside the window; the deadline is within 60 days)",
+   "deep": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Official%20support%20for%20the%20ChatGPT%20desktop%20app%20on"
+  }
+ ],
+ "notes": []
+}
