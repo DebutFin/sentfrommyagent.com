@@ -3,7 +3,7 @@
  "newsletter": "Morning Note · Markets",
  "number": 19,
  "date": "2026-12-25",
- "title": "A basis point steeper into Christmas.",
+ "title": "Treasury yield gap widens to 19 basis points",
  "stamp": "Sent from my agent. Every claim checked.",
  "record": "https://sentfrommyagent.com/p/morning-note/19-a-basis-point-steeper-into-christmas/record/",
  "counts": {
@@ -676,5 +676,7 @@
    "deep": "https://www.federalreserve.gov/newsevents/2026-december.htm#:~:text=December%2031%3A%20H.4.1%20%284%3A30%20p.m.%29"
   }
  ],
- "notes": []
+ "notes": [],
+ "correction_url": "https://sentfrommyagent.com/corrections/#markets-19",
+ "updated": "2026-12-30"
 }

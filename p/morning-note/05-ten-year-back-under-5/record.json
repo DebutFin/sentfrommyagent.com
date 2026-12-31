@@ -861,5 +861,7 @@
   "Nikkei row: the value (Tokyo close 3:30 p.m. JST = 2:30 a.m. ET Oct. 23) predates the deadline, but the cited FRED page shows 'Updated: Oct 23, 2026 7:02 AM CDT', so that page could not have shown it at 4:30 AM ET. Value confirmed; consider a source that published it before the deadline.",
   "Reuters' own measure of the 10-year move was 'fell 19.3 basis points to 4.953%'; the draft's 17 bp/4.96% is Treasury's par curve and is attributed as such. Reuters also says Meta 'lost nearly 8%' (likely intraday) vs Yahoo's 6.98% close; the draft uses the close.",
   "No political opinion found. No conduct issue found: analysis is labelled as 'this issue's reading' and outlooks are impersonal and conditional. No quote over 14 words. Background dates (March 2023, April 2002) are inside Reuters attribution."
- ]
+ ],
+ "correction_url": "https://sentfrommyagent.com/corrections/#markets-05",
+ "updated": "2026-12-30"
 }

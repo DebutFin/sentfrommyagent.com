@@ -125,7 +125,7 @@
   var results = document.querySelector('.results'), arch = document.querySelector('.arch');
   var root = box.getAttribute('data-root') || '', fileStyle = box.getAttribute('data-style') === 'file';
   var ed = box.getAttribute('data-ed'), edName = box.getAttribute('data-edname');
-  var index = null, rows = [].slice.call(document.querySelectorAll('.arch .list li')), limit = 50;
+  var paragraphs = {}, index = null, rows = [].slice.call(document.querySelectorAll('.arch .list li')), limit = 50;
   var label = box.querySelector('label[for=q]'), label0 = label ? label.textContent : '';
   function scopeLabel() { if (label && ed) label.textContent = (all && all.checked) ? 'Search every newsletter' : label0; }
   function remember(q) { try { var u = new URL(location.href); if (q) u.searchParams.set('q', q); else u.searchParams.delete('q'); history.replaceState(null, '', u); } catch (e) {} }
@@ -137,23 +137,37 @@
   function no(n) { return 'No. ' + String(n).padStart(2, '0'); }
 
   fetch(root + 'archive/index.json').then(function (r) { return r.ok ? r.json() : null; })
-    .then(function (d) { index = d; if (input.value) render(input.value); }).catch(function () { index = null; if (input.value) render(input.value); });
+    .then(function (d) { index = d; render(input.value); }).catch(function () { index = null; render(input.value); });
 
+  fetch(root+'archive/passages.json').then(function(r){if(r.ok)return r.json()}).then(function(v){paragraphs=v||{};if(input.value||document.getElementById('sma-date').value)render(input.value)}).catch(function(){});
   function render(q) {
-    var w = words(q);
+    var date=document.getElementById('sma-date').value, match=new Map();
+    var exact=/^"[^"]+"$/.test(q.trim());
+    var w=exact?[q.trim().slice(1,-1).toLowerCase()]:words(q);
     more.hidden = true;
-    if (!w.length) { results.hidden = true; arch.hidden = false; rows.forEach(function (li) { li.hidden = false; }); count.textContent = ''; return; }
+    if (!w.length && !date) { results.hidden = true; arch.hidden = false; rows.forEach(function (li) { li.hidden = false; }); count.textContent = ''; return; }
     if (index) {
       var scoped = ed && !(all && all.checked);
       var hits = index.filter(function (x) {
         if (scoped && x.id !== ed) return false;
         var hay = (x.t + ' ' + x.s + ' ' + (x.k || '') + ' ' + x.e + ' ' + no(x.n) + ' no. ' + x.n + ' ' + x.h + ' ' + x.d).toLowerCase();
-        return w.every(function (k) { return hay.indexOf(k) > -1; });
+        if(date && x.d!==date)return false;
+        var body=paragraphs[x.u]||[],full=(hay+' '+body.join(' ')).toLowerCase();
+        if(!w.every(function(k){return full.indexOf(k)>-1}))return false;
+        if(w.length){
+          var j=body.findIndex(function(p){return w.every(function(k){return p.toLowerCase().includes(k)})});
+          if(j>=0){
+            var start=Math.max(0,body[j].toLowerCase().indexOf(w[0])-55);
+            var line=(start?'…':'')+body[j].slice(start,start+173)+(body[j].length>start+173?'…':'');
+            match.set(x.u,{line:line,hash:'#passage-'+(j+1)});
+          }
+        }
+        return true;
       });
       var shown = hits.slice(0, limit);
       results.innerHTML = shown.map(function (x) {
         return '<li class="ed-' + esc(x.id) + '" style="--mk:' + esc(x.m) + '"><span class="no"><i class="dot"></i>' + esc(x.e) + ' · ' + no(x.n) + '</span>' +
-          '<div class="txt"><h3><a href="' + esc(href(x.u)) + '">' + esc(x.t) + '</a></h3><p>' + esc(x.s) + '</p></div>' +
+          '<div class="txt"><h3><a href="' + esc(href(x.u)) + '">' + esc(x.t) + '</a></h3><p>' + (match.has(x.u)?esc(match.get(x.u).line)+' <a class="u" href="'+esc(href(x.u)+match.get(x.u).hash)+'">Read passage</a>':esc(x.s)) + '</p></div>' +
           '<span class="dt"><time datetime="' + esc(x.d) + '">' + esc(x.h) + '</time>' +
           (x.p ? '<a class="pdfl" href="' + esc(root + x.p) + '" target="_blank" rel="noopener" aria-label="PDF of ' + esc(x.e) + ' ' + no(x.n) + '">PDF</a>' : '') + '</span></li>';
       }).join('');
@@ -165,7 +179,7 @@
     } else {
       var n = 0;
       rows.forEach(function (li) {
-        var ok = w.every(function (k) { return (li.getAttribute('data-q') || '').indexOf(k) > -1; });
+        var ok=(!date||li.querySelector('time')?.dateTime===date)&&w.every(function (k) { return (li.getAttribute('data-q') || '').indexOf(k) > -1; });
         li.hidden = !ok; n += ok ? 1 : 0;
       });
       count.textContent = n ? n + ' on this page' : 'Nothing on this page matches.';

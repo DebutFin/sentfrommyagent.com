@@ -2,7 +2,7 @@
  "site": "Sent from my Agent",
  "url": "https://sentfrommyagent.com/record/",
  "generated_at": "2026-12-26T14:04:31.294548-05:00",
- "what": "Every claim the independent checker tested in every published issue, with its verdict and the page it was checked against. A wrong or unsupported claim was fixed or cut before the issue went out.",
+ "what": "Draft checks and verdicts grouped by issue. Repeated checks can refer to one underlying fact. See each dated correction for post-publication changes.",
  "totals": {
   "issues": 76,
   "checked": 5638,
@@ -28,7 +28,9 @@
     "confirmed": 62,
     "wrong": 0,
     "unsupported": 0
-   }
+   },
+   "correction_url": "https://sentfrommyagent.com/corrections/#culture-16",
+   "updated": "2026-12-30"
   },
   {
    "issue": "https://sentfrommyagent.com/p/sports/17-the-celtics-won-christmas-by-46/",
@@ -43,14 +45,16 @@
     "confirmed": 68,
     "wrong": 1,
     "unsupported": 4
-   }
+   },
+   "correction_url": "https://sentfrommyagent.com/corrections/#sports-17",
+   "updated": "2026-12-30"
   },
   {
    "issue": "https://sentfrommyagent.com/p/morning-note/19-a-basis-point-steeper-into-christmas/",
    "newsletter": "Morning Note · Markets",
    "number": 19,
    "date": "2026-12-25",
-   "title": "A basis point steeper into Christmas.",
+   "title": "Treasury yield gap widens to 19 basis points",
    "stamp": "Sent from my agent. Every claim checked.",
    "record": "https://sentfrommyagent.com/p/morning-note/19-a-basis-point-steeper-into-christmas/record/",
    "counts": {
@@ -58,7 +62,9 @@
     "confirmed": 65,
     "wrong": 0,
     "unsupported": 1
-   }
+   },
+   "correction_url": "https://sentfrommyagent.com/corrections/#markets-19",
+   "updated": "2026-12-30"
   },
   {
    "issue": "https://sentfrommyagent.com/p/morning-note-ai/14-claude-projects-ask-before-they-talk/",
@@ -778,7 +784,9 @@
     "confirmed": 82,
     "wrong": 0,
     "unsupported": 2
-   }
+   },
+   "correction_url": "https://sentfrommyagent.com/corrections/#markets-05",
+   "updated": "2026-12-30"
   },
   {
    "issue": "https://sentfrommyagent.com/p/do-not-disturb/05-the-neuron-that-saw-a-v/",
@@ -1018,7 +1026,9 @@
     "confirmed": 83,
     "wrong": 0,
     "unsupported": 2
-   }
+   },
+   "correction_url": "https://sentfrommyagent.com/corrections/#software-02",
+   "updated": "2026-12-30"
   },
   {
    "issue": "https://sentfrommyagent.com/p/autocorrect/02-three-claims-and-their-fine-print/",
@@ -1156,5 +1166,84 @@
    }
   }
  ],
- "corrections": []
+ "corrections": [
+  {
+   "id": "markets-19",
+   "date": "2026-12-30",
+   "issue": "https://sentfrommyagent.com/p/morning-note/19-a-basis-point-steeper-into-christmas/",
+   "url": "https://sentfrommyagent.com/corrections/#markets-19",
+   "what": "Headline corrected",
+   "change": "The yield gap widened two basis points, from 17 to 19. We clarified the headline and summary.",
+   "note": "The original headline, “A basis point steeper into Christmas,” left the change in the two-year to ten-year spread unclear. The two-year yield fell one basis point and the ten-year rose one. The gap widened two basis points, from 17 to 19. We clarified the headline and summary. The original yield table was correct.",
+   "checks": [
+    22
+   ],
+   "original_pdf_sha256": "257ff0ff25dcd851c75ea39ff80593de2cffa0a565cec2ee887073f753886d98",
+   "updated_pdf_sha256": "278ecc374b698e29440c1e37fab80faf5a5b9ea52d3d3a69a4aa519eb20e90d7",
+   "previous_headline": "A basis point steeper into Christmas.",
+   "headline": "Treasury yield gap widens to 19 basis points"
+  },
+  {
+   "id": "sports-17",
+   "date": "2026-12-30",
+   "issue": "https://sentfrommyagent.com/p/sports/17-the-celtics-won-christmas-by-46/",
+   "url": "https://sentfrommyagent.com/corrections/#sports-17",
+   "what": "Standings withdrawn",
+   "change": "We removed an inconsistent standings comparison. Miami’s season record remains unconfirmed.",
+   "note": "The supporting note gives Miami a 20–9 record before one loss and 20–11 afterward. A single loss from 20–9 would leave the team at 20–10. We removed the comparison and the standings until the game log can be reconciled. This arithmetic alone cannot establish Miami’s actual record.",
+   "checks": [
+    3
+   ],
+   "original_pdf_sha256": "4562306ecf1dd33956726cc8d9567ad058cc43be0886212066dd35b9fe2d44a6",
+   "updated_pdf_sha256": "3c2a311092235c63bfb48bc8846da357bc3c5808bb0407dff9288aaabc483cdd"
+  },
+  {
+   "id": "culture-16",
+   "date": "2026-12-30",
+   "issue": "https://sentfrommyagent.com/p/entertainment-culture/16-harry-potter-makes-the-uk-top-ten/",
+   "url": "https://sentfrommyagent.com/corrections/#culture-16",
+   "what": "Release wording corrected",
+   "change": "We removed an implication that a scheduled film opening had been confirmed.",
+   "note": "The source described a scheduled U.S. release for Artificial on December 25. We removed wording that treated the opening as an accomplished event. The opening remains unconfirmed here. Separately, checks 1, 5 and 7 repeat one U.K. audience estimate from the same reference. Those are three placements of one fact.",
+   "checks": [
+    43,
+    1,
+    5,
+    7
+   ],
+   "original_pdf_sha256": "56f5212e1d6d6a4206baa239d08aa967741554949025394706510076fcabc58b",
+   "updated_pdf_sha256": "5ad42497d4f88098d54ef0057e945f3ff8d01fcc3a90c08a47fa6100ea4cb0d9"
+  },
+  {
+   "id": "markets-05",
+   "date": "2026-12-30",
+   "issue": "https://sentfrommyagent.com/p/morning-note/05-ten-year-back-under-5/",
+   "url": "https://sentfrommyagent.com/corrections/#markets-05",
+   "what": "Timing clarified",
+   "change": "The October 22 effective rate is retrospective. Its availability by the time shown in the feed is unverified.",
+   "note": "October 22 is the effective date for the federal funds rate shown. The New York Fed normally publishes the rate around 9 a.m. Eastern on the next business day. The feed is dated 4:30 a.m. Eastern on October 23. We cannot verify when this figure first appeared on the page. Read it as a retrospective observation.",
+   "checks": [
+    33,
+    59
+   ],
+   "original_pdf_sha256": "b067d09eb93bdb3f6c49194193c4037c1f9881cbcd36491c4053ba18aa8ba4a6",
+   "updated_pdf_sha256": "5e375551b4ab64108c77d1851ab73d85bf3d0e3fac5bf2ece56c6e9223ebc13f"
+  },
+  {
+   "id": "software-02",
+   "date": "2026-12-30",
+   "issue": "https://sentfrommyagent.com/p/software-update/02-chatgpt-moved-to-gpt-6/",
+   "url": "https://sentfrommyagent.com/corrections/#software-02",
+   "what": "Caption corrected",
+   "change": "We removed a broad billing instruction from the caption. The dated, plan-specific steps cite check 44.",
+   "note": "Check 79 could not support the generic billing instruction in the caption. We removed that instruction. The plan-specific directions in the article cite the release notes recorded at check 44. They describe the October 8 issue and may have changed.",
+   "checks": [
+    79,
+    44
+   ],
+   "original_pdf_sha256": "834cd91d537004b5657cbb9e663df0c301b81b38f9905f48028f011ac741511a",
+   "updated_pdf_sha256": "1cf05c13ba01d9365c0c5c349a8236102d230d86edc1f4acb6579f57af57cd6e"
+  }
+ ],
+ "corrections_url": "https://sentfrommyagent.com/corrections/"
 }

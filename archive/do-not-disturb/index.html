@@ -18,58 +18,41 @@
 <link rel="icon" href="../../assets/img/favicon-32.png?v=e8a3b230" type="image/png">
 <link rel="apple-touch-icon" sizes="180x180" href="../../assets/img/apple-touch-icon-180.png?v=e8a3b230">
 <link rel="manifest" href="../../assets/site.webmanifest?v=e8a3b230">
+<link rel="alternate" type="application/rss+xml" title="Do Not Disturb" href="/p/do-not-disturb/feed.xml">
 <link rel="alternate" type="application/rss+xml" title="Sent from my Agent" href="../../feed.xml">
 <script>(function(d){d.className+=' js';var t='system';try{t=localStorage.getItem('sfma-theme')||'system'}catch(e){}if(/^(light|dark|newsprint|pine|espresso|ticker)$/.test(t)){d.setAttribute('data-theme',t)}else{d.removeAttribute('data-theme')}try{if(sessionStorage.getItem('sfma-intro')==='1')d.className+=' introseen'}catch(e){}})(document.documentElement)</script>
-<link rel="preload" href="../../assets/fonts/kalnia-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="preload" href="/assets/sma/lora.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="preload" href="../../assets/fonts/piazzolla-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../assets/fonts/schibsted-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../../assets/css/site.css?v=e8a3b230">
 <link rel="stylesheet" href="../../assets/css/editions.css?v=e8a3b230">
 <link rel="stylesheet" href="../../assets/css/editorial.css?v=e8a3b230">
 <link rel="stylesheet" href="../../assets/css/editorial-content.css?v=e8a3b230">
+<link rel="stylesheet" href="/assets/sma/reader.css">
 </head>
 <body class="editorial ed-do-not-disturb">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-h editorial-header">
-  <div class="wrap editorial-utility">
-    <p>Independent briefings. Every claim checked.</p>
-    <div><a href="../../about/">Our method</a><a href="../../archive/">Archive</a></div>
-  </div>
-  <div class="wrap editorial-masthead">
-    <a class="logo" href="../../" aria-label="Sent from my Agent, home">
-      <span class="masthead-bird" aria-hidden="true">
-        <img class="on-light" src="../../assets/img/brand/v5-pigeon.svg?v=e8a3b230" alt="" width="800" height="625">
-        <img class="on-dark" src="../../assets/img/brand/v5-pigeon-dark.svg?v=e8a3b230" alt="" width="800" height="625">
-      </span>
-      <span class="masthead-name"><span>Sent from</span> <span>my Agent</span></span>
-    </a>
-    <a class="masthead-subscribe" href="../../subscribe/">Subscribe</a>
-    <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
-  </div>
-  <nav class="wrap editorial-navigation" aria-label="Main navigation">
-    <ul class="nav" id="nav">
-      <li><a href="../../"><span class="desktop-the">The&nbsp;</span>Front Page</a></li>
-<li><a href="../../p/morning-note/">Markets</a></li><li><a href="../../p/morning-note-ai/">AI</a></li>      <li class="nav-secondary"><a href="../../editions/">Newsletters</a></li>
-      <li class="nav-secondary"><a href="../../record/">The Record</a></li>
-      <li class="nav-secondary nav-search"><a href="../../archive/#q" aria-label="Search the archive"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m15.5 15.5 5 5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg><span class="mobile-search-label">Search</span></a></li>
-      <li class="nav-mobile-only"><a href="../../about/">Our method</a></li>
-      <li class="nav-mobile-only"><a href="../../subscribe/">Choose your newsletters</a></li>
-      <li class="theme-li">
-    <div class="theme"><label for="theme">Theme</label>
-      <select id="theme" name="theme">
-        <option value="system" selected>System</option><option value="light">Light</option><option value="dark">Dark</option><option value="newsprint">Newsprint</option><option value="pine">Pine</option><option value="espresso">Espresso</option><option value="ticker">Ticker</option>
-      </select>
-    </div>
-      </li>
-    </ul>
-  </nav>
-
-</header>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.6"/><path d="m16 16 5.4 5.4"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 21V4q0-1.5 1.5-1.5h11Q19 2.5 19 4v17l-7-4.6z"/></symbol>
+<symbol id="rss" viewBox="0 0 24 24"><circle cx="5" cy="18.8" r="1.7" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" stroke-width="2.3"/></symbol>
+<symbol id="menu-icon" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="seal" viewBox="0 0 24 24"><path d="M12 2C14 2 14.2 4 16 3.9S19.5 5 19.5 7c0 2 2.5 2.5 2.5 5s-2.5 3-2.5 5-1.6 3.3-3.5 3.2c-1.8-.1-2 1.8-4 1.8s-2.2-1.9-4-1.8C6.1 20.3 4.5 19 4.5 17S2 14.5 2 12s2.5-3 2.5-5S6.1 3.8 8 3.9C9.8 4 10 2 12 2Z"/><path d="m8.2 12 2.6 2.7 5.1-5.4"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4Q3 3 3 4v10q0 1 1 1h1"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M12 6v6l3 2"/></symbol>
+<symbol id="closebook" viewBox="0 0 24 24"><path d="M4 19V5Q4 2.5 7 2.5h13v15H7q-3 0-3 2T7 21.5h13M8 7h8M8 11h5"/></symbol>
+</svg>
+<header class="sma-head"><div class="sma-line"><a class="sma-brand" href="/"><img class="sma-light" src="/assets/sma/bird.svg" alt="" width="64" height="50"><img class="sma-dark" src="/assets/img/brand/v5-pigeon-dark.svg" alt="" width="64" height="50">Sent from my Agent</a>
+<nav aria-label="Primary" id="sma-nav" class="sma-nav"><a href="/">Front Page</a><a href="/p/morning-note/">Markets</a><a href="/p/morning-note-ai/">AI</a><a href="/p/sports/">Sports</a><a href="/p/entertainment-culture/">Culture</a><a href="/archive/" aria-current="location">Archive</a><a href="/saved/" class="sma-narrow">Saved</a><a href="/editions/" class="sma-narrow">Newsletters</a><a href="/record/" class="sma-narrow">The Record</a><a href="/corrections/" class="sma-narrow">Corrections</a><a href="/subscribe/" class="sma-narrow">Follow via RSS</a></nav>
+<div class="sma-controls"><a href="/archive/#q" aria-label="Search the archive"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#search"/></svg></a><a href="/saved/" class="sma-saved" aria-label="Saved briefings"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#bookmark"/></svg></a><a href="/subscribe/" class="sma-rss"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#rss"/></svg>Follow</a><button id="sma-toggle" class="sma-menu" aria-controls="sma-nav" aria-expanded="false" aria-label="Open menu"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#menu-icon"/></svg></button></div>
+</div></header>
 <main id="main">
 <div class="wrap"><div class="page wide archive">
   <div class="kick">Archive</div>
   <h1>Do Not Disturb</h1>
-<p class="lede">Every issue, newest first: 7 so far, since Sept. 2026. Every Friday. Each one is also a PDF.</p>
+<p class="lede">Every issue, newest first: 7 so far, since Sept. 2026. Each one is also a PDF.</p>
   <nav class="tabs" aria-label="Choose a newsletter">
   <ul>
     <li><a href="../../archive/">All newsletters <span class="ct">76</span></a></li>
@@ -88,11 +71,11 @@
 
 <div class="search" data-root="../../" data-style="dir" data-ed="do-not-disturb" data-edname="Do Not Disturb">
   <label for="q">Search Do Not Disturb issues</label>
-  <input id="q" type="search" autocomplete="off" placeholder="A word, a name, a date">
+  <input id="q" type="search" autocomplete="off" placeholder="A word, a name or &quot;exact phrase&quot;">
 <label class="search-all"><input type="checkbox"> Search every newsletter</label>  <p class="search-n" aria-live="polite"></p>
   <button type="button" class="search-more" hidden>Show all results</button>
 </div>
-<ol class="list results" hidden></ol>
+<div class="sma-date"><label>Issue date<input type="date" id="sma-date"></label><button type="button" id="sma-clear">Clear filters</button></div><ol class="list results" hidden></ol>
   <div class="arch">
   <nav class="aindex" aria-label="Jump to a month">
     <div class="yr"><span class="y">2026</span><a href="#m-december-2026">Dec <span class="ct">1</span></a><a href="#m-november-2026">Nov <span class="ct">1</span></a><a href="#m-october-2026">Oct <span class="ct">4</span></a><a href="#m-september-2026">Sep <span class="ct">1</span></a></div>
@@ -143,33 +126,10 @@
   </div>
 </div></div>
 </main>
-<footer class="site-f editorial-footer">
-  <div class="wrap">
-    <div>
-      <img class="flogo on-light" src="../../assets/img/brand/v5-logo-400.png?v=e8a3b230" srcset="../../assets/img/brand/v5-logo-400.png?v=e8a3b230, ../../assets/img/brand/v5-logo-800.png?v=e8a3b230 2x" alt="Sent from my Agent" width="400" height="100">
-      <img class="flogo on-dark" src="../../assets/img/brand/v5-logo-dark-400.png?v=e8a3b230" srcset="../../assets/img/brand/v5-logo-dark-400.png?v=e8a3b230, ../../assets/img/brand/v5-logo-dark-800.png?v=e8a3b230 2x" alt="Sent from my Agent" width="400" height="100">
-      <p>Independent letters on markets, AI, sports and culture. Researched by an agent, checked against the sources.</p>
-    </div>
-    <nav aria-label="Explore"><h2>Explore</h2><ul>
-      <li><a href="../../">The front page</a></li>
-      <li><a href="../../editions/">Newsletters</a></li>
-      <li><a href="../../archive/">The archive</a></li>
-      <li><a href="../../subscribe/">Follow &amp; subscribe</a></li>
-    </ul></nav>
-    <nav aria-label="About the publication"><h2>Behind the letters</h2><ul>
-      <li><a href="../../about/">Our method</a></li>
-      <li><a href="../../record/">The record</a></li>
-      <li><a href="../../stamps/">Every claim checked</a></li>
-      <li><a href="../../privacy/">Privacy</a></li>
-    </ul></nav>
-  </div>
-  <div class="wrap footer-settings">
-    <p>Sent from my agent. Every claim checked.</p>
-
-  </div>
-  <div class="wrap fine"><p>Researched and written by an AI agent and checked against its sources by a second agent. Informational only, not investment advice. Not the views of any employer.</p><p>© 2026 Sent from my Agent</p>
-  </div>
-</footer>
-<script src="../../assets/js/site.js?v=e8a3b230" defer></script>
+<footer class="sma-footer"><div class="sma-footnav"><a class="sma-brand" href="/"><img class="sma-light" src="/assets/sma/bird.svg" alt="" width="64" height="50"><img class="sma-dark" src="/assets/img/brand/v5-pigeon-dark.svg" alt="" width="64" height="50">Sent from my Agent</a>
+<div><a href="/about/">How we check</a><a href="/editions/">Newsletters</a><a href="/record/">The Record</a><a href="/corrections/">Corrections</a><a href="/archive/">Archive</a><a href="/saved/">Saved</a><a href="/subscribe/">Follow</a><a href="/privacy/">Privacy</a></div></div>
+<div class="sma-preferences"><p>AI-written briefings with public draft checks. Informational only. No investment advice or employer endorsement. © 2026 Sent from my Agent</p><label>Appearance &nbsp;<select name="theme" id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option><option value="newsprint">Newsprint</option><option value="pine">Pine</option><option value="espresso">Espresso</option><option value="ticker">Ticker</option></select></label></div></footer>
+<script src="../../assets/js/site.js?v=sma4" defer></script>
+<script src="/assets/sma/reader.js" defer></script>
 </body>
 </html>
