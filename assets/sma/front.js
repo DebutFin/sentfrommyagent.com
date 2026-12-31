@@ -146,7 +146,29 @@ function openStat(i){
  const [label,v]=ratesTape()[i];
  modal('stat',label+' · '+level(i,v[4]),'<p class="info">Five trading sessions ending '+dLabel(sessions[4],true)+'. Changes are measured in basis points from the previous session shown.</p><table><thead><tr><th>Date</th><th>Level</th><th>Change</th></tr></thead><tbody>'+sessions.map((day,j)=>'<tr><td>'+dLabel(day,true)+'</td><td>'+level(i,v[j])+'</td><td>'+(j?change(v[j]-v[j-1]):'—')+'</td></tr>').join('')+'</tbody></table><p class="fine">The 2s10s spread equals the ten-year yield less the two-year yield.</p><div class="acts">'+sourceLinks(sessions)+'<button class="inline" data-act="spread">'+icon('seal')+'Check the math</button></div>')
 }
-if($('#market-sessions'))window.showMarketCurve(JSON.parse($('#market-sessions').textContent));
+if($('#market-sessions')){
+ window.showMarketCurve(JSON.parse($('#market-sessions').textContent));
+ // A workflow commit to the data file need not trigger a Pages rebuild.
+ // Keep the embedded date and numbers together on any failure.
+ const refresh=async()=>{
+  try{
+   const response=await fetch('https://raw.githubusercontent.com/DebutFin/sentfrommyagent.com/main/assets/sma/curve.json',{
+    credentials:'omit',referrerPolicy:'no-referrer',cache:'no-cache',redirect:'error',
+    signal:globalThis.AbortSignal?.timeout?.(7000)
+   });
+   if(!response.ok)return;
+   const raw=await response.text();
+   if(raw.length>4096)return;
+   const values=JSON.parse(raw);
+   if(Array.isArray(values)&&values.length===5&&JSON.stringify(values)!==JSON.stringify(sessions))window.showMarketCurve(values);
+  }catch{/* The last checked snapshot above remains available. */}
+ };
+ refresh();
+ let last=Date.now();
+ document.addEventListener('visibilitychange',()=>{
+  if(!document.hidden&&Date.now()-last>=900000){last=Date.now();refresh()}
+ });
+}
 function read(i){
  let x=data[i],f=features[i];
  if(!f){location.assign(x.href);return}

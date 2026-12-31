@@ -1,5 +1,8 @@
 name: Refresh Treasury par yields
 on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/treasury.yml", ".github/treasury.py"]
   schedule:
     - cron: "47 21,23 * * 1-5"
   workflow_dispatch:
