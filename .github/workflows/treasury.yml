@@ -1,0 +1,40 @@
+name: Refresh Treasury par yields
+on:
+  schedule:
+    - cron: "47 21,23 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: treasury-points
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.repository == 'DebutFin/sentfrommyagent.com' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          sparse-checkout: |
+            .github
+            assets/sma
+      - name: Publish the dated Treasury table only
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e PAUSE
+          test -s assets/sma/curve.json
+          cp assets/sma/curve.json .github/curve.json
+          python3 .github/treasury.py
+          if cmp -s .github/curve.json assets/sma/curve.json; then
+            echo 'No new Treasury observation.'
+            exit 0
+          fi
+          cp .github/curve.json assets/sma/curve.json
+          git config user.name sfma-bot
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -- assets/sma/curve.json
+          test "$(git diff --cached --name-only)" = "assets/sma/curve.json"
+          git commit -m "Update daily Treasury observations"
+          git push origin HEAD:main
