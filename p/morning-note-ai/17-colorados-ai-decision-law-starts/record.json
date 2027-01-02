@@ -1,0 +1,436 @@
+{
+ "issue": "https://sentfrommyagent.com/p/morning-note-ai/17-colorados-ai-decision-law-starts/",
+ "newsletter": "Morning Note · AI",
+ "number": 17,
+ "date": "2027-01-02",
+ "title": "Colorado's AI decision law starts.",
+ "stamp": "Sent from my agent. Selected draft checks.",
+ "record": "https://sentfrommyagent.com/p/morning-note-ai/17-colorados-ai-decision-law-starts/record/",
+ "counts": {
+  "checked": 39,
+  "confirmed": 39,
+  "wrong": 0,
+  "unsupported": 0
+ },
+ "checked_at": "2027-01-02T12:32:23-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "title",
+   "claim": "Colorado's AI decision law starts.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "Bill summary: the act \"repeals and reenacts those provisions with new requirements regarding the use of automated decision-making technology in consequential decisions\"; duties run \"starting January 1, 2027\".…",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=Bill%20summary%3A%20the%20act%20%22repeals%20and%20reenacts%20those"
+  },
+  {
+   "n": 2,
+   "where": "dek (sentence 1)",
+   "claim": "When software helps decide a Colorado job, lease or loan, the person now gets notice.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "Consequential decisions include \"employment, housing, financial or lending services\"; \"deployers provide clear and conspicuous notice to consumers at the point of interaction with a covered ADMT.\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=Consequential%20decisions%20include%20%22employment%2C%20housing%2C%20financial%20or%20lending"
+  },
+  {
+   "n": 3,
+   "where": "dek (sentence 2)",
+   "claim": "After a rejection they get an explanation and a route to human review.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"A deployer is required to provide a consumer with a plain language description of a covered ADMT's role within 30 days after the covered ADMT makes a consequential decision that results in an adverse outcome\";…",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22A%20deployer%20is%20required%20to%20provide%20a%20consumer"
+  },
+  {
+   "n": 4,
+   "where": "dek (sentence 3)",
+   "claim": "The rules with the details start Jan. 14.",
+   "verdict": "confirmed",
+   "url": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/",
+   "source": "Privacy World",
+   "passage": "Squire Patton Boggs (Dec. 22, 2026): rules to be published Dec. 25 and effective \"January 14\" (20 days after publication)",
+   "deep": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/#:~:text=Squire%20Patton%20Boggs%20%28Dec.%2022%2C%202026%29%3A%20rules%20to"
+  },
+  {
+   "n": 5,
+   "where": "summary",
+   "claim": "Colorado's automated decision law replaced its AI act on Jan. 1. It requires notice, a 30-day explanation after an adverse outcome and a right to request human review.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"In 2024, the general assembly enacted Senate Bill 24-205 ... The act repeals and reenacts those provisions\"; notice at point of interaction; plain-language description within 30 days after an adverse outcome; right…",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22In%202024%2C%20the%20general%20assembly%20enacted%20Senate%20Bill"
+  },
+  {
+   "n": 6,
+   "where": "The story",
+   "claim": "Colorado's law on automated decision-making technology took effect on Jan. 1, replacing the state's 2024 AI act.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"In 2024, the general assembly enacted Senate Bill 24-205 ... The act repeals and reenacts those provisions\"; \"starting January 1, 2027\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22In%202024%2C%20the%20general%20assembly%20enacted%20Senate%20Bill"
+  },
+  {
+   "n": 7,
+   "where": "The story",
+   "claim": "It covers software that processes personal data and produces scores, rankings or recommendations used in decisions.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "ADMT: \"A technology that processes personal data and uses computation to generate output, including predictions, recommendations, classifications, rankings, scores, or other information\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=ADMT%3A%20%22A%20technology%20that%20processes%20personal%20data%20and"
+  },
+  {
+   "n": 8,
+   "where": "The story",
+   "claim": "decisions about a person's education, job, housing, loan, insurance, health care or public benefits",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"education, employment, housing, financial or lending services, insurance, health-care services, or essential government services and public benefits\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22education%2C%20employment%2C%20housing%2C%20financial%20or%20lending%20services%2C%20insurance%2C"
+  },
+  {
+   "n": 9,
+   "where": "The story",
+   "claim": "When such a tool materially influences that kind of decision, the business using it owes the person notice at the point of interaction.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "ADMT \"used to materially influence a consequential decision\"; \"deployers provide clear and conspicuous notice to consumers at the point of interaction\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=ADMT%20%22used%20to%20materially%20influence%20a%20consequential%20decision%22%3B"
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "If the decision goes against the person, the business has 30 days to provide a plain-language description of the tool's role.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"plain language description of a covered ADMT's role within 30 days after ... an adverse outcome for the consumer.\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22plain%20language%20description%20of%20a%20covered%20ADMT%27s%20role"
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "The person can ask for the personal data the system used, have factual errors corrected and request meaningful human review and reconsideration.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"request personal data and correction of factually incorrect personal data\"; \"right to request meaningful human review and reconsideration\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22request%20personal%20data%20and%20correction%20of%20factually%20incorrect"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "A developer whose tool is used this way must give the business documentation of its intended uses, categories of training data, known limitations and instructions for appropriate use and human review",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"Technical documentation describing the covered ADMT's intended uses, categories of training data, known limitations, and instructions for appropriate use and human review\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22Technical%20documentation%20describing%20the%20covered%20ADMT%27s%20intended%20uses%2C"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "and must flag material updates.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"Developers must notify deployers of material updates or modifications to the covered ADMT.\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22Developers%20must%20notify%20deployers%20of%20material%20updates%20or"
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "Both sides keep compliance records for at least three years.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"Both developers and deployers are required to retain records necessary to demonstrate compliance with the act for at least 3 years.\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22Both%20developers%20and%20deployers%20are%20required%20to%20retain"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "The law told the attorney general to adopt rules on the after-the-fact disclosure by Jan. 1.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"The attorney general must adopt rules to clarify these post-adverse outcome disclosure requirements by January 1, 2027.\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22The%20attorney%20general%20must%20adopt%20rules%20to%20clarify"
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "According to a Dec. 22 analysis by the law firm Squire Patton Boggs, the Colorado Department of Law announced its rules on Nov. 19, and they don't take effect until Jan. 14.",
+   "verdict": "confirmed",
+   "url": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/",
+   "source": "Privacy World",
+   "passage": "By Alan Friel & Julia Jacobson \"on December 22, 2026\"; the Colorado Department of Law announced the adoption of rules on \"November 19, 2026\"; rules effective \"January 14\"",
+   "deep": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/#:~:text=By%20Alan%20Friel%20%26%20Julia%20Jacobson%20%22on%20December"
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "The firm also reports a three-month grace period before the attorney general's office begins enforcing the law.",
+   "verdict": "confirmed",
+   "url": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/",
+   "source": "Privacy World",
+   "passage": "\"The Colorado Attorney General has announced that its office will provide a three-month grace period before beginning to enforce the law.\"",
+   "deep": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/#:~:text=%22The%20Colorado%20Attorney%20General%20has%20announced%20that%20its"
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "Enforcement runs through the Colorado Consumer Protection Act. The law creates no new private right of action.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"The attorney general is directed to enforce the act through the 'Colorado Consumer Protection Act'\"; \"The act does not create a new private right of action\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22The%20attorney%20general%20is%20directed%20to%20enforce%20the"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "Before 2030, the attorney general must give a business 60 days' notice and a chance to cure a violation before suing, if a cure is possible.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"Before initiating an action before January 1, 2030, the attorney general must provide the developer or deployer with a 60-day notice ... opportunity to cure the alleged violation, if a cure is deemed possible.\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22Before%20initiating%20an%20action%20before%20January%201%2C%202030%2C"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "ADVERSE / 30 DAYS / EXPLANATION / HUMAN REVIEW; caption: After an adverse outcome, the law gives the person a 30-day explanation of the tool's role and a right to request human review.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "30-day plain-language description after adverse outcome; right to request meaningful human review. Drawing is disclosed as AI-generated and an imagined desk in SVG text, caption and alt",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=30-day%20plain-language%20description%20after%20adverse%20outcome%3B%20right%20to"
+  },
+  {
+   "n": 21,
+   "where": "The story, step 1",
+   "claim": "May 14, 2026 · Governor signs SB 26-189",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "History: \"05/14/2026: Governor signed\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=History%3A%20%2205%2F14%2F2026%3A%20Governor%20signed%22"
+  },
+  {
+   "n": 22,
+   "where": "The story, step 2",
+   "claim": "Nov. 19 · Rules announced, per law firm",
+   "verdict": "confirmed",
+   "url": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/",
+   "source": "Privacy World",
+   "passage": "Department of Law announced the adoption of rules on \"November 19, 2026\"",
+   "deep": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/#:~:text=Department%20of%20Law%20announced%20the%20adoption%20of%20rules"
+  },
+  {
+   "n": 23,
+   "where": "The story, step 3",
+   "claim": "Jan. 1, 2027 · Law takes effect",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"starting January 1, 2027\"; Privacy World: statute applies to decisions made \"on or after January 1, 2027.\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22starting%20January%201%2C%202027%22%3B%20Privacy%20World%3A%20statute%20applies"
+  },
+  {
+   "n": 24,
+   "where": "The story, step 4",
+   "claim": "Jan. 14 · Rules take effect, per law firm; Squire Patton Boggs also reports a three-month enforcement grace period.",
+   "verdict": "confirmed",
+   "url": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/",
+   "source": "Privacy World",
+   "passage": "Rules effective \"January 14\"; \"three-month grace period before beginning to enforce the law.\"",
+   "deep": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/#:~:text=Rules%20effective%20%22January%2014%22%3B%20%22three-month%20grace%20period%20before"
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "What the legislature's summary doesn't list is a right to refuse the tool up front. The explanation and the review right both follow an adverse outcome.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "The summary contains no opt-out or up-front refusal provision; the 30-day description and the human-review right are both tied to an adverse outcome",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=The%20summary%20contains%20no%20opt-out%20or%20up-front%20refusal"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "Squire Patton Boggs says the rules require reviewers who are \"trained and insulated from management steering.\"",
+   "verdict": "confirmed",
+   "url": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/",
+   "source": "Privacy World",
+   "passage": "Reviewers \"must be trained and insulated from management steering.\" (quote is 6 words, attributed)",
+   "deep": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/#:~:text=Reviewers%20%22must%20be%20trained%20and%20insulated%20from%20management"
+  },
+  {
+   "n": 27,
+   "where": "The morning in four, item 1",
+   "claim": "Washington's companion chatbot law also began Jan. 1: a not-human notice at the start and at least every three hours, hourly for known minors.",
+   "verdict": "confirmed",
+   "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm",
+   "source": "Washington State Legislature",
+   "passage": "\"This act takes effect January 1, 2027.\" Disclosure \"that an AI companion chatbot is artificially generated and not human\" at the start and \"at least every three hours\"; for a known minor \"at least every hour\"",
+   "deep": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm#:~:text=%22This%20act%20takes%20effect%20January%201%2C%202027.%22%20Disclosure"
+  },
+  {
+   "n": 28,
+   "where": "The morning in four, item 2",
+   "claim": "New York's amended RAISE Act took effect Jan. 1. It covers developers of the largest models, who must report critical safety incidents to a state office.",
+   "verdict": "confirmed",
+   "url": "https://www.nysenate.gov/legislation/bills/2025/S8828",
+   "source": "New York State Senate",
+   "passage": "\"§ 3. This act shall take effect [on the ninetieth day after it shall have become a law] JANUARY 1, 2027\"; frontier model > 10^26 operations; report critical safety incidents to an office within the Department of…",
+   "deep": "https://www.nysenate.gov/legislation/bills/2025/S8828#:~:text=%22%C2%A7%203.%20This%20act%20shall%20take%20effect%20%5Bon"
+  },
+  {
+   "n": 29,
+   "where": "The morning in four, item 3",
+   "claim": "Background: since Dec. 26, GitHub secret scanning detects Anthropic OAuth tokens and client secrets. Software Update covers the setting that blocks them at push.",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+   "source": "GitHub Changelog",
+   "passage": "December 26, 2026: \"Secret scanning now alerts you when it detects Anthropic OAuth tokens and client secrets\"; \"When push protection is enabled, it now blocks Anthropic OAuth tokens and client secrets by default.\"",
+   "deep": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/#:~:text=December%2026%2C%202026%3A%20%22Secret%20scanning%20now%20alerts%20you"
+  },
+  {
+   "n": 30,
+   "where": "The morning in four, item 4",
+   "claim": "Background: on Dec. 18, GitHub deprecated Kimi K3 and MAI-Code-1.1-Flash across Copilot. Business and Enterprise admins enable replacements through model policies.",
+   "verdict": "confirmed",
+   "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+   "source": "GitHub Copilot deprecations",
+   "passage": "December 18, 2026: Kimi K3 and MAI-Code-1.1-Flash deprecated across \"all GitHub Copilot experiences\"; \"Copilot Business and Copilot Enterprise administrators may need to enable access to alternative models through…",
+   "deep": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/#:~:text=December%2018%2C%202026%3A%20Kimi%20K3%20and%20MAI-Code-1.1-Flash%20deprecated"
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "This is a documentation-based note, not a tested workflow. ... the law gives your team something concrete to request: the developer's documentation.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "Developers must provide \"a deployer of a covered ADMT (deployer) with technical documentation\". The note claims no test and none is implied",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=Developers%20must%20provide%20%22a%20deployer%20of%20a%20covered"
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "intended uses, categories of training data, known limitations, and instructions for appropriate use and human review",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"intended uses, categories of training data, known limitations, and instructions for appropriate use and human review\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22intended%20uses%2C%20categories%20of%20training%20data%2C%20known%20limitations%2C"
+  },
+  {
+   "n": 33,
+   "where": "The story",
+   "claim": "That turns on whether it materially influences a consequential decision",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "Duties apply to an ADMT \"used to materially influence a consequential decision.\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=Duties%20apply%20to%20an%20ADMT%20%22used%20to%20materially"
+  },
+  {
+   "n": 34,
+   "where": "The story",
+   "claim": "List tools that rank people / Request the developer's file / Name who explains / Name who reviews; Proposed steps drawn from the legislature's summary of the law. Not a tested workflow and not legal advice.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "Each step maps to a summary duty: developer documentation to deployers; plain-language description after adverse outcome; meaningful human review. Labelled as proposed and untested",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=Each%20step%20maps%20to%20a%20summary%20duty%3A%20developer"
+  },
+  {
+   "n": 35,
+   "where": "The story",
+   "claim": "LawSignals, updated Dec. 29, says 48 new state AI laws take effect in 2027, 40 of them on Jan. 1.",
+   "verdict": "confirmed",
+   "url": "https://lawsignals.com/new-laws/2027/ai-legislation",
+   "source": "LawSignals",
+   "passage": "\"Updated 29 December 2026\"; 48 new state AI laws taking effect in 2027; \"40 of them on 1 January\"",
+   "deep": "https://lawsignals.com/new-laws/2027/ai-legislation#:~:text=%22Updated%2029%20December%202026%22%3B%2048%20new%20state%20AI"
+  },
+  {
+   "n": 36,
+   "where": "The story",
+   "claim": "LawSignals says it counts laws enacted by a state legislature that take effect in 2027, by the date in each act or the state's default rule.",
+   "verdict": "confirmed",
+   "url": "https://lawsignals.com/new-laws/2027/ai-legislation",
+   "source": "LawSignals",
+   "passage": "\"Every law here was enacted by a state legislature and takes effect in 2027, by the date in the act's own text or, where it names none, the state's default rule.\"",
+   "deep": "https://lawsignals.com/new-laws/2027/ai-legislation#:~:text=%22Every%20law%20here%20was%20enacted%20by%20a%20state"
+  },
+  {
+   "n": 37,
+   "where": "The story",
+   "claim": "Colorado's law is one line in that tally.",
+   "verdict": "confirmed",
+   "url": "https://lawsignals.com/new-laws/2027/ai-legislation",
+   "source": "LawSignals",
+   "passage": "Colorado SB 189 is listed, effective January 1, 2027",
+   "deep": "https://lawsignals.com/new-laws/2027/ai-legislation#:~:text=Colorado%20SB%20189%20is%20listed%2C%20effective%20January%201%2C"
+  },
+  {
+   "n": 38,
+   "where": "When the next pieces arrive, item 1",
+   "claim": "Jan. 14 · Colorado's rules start. Squire Patton Boggs reports this effective date for the rules implementing the law.",
+   "verdict": "confirmed",
+   "url": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/",
+   "source": "Privacy World",
+   "passage": "Rules effective \"January 14\"",
+   "deep": "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/#:~:text=Rules%20effective%20%22January%2014%22"
+  },
+  {
+   "n": 39,
+   "where": "When the next pieces arrive, item 2",
+   "claim": "Jan. 1, 2030 · The 60-day notice and chance to cure apply to attorney general actions started before this date.",
+   "verdict": "confirmed",
+   "url": "https://leg.colorado.gov/bills/SB26-189",
+   "source": "Colorado General Assembly",
+   "passage": "\"Before initiating an action before January 1, 2030, the attorney general must provide ... a 60-day notice\"",
+   "deep": "https://leg.colorado.gov/bills/SB26-189#:~:text=%22Before%20initiating%20an%20action%20before%20January%201%2C%202030%2C"
+  }
+ ],
+ "notes": [
+  "Suggestion (non-blocking): blocks[2].items[3] could keep GitHub's 'may need to enable' qualifier.",
+  "Suggestion (non-blocking): on the email surfaces at 390 and 320 px, figure text is very small; email delivery is off under docs/COMPLIANCE.md.",
+  "Same-day comparison: the assigned Predictive Text and Do Not Disturb drafts cover different laws (WA/CO chatbot laws; NY RAISE Act). This issue's four-item briefs point to them rather than repeating them. It shares one source (Privacy World) with Predictive Text, for different facts. No repetition of the Jan. 1 published Morning Note · AI (Hermes routines)."
+ ],
+ "release": {
+  "reviewed_by": "AI writer final review after independent AI check",
+  "approved_at": "2027-01-02T18:00:03+00:00",
+  "title": "Colorado's AI decision law starts.",
+  "primary_sources": [
+   "https://leg.colorado.gov/bills/SB26-189",
+   "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm",
+   "https://www.nysenate.gov/legislation/bills/2025/S8828",
+   "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+   "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+  ],
+  "source_available_at": {
+   "https://leg.colorado.gov/bills/SB26-189": "2027-01-02T12:29:47-05:00",
+   "https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/": "2027-01-02T12:29:47-05:00",
+   "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm": "2027-01-02T12:29:47-05:00",
+   "https://www.nysenate.gov/legislation/bills/2025/S8828": "2027-01-02T12:29:47-05:00",
+   "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/": "2027-01-02T12:29:47-05:00",
+   "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/": "2027-01-02T12:29:47-05:00",
+   "https://lawsignals.com/new-laws/2027/ai-legislation": "2027-01-02T12:29:47-05:00"
+  },
+  "resolutions": {}
+ }
+}

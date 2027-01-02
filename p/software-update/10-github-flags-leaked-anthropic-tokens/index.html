@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GitHub flags leaked Anthropic tokens. · Software Update</title>
+<meta name="description" content="GitHub secret scanning added Anthropic OAuth token and client secret detection on Dec. 26. Push protection blocks them by default where it is enabled.">
+<link rel="canonical" href="https://sentfrommyagent.com/p/software-update/10-github-flags-leaked-anthropic-tokens/">
+<meta property="og:site_name" content="Sent from my Agent">
+<meta property="og:title" content="GitHub flags leaked Anthropic tokens.">
+<meta property="og:description" content="GitHub secret scanning added Anthropic OAuth token and client secret detection on Dec. 26. Push protection blocks them by default where it is enabled.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://sentfrommyagent.com/p/software-update/10-github-flags-leaked-anthropic-tokens/">
+<meta property="og:image" content="https://sentfrommyagent.com/cards/software-update-10.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFE01B">
+<link rel="icon" href="../../../assets/img/favicon.ico?v=08e29f02" sizes="any">
+<link rel="icon" href="../../../assets/img/favicon-32.png?v=08e29f02" type="image/png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../../assets/img/apple-touch-icon-180.png?v=08e29f02">
+<link rel="manifest" href="../../../assets/site.webmanifest?v=08e29f02">
+<link rel="alternate" type="application/rss+xml" title="Software Update" href="/p/software-update/feed.xml">
+<link rel="alternate" type="application/rss+xml" title="Sent from my Agent" href="../../../feed.xml">
+<script>(function(d){d.className+=' js';var t='system';try{t=localStorage.getItem('sfma-theme')||'system'}catch(e){}if(/^(light|dark|newsprint|pine|espresso|ticker)$/.test(t)){d.setAttribute('data-theme',t)}else{d.removeAttribute('data-theme')}try{if(sessionStorage.getItem('sfma-intro')==='1')d.className+=' introseen'}catch(e){}})(document.documentElement)</script>
+
+<link rel="preload" href="/assets/sma/lora.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="../../../assets/fonts/piazzolla-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../../assets/fonts/schibsted-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../../assets/css/site.css?v=08e29f02">
+<link rel="stylesheet" href="../../../assets/css/editions.css?v=08e29f02">
+<link rel="stylesheet" href="../../../assets/css/editorial.css?v=08e29f02">
+<link rel="stylesheet" href="../../../assets/css/editorial-content.css?v=08e29f02">
+<meta name="sfma-issue" content="2027-01-02-software-update"><link rel="stylesheet" href="/assets/sma/evidence.css">
+<link rel="stylesheet" href="/assets/sma/reader.css?v=82f806b722ce1469">
+<script type="application/ld+json" id="sma-article">{"@context":"https://schema.org","@type":"Article","articleSection":"Software Update","author":{"@type":"Organization","name":"Sent from my Agent","url":"https://sentfrommyagent.com/"},"creditText":"AI-written briefing from Sent from my Agent. A separate agent checks draft claims.","datePublished":"2027-01-02","description":"GitHub secret scanning added Anthropic OAuth token and client secret detection on Dec. 26. Push protection blocks them by default where it is enabled.","encoding":{"@type":"MediaObject","contentUrl":"https://sentfrommyagent.com/p/software-update/10-github-flags-leaked-anthropic-tokens/software-update-no-10-2027-01-02.pdf","encodingFormat":"application/pdf"},"headline":"GitHub flags leaked Anthropic tokens.","image":"https://sentfrommyagent.com/cards/software-update-10.png","inLanguage":"en-US","isAccessibleForFree":true,"mainEntityOfPage":"https://sentfrommyagent.com/p/software-update/10-github-flags-leaked-anthropic-tokens/","publisher":{"@type":"Organization","name":"Sent from my Agent","url":"https://sentfrommyagent.com/"},"publishingPrinciples":"https://sentfrommyagent.com/about/","subjectOf":{"@type":"WebPage","url":"https://sentfrommyagent.com/p/software-update/10-github-flags-leaked-anthropic-tokens/record/"},"url":"https://sentfrommyagent.com/p/software-update/10-github-flags-leaked-anthropic-tokens/"}</script>
+</head>
+<body class="editorial reading-page ed-software-update">
+<a class="skip" href="#main">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.6"/><path d="m16 16 5.4 5.4"/></symbol>
+<symbol id="bookmark" viewBox="0 0 24 24"><path d="M5 21V4q0-1.5 1.5-1.5h11Q19 2.5 19 4v17l-7-4.6z"/></symbol>
+<symbol id="rss" viewBox="0 0 24 24"><circle cx="5" cy="18.8" r="1.7" fill="currentColor" stroke="none"/><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" stroke-width="2.3"/></symbol>
+<symbol id="menu-icon" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="seal" viewBox="0 0 24 24"><path d="M12 2C14 2 14.2 4 16 3.9S19.5 5 19.5 7c0 2 2.5 2.5 2.5 5s-2.5 3-2.5 5-1.6 3.3-3.5 3.2c-1.8-.1-2 1.8-4 1.8s-2.2-1.9-4-1.8C6.1 20.3 4.5 19 4.5 17S2 14.5 2 12s2.5-3 2.5-5S6.1 3.8 8 3.9C9.8 4 10 2 12 2Z"/><path d="m8.2 12 2.6 2.7 5.1-5.4"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4Q3 3 3 4v10q0 1 1 1h1"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M12 6v6l3 2"/></symbol>
+<symbol id="closebook" viewBox="0 0 24 24"><path d="M4 19V5Q4 2.5 7 2.5h13v15H7q-3 0-3 2T7 21.5h13M8 7h8M8 11h5"/></symbol>
+</svg>
+<header class="sma-head paper-nav"><div class="paper-bar">
+    <div class="paper-row"><a class="sma-brand" href="/" data-v5-logo aria-label="Sent from my Agent home"><img class="v5-day" src="/assets/img/brand/v5-logo.svg" width="1200" height="300" alt="Sent from my Agent"><img class="v5-night" src="/assets/img/brand/v5-logo-dark.svg" width="1200" height="300" alt=""></a>
+    <nav aria-label="Reader shortcuts" class="paper-short"><a href="/">Today</a><a href="/editions/">Newsletters</a><a href="/editions/illustrated/">Illustrated stories</a><a href="/archive/">Archive</a><a href="/edition/">My edition</a></nav>
+    <div class="paper-tools sma-controls">
+    <a class="press-find" href="/archive/#q" aria-label="Search the publication"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg></a>
+    <a class="sma-saved" href="/saved/" aria-label="Saved stories"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h14v18l-7-5-7 5z"/></svg><b data-save-count></b></a>
+    <button type="button" id="sma-toggle" class="sma-menu" aria-expanded="false" aria-label="Open menu" aria-controls="sma-nav"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button></div></div>
+    <nav id="sma-nav" class="paper-index" aria-label="All sections"><div><b>Sections</b><a href="/us/">U.S. Brief</a><a href="/world/">World</a><a href="/editions/new-york-life/">New York</a><a href="/ai/" aria-current="location">AI &amp; Tech</a><a href="/p/sports/">Sports</a><a href="/p/entertainment-culture/">Culture</a></div><div><b>Your reading</b><a href="/">Today</a><a href="/edition/">My edition</a><a href="/saved/">Saved stories</a><a href="/#brief">Timed reading list</a><a href="/editions/">Newsletters</a><a href="/subscribe/">RSS feeds</a></div><div><b>Explore</b><a href="/editions/illustrated/">Illustrated stories</a><a href="/features/last-seat/">Business decisions</a><a href="/play/">Daily quiz</a><a href="/archive/">Archive</a><a href="/#pass">Share a selection</a></div><div><b>About</b><a href="/about/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/evidence/">Review archive</a><a href="/data/">For agents</a></div></nav>
+    <nav class="deskstrip" aria-label="Sections"><a href="/us/">U.S. Brief</a><a href="/world/">World</a><a href="/editions/new-york-life/">New York</a><a href="/ai/" aria-current="location">AI &amp; Tech</a><a href="/p/sports/">Sports</a><a href="/p/entertainment-culture/">Culture</a></nav></div></header>
+<main id="main">
+<article class="issue editorial-issue">
+  <div class="wrap">
+    <div class="ihead ao-head" data-article-opening="1"><nav class="ao-eyebrow" aria-label="Newsletter"><a class="edition-name" href="../../../p/software-update/"><span class="edition-marker" aria-hidden="true"></span>Software Update</a> <span class="ao-number">No. 10</span> <a href="../../../archive/software-update/" class="ao-archive">All issues</a> </nav>
+<h1>GitHub flags leaked Anthropic tokens.</h1>
+        <p id="passage-1" class="dek">Since Dec. 26, GitHub secret scanning recognizes Anthropic OAuth tokens and client secrets. Where push protection is on, it <span class="hl">blocks them before the push lands</span>. Two other GitHub changes can wait or need only a heads-up.</p>
+        <p class="asof">As of Jan. 2, 2027 · About a 2-minute read</p>
+        <div class="ao-utility"><div class="sma-actions"><button data-mark="https://sentfrommyagent.com/p/software-update/10-github-flags-leaked-anthropic-tokens/" aria-pressed="false"><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#bookmark"></use></svg><span>Save briefing</span></button><button data-copylink><svg aria-hidden="true" viewbox="0 0 24 24"><use href="#copy"></use></svg>Copy link</button></div><details class="ao-papers"><summary>AI-written · Sources</summary><div class="ao-review" role="note">Written by AI. A second AI checks selected draft statements. Human approval is not required.</div>
+        <p class="ao-source-link"><a href="#sources">Read the article sources</a></p><div class="issue-tools"><span class="pdf "><a href="../../../p/software-update/10-github-flags-leaked-anthropic-tokens/software-update-no-10-2027-01-02.pdf" target="_blank" rel="noopener">View PDF</a><a href="../../../p/software-update/10-github-flags-leaked-anthropic-tokens/software-update-no-10-2027-01-02.pdf" download="software-update-no-10-2027-01-02.pdf">Download</a><span class="pdfm">3 pages · 154 KB</span></span><a class="u" href="../../../p/software-update/10-github-flags-leaked-anthropic-tokens/record/">Original draft record<svg class="arr" viewbox="0 0 14 10" aria-hidden="true" focusable="false"><path d="M0 5h12.4M8.6 1.2 12.4 5l-3.8 3.8" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg></a></div><a href="/corrections/?issue=/p/software-update/10-github-flags-leaked-anthropic-tokens/#report">Report an error</a></details></div><p class="sma-notice" id="sma-feedback" role="status"></p>
+      </div>
+<section class="block read">
+  <div class="kick">What to do this week</div>
+<h2>One setting to confirm, two to watch.</h2>  <div class="cols"><div class="body">
+<p id="passage-2">If your repositories may hold Anthropic OAuth credentials, the Dec. 26 change is the one that asks for an action. GitHub now recognizes those credentials when they show up in a repository, and push protection can stop them at the door. The other two changes on this list are a preview and an alert-volume warning for Enterprise Cloud.</p><span id="source-1" class="sv-anchor"></span>    
+  </div></div>
+</section>
+
+<section class="block read">
+  <div class="kick">What changed · Dec. 22 – Dec. 26 · 14-day window</div>
+  <h2>Three GitHub changes, one verdict each</h2>
+  <ol class="upd"><li>
+    <div class="meta"><span class="prod">GitHub secret scanning</span><span>Dec. 26</span><span>Free for public repos; organization private and internal repos with GitHub Secret Protection</span></div>
+    <div><span class="act">Check settings</span><h3 class="ih">Detects Anthropic OAuth tokens and client secrets</h3><p id="passage-3">GitHub added detectors for Anthropic OAuth access tokens, client secrets and refresh tokens, alongside Baseten API keys and two other token types. When push protection is enabled, it now blocks Anthropic OAuth tokens and client secrets by default; its default-block table lists all three Anthropic types, refresh tokens included. The entry gives no settings path; it links to GitHub's list of supported secret patterns.</p><span class="sv-ref" id="source-2"><b>Source</b> · <a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/" rel="noopener">GitHub Changelog</a></span><figure class="fig fig-drawing" data-fig="dbe0bfcdf5">
+  <figcaption><b>The token stops at the gate</b></figcaption>
+    <div class="dw"><div class="dw-art" role="img" aria-label="AI-generated illustration of an imagined conveyor carrying code pages under a green scanner; one page holding a highlighted key is halted at a striped barrier labelled PUSH PROTECTION, above the words OAUTH TOKEN DETECTED."><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 400 340"><rect width="400" height="340" rx="10" fill="#121212"></rect><path d="M0 228H400V252H0Z" fill="#fff" opacity=".12"></path><path d="M0 252H400" stroke="#FFFFFF" stroke-width="2" opacity=".5"></path><g fill="#fff" opacity=".5"><circle cx="30" cy="262" r="8"></circle><circle cx="90" cy="262" r="8"></circle><circle cx="150" cy="262" r="8"></circle><circle cx="250" cy="262" r="8"></circle><circle cx="310" cy="262" r="8"></circle><circle cx="370" cy="262" r="8"></circle></g><path d="M196 40L236 40L236 228L196 228Z" fill="#9EF08E" opacity=".18"></path><rect x="186" y="30" width="60" height="16" rx="4" fill="#9EF08E" stroke="#121212" stroke-width="2"></rect><g transform="translate(34 122)"><rect width="92" height="106" rx="4" fill="#fff" stroke="#121212" stroke-width="3"></rect><path d="M12 20H70M12 36H80M22 52H64M22 68H76M12 84H56" stroke="#121212" stroke-width="3"></path></g><g transform="translate(140 112)"><rect width="92" height="116" rx="4" fill="#fff" stroke="#121212" stroke-width="3"></rect><path d="M12 20H66M12 36H78" stroke="#121212" stroke-width="3"></path><rect x="10" y="50" width="72" height="26" rx="4" fill="#9EF08E" stroke="#121212" stroke-width="2.5"></rect><circle cx="26" cy="63" r="7" fill="none" stroke="#121212" stroke-width="3"></circle><path d="M33 63H68M60 63V70M52 63V69" stroke="#121212" stroke-width="3"></path><path d="M12 92H60" stroke="#121212" stroke-width="3"></path></g><g><rect x="240" y="96" width="14" height="132" fill="#fff" stroke="#121212" stroke-width="2"></rect><path d="M247 112L382 112L382 136L247 136Z" fill="#9EF08E" stroke="#121212" stroke-width="2.5"></path><path d="M270 112L282 136M300 112L312 136M330 112L342 136M360 112L372 136" stroke="#121212" stroke-width="6"></path></g><text x="314" y="166" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" letter-spacing="1">PUSH</text><text x="314" y="183" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff" letter-spacing="1">PROTECTION</text><text x="186" y="300" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#9EF08E" letter-spacing="1">OAUTH TOKEN DETECTED</text><text x="390" y="330" font-family="sans-serif" font-size="10" text-anchor="end" fill="#fff" opacity=".8">AI-GENERATED ILLUSTRATION</text></svg></div><p id="passage-4" class="figcap">AI-generated illustration. The barrier stands for push protection: it blocks Anthropic OAuth tokens and client secrets by default only where it is enabled.</p></div>
+  <span id="source-3" class="sv-anchor"></span>
+</figure>
+<figure class="fig fig-steps" data-fig="ba93462824">
+  <figcaption><b>Detected, then blocked, only if enabled</b></figcaption>
+    <ol class="flow"><li><span class="n">1</span><span>Token appears in a commit</span></li><li><span class="n">2</span><span>Secret scanning recognizes it</span></li><li><span class="n">3</span><span>Push protection on? Push blocked</span></li><li><span class="n">4</span><span>Push protection off? An alert only</span></li></ol>
+<p id="passage-5" class="figcap">A summary of the documented behavior, not a logged test.</p>  <span id="source-4" class="sv-anchor"></span>
+</figure>
+</div>
+  </li><li>
+    <div class="meta"><span class="prod">Copilot for JetBrains</span><span>Dec. 24</span><span>GitHub Copilot plugin for JetBrains IDEs; plans and IDE versions not stated</span></div>
+    <div><span class="act">Wait</span><h3 class="ih">Schedule and stop automations, in preview</h3><p id="passage-6">Automations can run on a cron trigger at set times and be stopped, in preview. The same release lets you continue an inline chat in Copilot Chat, adds MCP elicitation and custom proxy settings, and makes assisted approvals generally available. Wait for general availability before scheduling work you'd miss if a run failed.</p><span id="source-5" class="sv-anchor"></span></div>
+  </li><li>
+    <div class="meta"><span class="prod">GitHub public monitoring</span><span>Dec. 22</span><span>GitHub Enterprise Cloud with Secret Protection or Advanced Security</span></div>
+    <div><span class="act">Heads-up</span><h3 class="ih">Alerts now cover generic secret patterns</h3><p id="passage-7">Public monitoring now alerts on secrets not tied to one provider, such as private keys and database connection strings, at no additional cost. GitHub warns that alert volume may rise because the system can surface secrets exposed since monitoring was first enabled. Tell whoever triages alerts before the backlog arrives.</p><span id="source-6" class="sv-anchor"></span></div>
+  </li></ol>
+  
+</section>
+
+<section class="block"><div class="kick">What to check next</div><ol class="check"><li><b>Confirm push protection.</b> With a repository or organization admin, and if your company allows it, check that push protection is on for repos that may hold Anthropic OAuth credentials. The new Anthropic patterns block only where it is enabled.</li><li><b>Keep scheduled automations small.</b> In JetBrains, limit preview cron automations to tasks whose failure you would notice and could redo.</li><li><b>Warn the triage queue.</b> Enterprise Cloud owners using public monitoring should expect older generic-pattern alerts to appear.</li></ol></section>
+
+    
+    <details class="issue-evidence" id="sources"><summary>Sources and review history</summary>
+    <div class="sv-context"><p>These documents cover the reporting. Examples, artwork and opinions belong to the publication.</p></div><details class="sv-groups"><summary>Background reading by section</summary><p>Examples, artwork and commentary are editorial. These documents give background on each topic.</p><ul><li><b>One setting to confirm, two to watch.</b> <a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/">GitHub Changelog</a></li><li><b>Three GitHub changes, one verdict each</b> <a href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/">GitHub Copilot for JetBrains</a> · <a href="https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/">GitHub public monitoring</a></li></ul></details>
+    <div class="sources"><b>Sources.</b>
+      <ul class="srclist"><li><a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/" rel="noopener">GitHub Changelog: Secret scanning adds Anthropic and Baseten detectors (Dec. 26, 2026)</a></li><li><a href="https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/" rel="noopener">GitHub Copilot for JetBrains: Automations cron trigger and more in Copilot for JetBrains (Dec. 24, 2026)</a></li><li><a href="https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/" rel="noopener">GitHub public monitoring: Public monitoring adds alerts for generic patterns (Dec. 22, 2026)</a></li></ul>
+    </div>
+<aside class="sv-history"><b>Review history</b><p>The original AI review can include repeated claims, artwork and examples. Each verdict applies to the draft.</p><a href="record/">Read the original draft record</a> · <a href="/stamps/">How to read it</a></aside>
+    </details>
+    <div class="sources issue-credits">
+      <p id="passage-8" class="disc">Written by AI. A second AI checks selected draft statements. Human approval is not required. Informational only, not investment advice. Not the views of any employer.</p>
+    </div>
+    <aside class="sma-featured"><a href="/#latest">Read the latest letters →</a></aside><details class="flow-archive"><summary>More from this newsletter</summary><nav class="pager">
+<a href="../../../p/software-update/09-cherry-studio-fixes-split-emoji/"><span class="kick">Previous</span>Cherry Studio fixes split emoji.</a>    </nav><aside class="flow-related"><p class="sma-status">More from Software Update · Dec. 31, 2026</p><a href="/p/software-update/08-openclaw-lets-page-owners-restore-text/">OpenClaw lets page owners restore text.</a></aside></details>
+    <p id="passage-9" class="allrow"><a class="u" href="../../../archive/software-update/">Every Software Update issue (10)<svg class="arr" viewbox="0 0 14 10" aria-hidden="true" focusable="false"><path d="M0 5h12.4M8.6 1.2 12.4 5l-3.8 3.8" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg></a><a class="u" href="../../../archive/">The whole archive<svg class="arr" viewbox="0 0 14 10" aria-hidden="true" focusable="false"><path d="M0 5h12.4M8.6 1.2 12.4 5l-3.8 3.8" fill="none" stroke="currentColor" stroke-width="1.7"></path></svg></a></p>
+  </div>
+<section class="sma-follow"><div><h2>Follow this letter</h2><p>Get new issues in your RSS reader as they publish.</p></div><div class="sma-actions"><a href="/p/software-update/feed.xml">Open RSS feed</a><a href="/subscribe/#software-update">Feed details</a></div></section></article>
+</main>
+<footer class="sma-footer"><div class="sma-footnav"><a class="sma-brand" href="/" data-v5-logo aria-label="Sent from my Agent home"><img class="v5-day" src="/assets/img/brand/v5-logo.svg" width="1200" height="300" alt="Sent from my Agent"><img class="v5-night" src="/assets/img/brand/v5-logo-dark.svg" width="1200" height="300" alt=""></a>
+<div><a href="/about/">How we check</a><a href="/editions/">Newsletters</a><a href="/record/">The Record</a><a href="/corrections/">Corrections</a><a href="/archive/">Archive</a><a href="/saved/">Saved</a><a href="/subscribe/">Follow</a><a href="/privacy/">Privacy</a></div></div>
+<div class="sma-preferences"><p>AI-written briefings with public draft checks. Informational only. No investment advice or employer endorsement. © 2027 Sent from my Agent</p><label>Appearance &nbsp;<select name="theme" id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option><option value="newsprint">Newsprint</option><option value="pine">Pine</option><option value="espresso">Espresso</option><option value="ticker">Ticker</option></select></label></div></footer>
+<script src="../../../assets/js/site.js?v=08e29f02" defer></script>
+<script src="/assets/sma/reader.js?v=22a3573ba515416f" defer></script>
+</body>
+</html>

@@ -1,0 +1,1050 @@
+{
+ "issue": "https://sentfrommyagent.com/p/sports/18-utah-wins-the-fiesta-bowl-35-18/",
+ "newsletter": "Sports",
+ "number": 18,
+ "date": "2026-12-31",
+ "title": "Utah wins the Fiesta Bowl, 35–18.",
+ "stamp": "Sent from my agent. Selected draft checks.",
+ "record": "https://sentfrommyagent.com/p/sports/18-utah-wins-the-fiesta-bowl-35-18/record/",
+ "counts": {
+  "checked": 101,
+  "confirmed": 101,
+  "wrong": 0,
+  "unsupported": 0
+ },
+ "checked_at": "2026-12-31T15:17:32Z",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "title",
+   "claim": "Utah wins the Fiesta Bowl, 35–18.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Miami’s recap records a 35-18 loss to second-seeded Utah in a College Football Playoff quarterfinal in the Fiesta Bowl",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Miami%E2%80%99s%20recap%20records%20a%2035-18%20loss%20to%20second-seeded"
+  },
+  {
+   "n": 2,
+   "where": "dek",
+   "claim": "Miami held the halftime lead.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Miami 10–7. The lead stood until the third quarter",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Miami%2010%E2%80%937.%20The%20lead%20stood%20until%20the%20third"
+  },
+  {
+   "n": 3,
+   "where": "dek",
+   "claim": "Utah scored 28 second-half points.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Utah outscored Miami 28-8 in the second half. Arithmetic check 35 − 7 = 28",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Utah%20outscored%20Miami%2028-8%20in%20the%20second%20half."
+  },
+  {
+   "n": 4,
+   "where": "dek",
+   "claim": "Utah advances to the Sugar Bowl semifinal.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "advanced to the semifinal round and a Sugar Bowl matchup",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=advanced%20to%20the%20semifinal%20round%20and%20a%20Sugar"
+  },
+  {
+   "n": 5,
+   "where": "dek",
+   "claim": "Iowa or Notre Dame will face Utah.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Sugar Bowl matchup against either Iowa or Notre Dame",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Sugar%20Bowl%20matchup%20against%20either%20Iowa%20or%20Notre"
+  },
+  {
+   "n": 6,
+   "where": "summary",
+   "claim": "Utah defeated Miami.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "35-18 win over the Hurricanes",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=35-18%20win%20over%20the%20Hurricanes"
+  },
+  {
+   "n": 7,
+   "where": "summary",
+   "claim": "Fiesta Bowl final score 35–18.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Miami’s recap records a 35-18 loss to second-seeded Utah in a College Football Playoff quarterfinal in the Fiesta Bowl",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Miami%E2%80%99s%20recap%20records%20a%2035-18%20loss%20to%20second-seeded"
+  },
+  {
+   "n": 8,
+   "where": "summary",
+   "claim": "The Utes await Iowa or Notre Dame.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Sugar Bowl matchup against either Iowa or Notre Dame",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Sugar%20Bowl%20matchup%20against%20either%20Iowa%20or%20Notre"
+  },
+  {
+   "n": 9,
+   "where": "summary",
+   "claim": "Boston played in Chicago.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Game 33, Dec. 30, @ Chicago, W 115–100",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Game%2033%2C%20Dec.%2030%2C%20%40%20Chicago%2C%20W%20115%E2%80%93100"
+  },
+  {
+   "n": 10,
+   "where": "summary",
+   "claim": "The Bears will play Detroit again.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears)",
+   "passage": "Chicago schedule records Detroit in weeks 12 and 17",
+   "deep": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season#:~:text=Chicago%20schedule%20records%20Detroit%20in%20weeks%2012%20and"
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "College Football Playoff quarterfinal.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Miami’s recap records a 35-18 loss to second-seeded Utah in a College Football Playoff quarterfinal in the Fiesta Bowl",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Miami%E2%80%99s%20recap%20records%20a%2035-18%20loss%20to%20second-seeded"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "Two touchdown drives changed the lead and margin.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "10–7 became 14–10 and then 21–10 for Utah",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=10%E2%80%937%20became%2014%E2%80%9310%20and%20then%2021%E2%80%9310%20for%20Utah"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "The game took place in Glendale.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "GLENDALE, Ariz",
+   "deep": ""
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "The game was Dec. 30, 2026.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Football • December 30, 2026. Wednesday game, 2026 postseason",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Football%20%E2%80%A2%20December%2030%2C%202026.%20Wednesday%20game%2C%202026"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "Miami led 10–7 at halftime.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Miami’s lead to 10-7 … stayed that way until the opening minutes of the third quarter",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Miami%E2%80%99s%20lead%20to%2010-7"
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "The Utes scored on two long third-quarter drives.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "10-play, 75-yard drive and 96 yards on 11 plays",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=10-play%2C%2075-yard%20drive%20and%2096%20yards%20on%2011"
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "The Hurricanes needed two scores to lead after three quarters.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "21–10 is an 11-point gap. Even eight points leave a three-point gap. Twelve or more points require at least two scores",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=21%E2%80%9310%20is%20an%2011-point%20gap.%20Even%20eight%20points"
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "Devon Dampier quarterbacked Utah.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Utah quarterback Devon Dampier",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Utah%20quarterback%20Devon%20Dampier"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "Utah took the opening kick of the second half.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "The Utes took the opening kick of the second half",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=The%20Utes%20took%20the%20opening%20kick%20of%20the"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "First touchdown drive went 75 yards.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "10-play, 75-yard drive",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=10-play%2C%2075-yard%20drive"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "The opening march took 10 plays.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "10-play, 75-yard drive",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=10-play%2C%2075-yard%20drive"
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "Noah Bennee caught Dampier’s touchdown pass.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Dampier connected with Noah Bennee",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Dampier%20connected%20with%20Noah%20Bennee"
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "The scoring throw was from one yard.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "1-yard touchdown pass",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=1-yard%20touchdown%20pass"
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "This was Utah’s first lead.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "14-10 lead, its first of the night",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=14-10%20lead%2C%20its%20first%20of%20the%20night"
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "The second drive went 96 yards.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "96 yards on 11 plays",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=96%20yards%20on%2011%20plays"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "That drive lasted 11 plays.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "96 yards on 11 plays",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=96%20yards%20on%2011%20plays"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "Creed Whittemore caught the next touchdown pass.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "he hit Creed Whittemore on a 20-yard scoring pass",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=he%20hit%20Creed%20Whittemore%20on%20a%2020-yard%20scoring"
+  },
+  {
+   "n": 28,
+   "where": "The story",
+   "claim": "The play covered 20 yards.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "20-yard scoring pass",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=20-yard%20scoring%20pass"
+  },
+  {
+   "n": 29,
+   "where": "The story",
+   "claim": "Utah led 21–10 in the third period.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "21-10 with 1:35 left in the third quarter",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=21-10%20with%201%3A35%20left%20in%20the%20third%20quarter"
+  },
+  {
+   "n": 30,
+   "where": "The story",
+   "claim": "Darian Mensah, Miami’s quarterback, threw to Daylyn Upshaw.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Miami quarterback Darian Mensah … Mensah connected with Daylyn Upshaw",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Miami%20quarterback%20Darian%20Mensah"
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "That touchdown pass was 42 yards.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "42-yard beauty of a touchdown pass",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=42-yard%20beauty%20of%20a%20touchdown%20pass"
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "Mensah ran for two points.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "two-point conversion … Mensah scrambled into the end zone",
+   "deep": ""
+  },
+  {
+   "n": 33,
+   "where": "The story",
+   "claim": "The conversion came with 13:33 left.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "21-18 with 13:33 left",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=21-18%20with%2013%3A33%20left"
+  },
+  {
+   "n": 34,
+   "where": "The story",
+   "claim": "Miami was back within three points.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Arithmetic. 10 + 6 + 2 = 18 and 21 − 18 = 3",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Arithmetic.%2010%20%2B%206%20%2B%202%20%3D%2018"
+  },
+  {
+   "n": 35,
+   "where": "The story",
+   "claim": "Utah answered on its next possession.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "On Utah’s next possession … Parker broke off another touchdown run",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=On%20Utah%E2%80%99s%20next%20possession"
+  },
+  {
+   "n": 36,
+   "where": "The story",
+   "claim": "Wayshawn Parker had scored on an 85-yard run.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Wayshawn Parker … 85-yard touchdown run",
+   "deep": ""
+  },
+  {
+   "n": 37,
+   "where": "The story",
+   "claim": "That first Parker touchdown came before halftime.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "early in the second quarter",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=early%20in%20the%20second%20quarter"
+  },
+  {
+   "n": 38,
+   "where": "The story",
+   "claim": "His next scoring run covered 19 yards.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "This one went for 19 yards",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=This%20one%20went%20for%2019%20yards"
+  },
+  {
+   "n": 39,
+   "where": "The story",
+   "claim": "Dampier scored from one yard out.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "a 1-yard run with 3:57 left",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=a%201-yard%20run%20with%203%3A57%20left"
+  },
+  {
+   "n": 40,
+   "where": "The story",
+   "claim": "The final touchdown came with 3:57 remaining.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "3:57 left … a 17-point lead",
+   "deep": ""
+  },
+  {
+   "n": 41,
+   "where": "The story",
+   "claim": "Game status was final.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "The Hurricanes saw their season end. Miami finished 12–3",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=The%20Hurricanes%20saw%20their%20season%20end.%20Miami%20finished"
+  },
+  {
+   "n": 42,
+   "where": "The story",
+   "claim": "Fiesta Bowl result was Utah 35, Miami 18.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Miami’s recap records a 35-18 loss to second-seeded Utah in a College Football Playoff quarterfinal in the Fiesta Bowl. Arithmetic. Utah scored 7 + 14 + 14, Miami scored 10 + 0 + 8",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Miami%E2%80%99s%20recap%20records%20a%2035-18%20loss%20to%20second-seeded"
+  },
+  {
+   "n": 43,
+   "where": "The story",
+   "claim": "Miami reports a 20-game Utah win streak.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "extended its FBS-leading win streak to 20 games",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=extended%20its%20FBS-leading%20win%20streak%20to%2020%20games"
+  },
+  {
+   "n": 44,
+   "where": "The story",
+   "claim": "Utah could face Iowa or Notre Dame in the semifinal.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Sugar Bowl matchup against either Iowa or Notre Dame",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Sugar%20Bowl%20matchup%20against%20either%20Iowa%20or%20Notre"
+  },
+  {
+   "n": 45,
+   "where": "The story",
+   "claim": "The comparison concerns two third-quarter drives.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "10-play, 75-yard drive and 96 yards on 11 plays",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=10-play%2C%2075-yard%20drive%20and%2096%20yards%20on%2011"
+  },
+  {
+   "n": 46,
+   "where": "The story",
+   "claim": "Together they covered 171 yards.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Calculated from the two reported drives. 75 + 96 = 171 yards",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Calculated%20from%20the%20two%20reported%20drives.%2075%20%2B"
+  },
+  {
+   "n": 47,
+   "where": "The story",
+   "claim": "Together they took 21 plays.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Calculated. 10 + 11 = 21 plays",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Calculated.%2010%20%2B%2011%20%3D%2021%20plays"
+  },
+  {
+   "n": 48,
+   "where": "The story",
+   "claim": "Utah gained 264 yards after halftime.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "outgained the Hurricanes 264-145 in the third and fourth quarters",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=outgained%20the%20Hurricanes%20264-145%20in%20the%20third%20and"
+  },
+  {
+   "n": 49,
+   "where": "The story",
+   "claim": "171 is almost two-thirds of 264.",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "Calculated. 171/264 = 64.77%, roughly 1.9 percentage points shy of two-thirds",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=Calculated.%20171%2F264%20%3D%2064.77%25%2C%20roughly%201.9%20percentage%20points"
+  },
+  {
+   "n": 50,
+   "where": "The story",
+   "claim": "The noon Cotton Bowl decides Utah’s next opponent.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • Noon • Iowa vs. Notre Dame • Cotton Bowl Classic. Jan. 15 • 7:30 p.m. • Cotton Bowl Classic winner vs. Fiesta Bowl winner • Sugar Bowl. Utah is the Fiesta Bowl winner per Miami",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%20Noon%20%E2%80%A2%20Iowa%20vs.%20Notre"
+  },
+  {
+   "n": 51,
+   "where": "The story",
+   "claim": "The schedule uses Eastern Time.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "All times are Eastern Time",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=All%20times%20are%20Eastern%20Time"
+  },
+  {
+   "n": 52,
+   "where": "The story",
+   "claim": "Iowa plays Notre Dame in the Cotton Bowl.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • Noon • Iowa vs. Notre Dame • Cotton Bowl Classic",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%20Noon%20%E2%80%A2%20Iowa%20vs.%20Notre"
+  },
+  {
+   "n": 53,
+   "where": "The story",
+   "claim": "The Cotton Bowl is listed for Jan. 1, 2027.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • Noon • Iowa vs. Notre Dame • Cotton Bowl Classic",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%20Noon%20%E2%80%A2%20Iowa%20vs.%20Notre"
+  },
+  {
+   "n": 54,
+   "where": "The story",
+   "claim": "The listed kickoff is noon ET.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • Noon • Iowa vs. Notre Dame • Cotton Bowl Classic",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%20Noon%20%E2%80%A2%20Iowa%20vs.%20Notre"
+  },
+  {
+   "n": 55,
+   "where": "The story",
+   "claim": "The Cotton Bowl winner meets the Fiesta Bowl winner in the Sugar Bowl.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 15 • 7:30 p.m. • Cotton Bowl Classic winner vs. Fiesta Bowl winner • Sugar Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%2015%20%E2%80%A2%207%3A30%20p.m.%20%E2%80%A2%20Cotton%20Bowl"
+  },
+  {
+   "n": 56,
+   "where": "The story",
+   "claim": "The Sugar Bowl date is Jan. 15.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 15 • 7:30 p.m. • Cotton Bowl Classic winner vs. Fiesta Bowl winner • Sugar Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%2015%20%E2%80%A2%207%3A30%20p.m.%20%E2%80%A2%20Cotton%20Bowl"
+  },
+  {
+   "n": 57,
+   "where": "The story",
+   "claim": "The Sugar Bowl kickoff is 7:30 p.m. ET.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 15 • 7:30 p.m. • Cotton Bowl Classic winner vs. Fiesta Bowl winner • Sugar Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%2015%20%E2%80%A2%207%3A30%20p.m.%20%E2%80%A2%20Cotton%20Bowl"
+  },
+  {
+   "n": 58,
+   "where": "The story",
+   "claim": "BYU and Georgia are paired in the Peach Bowl.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • 4:00 p.m. • BYU vs. Georgia • Peach Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%204%3A00%20p.m.%20%E2%80%A2%20BYU%20vs."
+  },
+  {
+   "n": 59,
+   "where": "The story",
+   "claim": "Peach Bowl date Jan. 1.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • 4:00 p.m. • BYU vs. Georgia • Peach Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%204%3A00%20p.m.%20%E2%80%A2%20BYU%20vs."
+  },
+  {
+   "n": 60,
+   "where": "The story",
+   "claim": "Peach Bowl kickoff 4 p.m. ET.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • 4:00 p.m. • BYU vs. Georgia • Peach Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%204%3A00%20p.m.%20%E2%80%A2%20BYU%20vs."
+  },
+  {
+   "n": 61,
+   "where": "The story",
+   "claim": "Texas and Wake Forest are paired in the Rose Bowl.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • 8:00 p.m. • Texas vs. Wake Forest • Rose Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%208%3A00%20p.m.%20%E2%80%A2%20Texas%20vs."
+  },
+  {
+   "n": 62,
+   "where": "The story",
+   "claim": "Rose Bowl date Jan. 1.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • 8:00 p.m. • Texas vs. Wake Forest • Rose Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%208%3A00%20p.m.%20%E2%80%A2%20Texas%20vs."
+  },
+  {
+   "n": 63,
+   "where": "The story",
+   "claim": "Rose Bowl kickoff 8 p.m. ET.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 1 • 8:00 p.m. • Texas vs. Wake Forest • Rose Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%201%20%E2%80%A2%208%3A00%20p.m.%20%E2%80%A2%20Texas%20vs."
+  },
+  {
+   "n": 64,
+   "where": "The story",
+   "claim": "The Rose and Peach winners share the Orange Bowl semifinal.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 14 • 7:30 p.m. • Rose Bowl winner vs. Peach Bowl winner • Orange Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%2014%20%E2%80%A2%207%3A30%20p.m.%20%E2%80%A2%20Rose%20Bowl"
+  },
+  {
+   "n": 65,
+   "where": "The story",
+   "claim": "Orange Bowl date Jan. 14.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 14 • 7:30 p.m. • Rose Bowl winner vs. Peach Bowl winner • Orange Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%2014%20%E2%80%A2%207%3A30%20p.m.%20%E2%80%A2%20Rose%20Bowl"
+  },
+  {
+   "n": 66,
+   "where": "The story",
+   "claim": "Orange Bowl kickoff 7:30 p.m. ET.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "Jan. 14 • 7:30 p.m. • Rose Bowl winner vs. Peach Bowl winner • Orange Bowl",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=Jan.%2014%20%E2%80%A2%207%3A30%20p.m.%20%E2%80%A2%20Rose%20Bowl"
+  },
+  {
+   "n": 67,
+   "where": "The story",
+   "claim": "Pritchard led Boston scoring again.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "High points in consecutive games 32–33. Payton Pritchard (28) and (27)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=High%20points%20in%20consecutive%20games%2032%E2%80%9333.%20Payton%20Pritchard"
+  },
+  {
+   "n": 68,
+   "where": "The story",
+   "claim": "Boston’s 2026–27 season log shows a win over the Chicago Bulls.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Game 33, Dec. 30, @ Chicago, W 115–100",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Game%2033%2C%20Dec.%2030%2C%20%40%20Chicago%2C%20W%20115%E2%80%93100"
+  },
+  {
+   "n": 69,
+   "where": "The story",
+   "claim": "The game was played in Chicago.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Game 33, Dec. 30, @ Chicago, W 115–100 at United Center",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Game%2033%2C%20Dec.%2030%2C%20%40%20Chicago%2C%20W%20115%E2%80%93100"
+  },
+  {
+   "n": 70,
+   "where": "The story",
+   "claim": "The game was Dec. 30.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Game 33, Dec. 30, @ Chicago, W 115–100",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Game%2033%2C%20Dec.%2030%2C%20%40%20Chicago%2C%20W%20115%E2%80%93100"
+  },
+  {
+   "n": 71,
+   "where": "The story",
+   "claim": "The final score was 115–100.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Game 33, Dec. 30, @ Chicago, W 115–100. Win in season record. Final also corroborated by NBA.com",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Game%2033%2C%20Dec.%2030%2C%20%40%20Chicago%2C%20W%20115%E2%80%93100."
+  },
+  {
+   "n": 72,
+   "where": "The story",
+   "claim": "Payton Pritchard led Boston with 27 points.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "High points — Payton Pritchard (27)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=High%20points%20%E2%80%94%20Payton%20Pritchard%20%2827%29"
+  },
+  {
+   "n": 73,
+   "where": "The story",
+   "claim": "Jayson Tatum had 10 assists.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "High assists — Jayson Tatum (10)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=High%20assists%20%E2%80%94%20Jayson%20Tatum%20%2810%29"
+  },
+  {
+   "n": 74,
+   "where": "The story",
+   "claim": "Baylor Scheierman led Boston with eight rebounds.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "High rebounds — Baylor Scheierman (8)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=High%20rebounds%20%E2%80%94%20Baylor%20Scheierman%20%288%29"
+  },
+  {
+   "n": 75,
+   "where": "The story",
+   "claim": "The Cleveland matchup was Dec. 28.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Game 32, Dec. 28, Cleveland, W 134–120",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Game%2032%2C%20Dec.%2028%2C%20Cleveland%2C%20W%20134%E2%80%93120"
+  },
+  {
+   "n": 76,
+   "where": "The story",
+   "claim": "The games were two nights apart.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Date calculation. Dec. 30 minus Dec. 28 equals two days",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Date%20calculation.%20Dec.%2030%20minus%20Dec.%2028%20equals"
+  },
+  {
+   "n": 77,
+   "where": "The story",
+   "claim": "Pritchard led Boston with 28 that night.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Game 32 high points — Payton Pritchard (28)",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Game%2032%20high%20points%20%E2%80%94%20Payton%20Pritchard%20%2828%29"
+  },
+  {
+   "n": 78,
+   "where": "The story",
+   "claim": "Boston won both games.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Game 32, Dec. 28, Cleveland, W 134–120. Game 33, Dec. 30, @ Chicago, W 115–100",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Game%2032%2C%20Dec.%2028%2C%20Cleveland%2C%20W%20134%E2%80%93120.%20Game"
+  },
+  {
+   "n": 79,
+   "where": "The story",
+   "claim": "Pritchard’s two-game total was 55 points.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "Calculated from season log. 28 + 27 = 55 points",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=Calculated%20from%20season%20log.%2028%20%2B%2027%20%3D"
+  },
+  {
+   "n": 80,
+   "where": "The story",
+   "claim": "NFL Week 17.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 17, Jan. 3, 4:25 p.m. ET, at Chicago Bears, Soldier Field, Fox",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2017%2C%20Jan.%203%2C%204%3A25%20p.m.%20ET%2C%20at"
+  },
+  {
+   "n": 81,
+   "where": "The story",
+   "claim": "Detroit faces Chicago a second time.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 12 home vs. Bears, Week 17 at Bears",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2012%20home%20vs.%20Bears%2C%20Week%2017%20at"
+  },
+  {
+   "n": 82,
+   "where": "The story",
+   "claim": "Detroit visits the Chicago Bears.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 17, Jan. 3, 4:25 p.m. ET, at Chicago Bears, Soldier Field, Fox",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2017%2C%20Jan.%203%2C%204%3A25%20p.m.%20ET%2C%20at"
+  },
+  {
+   "n": 83,
+   "where": "The story",
+   "claim": "Soldier Field is the scheduled site.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears)",
+   "passage": "Week 17, Jan. 3, 3:25 p.m. CT, Detroit Lions, Soldier Field, Fox",
+   "deep": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season#:~:text=Week%2017%2C%20Jan.%203%2C%203%3A25%20p.m.%20CT%2C%20Detroit"
+  },
+  {
+   "n": 84,
+   "where": "The story",
+   "claim": "The game is scheduled for Sunday, Jan. 3.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 17, Jan. 3, 4:25 p.m. ET, at Chicago Bears, Soldier Field, Fox. Calendar check. Jan. 3, 2027 is Sunday",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2017%2C%20Jan.%203%2C%204%3A25%20p.m.%20ET%2C%20at"
+  },
+  {
+   "n": 85,
+   "where": "The story",
+   "claim": "Detroit’s page lists 4:25 p.m. ET.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 17, Jan. 3, 4:25 p.m. ET, at Chicago Bears, Soldier Field, Fox",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2017%2C%20Jan.%203%2C%204%3A25%20p.m.%20ET%2C%20at"
+  },
+  {
+   "n": 86,
+   "where": "The story",
+   "claim": "Chicago’s listing is 3:25 p.m. CT.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears)",
+   "passage": "Week 17, Jan. 3, 3:25 p.m. CT, Detroit Lions, Soldier Field, Fox",
+   "deep": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season#:~:text=Week%2017%2C%20Jan.%203%2C%203%3A25%20p.m.%20CT%2C%20Detroit"
+  },
+  {
+   "n": 87,
+   "where": "The story",
+   "claim": "The two listings give the same kickoff.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 17 game time 4:25 p.m. EST/3:25 p.m. CST. Both are 21:25 UTC on Jan. 3",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2017%20game%20time%204%3A25%20p.m.%20EST%2F3%3A25%20p.m."
+  },
+  {
+   "n": 88,
+   "where": "The story",
+   "claim": "Fox is the listed network.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 17, Jan. 3, 4:25 p.m. ET, at Chicago Bears, Soldier Field, Fox",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2017%2C%20Jan.%203%2C%204%3A25%20p.m.%20ET%2C%20at"
+  },
+  {
+   "n": 89,
+   "where": "The story",
+   "claim": "The earlier meeting was Nov. 26.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 12, November 26, Chicago Bears, L 35–39",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2012%2C%20November%2026%2C%20Chicago%20Bears%2C%20L%2035%E2%80%9339"
+  },
+  {
+   "n": 90,
+   "where": "The story",
+   "claim": "Chicago beat Detroit 39–35.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears)",
+   "passage": "Week 12, at Detroit Lions, W 39–35",
+   "deep": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season#:~:text=Week%2012%2C%20at%20Detroit%20Lions%2C%20W%2039%E2%80%9335"
+  },
+  {
+   "n": 91,
+   "where": "The story",
+   "claim": "The Lions then won four straight.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Weeks 13–16. W 20–12, W 31–24, W 27–24, W 17–10",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Weeks%2013%E2%80%9316.%20W%2020%E2%80%9312%2C%20W%2031%E2%80%9324%2C%20W%2027%E2%80%9324%2C"
+  },
+  {
+   "n": 92,
+   "where": "The story",
+   "claim": "The smallest margin came at Minnesota.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Calculated win margins 8, 7, 3 and 7. Minimum three at Minnesota",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Calculated%20win%20margins%208%2C%207%2C%203%20and%207."
+  },
+  {
+   "n": 93,
+   "where": "The story",
+   "claim": "Detroit’s win at Minnesota was Dec. 20.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 15, December 20, at Minnesota Vikings",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2015%2C%20December%2020%2C%20at%20Minnesota%20Vikings"
+  },
+  {
+   "n": 94,
+   "where": "The story",
+   "claim": "That game ended 27–24.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 15, W 27–24",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2015%2C%20W%2027%E2%80%9324"
+  },
+  {
+   "n": 95,
+   "where": "The story",
+   "claim": "Detroit ends the regular season on the road in Green Bay.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "Week 18 at Green Bay Packers, Lambeau Field",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=Week%2018%20at%20Green%20Bay%20Packers%2C%20Lambeau%20Field"
+  },
+  {
+   "n": 96,
+   "where": "The story",
+   "claim": "Chicago closes the regular season at Minnesota.",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears)",
+   "passage": "Week 18 at Minnesota Vikings, U.S. Bank Stadium",
+   "deep": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season#:~:text=Week%2018%20at%20Minnesota%20Vikings%2C%20U.S.%20Bank%20Stadium"
+  },
+  {
+   "n": 97,
+   "where": "sources[0] title",
+   "claim": "No. 7 Miami Falls to No. 2 Utah in Fiesta Bowl",
+   "verdict": "confirmed",
+   "url": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl",
+   "source": "Miami Athletics",
+   "passage": "No. 7 Miami Falls to No. 2 Utah in Fiesta Bowl",
+   "deep": "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl#:~:text=No.%207%20Miami%20Falls%20to%20No.%202%20Utah"
+  },
+  {
+   "n": 98,
+   "where": "sources[1] title",
+   "claim": "2026–27 College Football Playoff",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff",
+   "source": "Wikipedia (playoff)",
+   "passage": "2026–27 College Football Playoff",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff#:~:text=2026%E2%80%9327%20College%20Football%20Playoff"
+  },
+  {
+   "n": 99,
+   "where": "sources[2] title",
+   "claim": "2026–27 Boston Celtics season",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season",
+   "source": "Wikipedia (Celtics)",
+   "passage": "2026–27 Boston Celtics season",
+   "deep": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season#:~:text=2026%E2%80%9327%20Boston%20Celtics%20season"
+  },
+  {
+   "n": 100,
+   "where": "sources[3] title",
+   "claim": "2026 Detroit Lions season",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season",
+   "source": "Wikipedia (Lions)",
+   "passage": "2026 Detroit Lions season",
+   "deep": "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season#:~:text=2026%20Detroit%20Lions%20season"
+  },
+  {
+   "n": 101,
+   "where": "sources[4] title",
+   "claim": "2026 Chicago Bears season",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season",
+   "source": "Wikipedia (Bears)",
+   "passage": "2026 Chicago Bears season",
+   "deep": "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season#:~:text=2026%20Chicago%20Bears%20season"
+  }
+ ],
+ "notes": [
+  "The public citations for the NFL are the two attributed 2026 logs. At 2026-12-31T15:14:33Z the structured NFL schedule feed independently corroborated the Nov. 26 result, four subsequent final scores and Sunday Jan. 3 kickoff (13:25 PST). It supplied no Week 18 times. The draft gives only the two Week 18 opponents and travel direction, both present in the logs. No team-site verification is claimed.",
+  "NBA.com was a private independent cross-check. The draft attributes its game figures to the Boston season log. The article gives no betting or financial advice, unverified availability claims, private information, personal attendance claim or political opinion.",
+  "The sports number 18 and Dec. 31 issue date agree across the supplied outputs. The short reading estimate is consistent with the compact briefing. No visual figure, illustration or literal quotation to verify."
+ ],
+ "release": {
+  "reviewed_by": "AI writer final review after independent AI check",
+  "approved_at": "2026-12-31T15:20:57+00:00",
+  "title": "Utah wins the Fiesta Bowl, 35–18.",
+  "primary_sources": [
+   "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl"
+  ],
+  "source_available_at": {
+   "https://miamihurricanes.com/news/2026/12/30/no-7-miami-falls-to-no-2-utah-in-fiesta-bowl": "2026-12-31T15:13:34Z",
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_College_Football_Playoff": "2026-12-31T15:13:27Z",
+   "https://en.wikipedia.org/wiki/2026%E2%80%9327_Boston_Celtics_season": "2026-12-31T15:13:28Z",
+   "https://en.wikipedia.org/wiki/2026_Detroit_Lions_season": "2026-12-31T15:13:29Z",
+   "https://en.wikipedia.org/wiki/2026_Chicago_Bears_season": "2026-12-31T15:13:29Z"
+  },
+  "resolutions": {}
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "mode": "daily",
+  "new_issues": "enabled",
+  "publishing_desks": [
+    "AI",
+    "Sports",
+    "Culture"
+  ],
+  "archive_desks": [
+    "Markets"
+  ],
+  "snapshot_date": "2027-01-02",
+  "timezone": "America/New_York",
+  "latest_issue_date": "2027-01-02",
+  "latest_rss_publication": "2027-01-02T13:02:42-05:00",
+  "last_correction_date": "2026-12-30",
+  "issues": 94,
+  "issue_dates": 42,
+  "draft_checks": 6694,
+  "corrections": 5
+}

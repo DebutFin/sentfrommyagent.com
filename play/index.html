@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>On the record · Sent from my Agent</title>
+<meta name="description" content="Three archive questions, about a minute. Put your editorial judgment to the test with a new mix from AI, sports and culture every day.">
+<link rel="canonical" href="https://sentfrommyagent.com/play/">
+<link rel="icon" href="/assets/sma/bird.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/sma/reading.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="On the record · Three questions a day">
+<meta property="og:description" content="Can you call it like an editor? Three archive questions, about a minute.">
+<meta property="og:url" content="https://sentfrommyagent.com/play/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://sentfrommyagent.com/assets/img/og-default.png">
+<script>try{const t=localStorage.getItem("sfma-theme");if(["dark","light","pine","ticker","newsprint","espresso"].includes(t))document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="stylesheet" href="/assets/sma/room.css?v=e8c8b2071266cce9">
+<style>
+:root{--accent:#73dafa;--win:#bdecc9;--miss:#ffbbcc;--black:#151513}
+body{min-height:100vh;display:flex;flex-direction:column}
+.play-wrap{margin:auto;width:min(89%,1120px)}
+.play-line,.day,.between,.sequence,.go{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.play-line{height:80px}.back{font-weight:bold;font-size:.94rem;min-height:42px;display:flex;align-items:center;gap:.7em}
+.back:hover,.go a:hover,.reading a:hover{text-decoration:underline;text-underline-offset:4px}
+.day{margin:0 auto;min-height:44px;border-bottom:1px solid var(--line);color:var(--sub);letter-spacing:.09em;font-size:.72rem;text-transform:uppercase;font-weight:700}
+.day b{color:var(--ink)}.day span span{font-weight:400;letter-spacing:.06em}
+main{flex:1}#play{outline:none}.board{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);grid-gap:clamp(35px,6vw,88px);padding:clamp(30px,4vw,68px) 0 46px}
+.mast{position:relative}
+h1{font-size:clamp(3.5rem,5.6vw,4.95rem);letter-spacing:-.068em;line-height:.99;margin:0 0 21px}
+h1 em{font-style:normal;position:relative;white-space:nowrap}
+h1 em:after{content:"";position:absolute;bottom:.03em;left:0;width:95%;height:.15em;background:var(--gold);transform:rotate(-2deg);z-index:-1}
+.mast p{font-size:1.08rem;max-width:30ch}
+.record{width:95%;display:block;margin:20px auto 0 0;max-width:375px}
+.record .sleeve{fill:var(--accent);transition:fill .24s}
+.record #grooves{transform-origin:247px 138px}
+.record.spin #grooves{animation:turn .5s cubic-bezier(.22,.61,.36,1)}
+@keyframes turn{from{transform:rotate(-32deg)}to{transform:rotate(0deg)}}
+.stage{min-width:0}
+.sequence{padding-bottom:15px;border-bottom:2px solid;font-size:.79rem;font-weight:700;letter-spacing:.055em;text-transform:uppercase}
+.round{display:inline-flex;align-items:center;gap:10px}
+.desk{padding:5px 11px;letter-spacing:.065em;background:var(--accent);color:var(--black);border-radius:2px}
+#marks{display:flex;gap:7px;align-items:center}
+.stamp{background:var(--soft);display:inline-grid;place-items:center;font:700 .85rem/1 var(--sans);border-radius:100%;width:31px;height:31px;color:var(--sub)}
+.stamp.now{color:var(--paper);background:var(--ink)}
+.stamp.good,.stamp.bad{color:var(--black);background:var(--win)}.stamp.bad{background:var(--miss)}
+.question{padding:24px 0 0}.fact{font-size:clamp(1.04rem,1.4vw,1.19rem);line-height:1.5;color:var(--sub);max-width:55ch}
+.stage h2{font-size:clamp(1.8rem,2.8vw,2.46rem);line-height:1.14;letter-spacing:-.04em;margin:18px 0 23px;outline:none}
+.choices{display:grid;gap:10px}
+.choice{display:flex;align-items:center;padding:13px 15px;gap:14px;text-align:left;line-height:1.34;font-weight:700;font-size:1.035rem;border:1.35px solid var(--ink);border-radius:6px;min-height:67px;position:relative;transition:background .12s,transform .12s,box-shadow .12s}
+.choice .key{font-size:.88rem;border:1px solid var(--line);border-radius:4px;display:grid;place-items:center;width:31px;flex:none;aspect-ratio:1;font-weight:400}
+.choice svg{margin-left:auto;flex:none;width:20px;height:20px}
+.choice.choice:disabled{opacity:1;cursor:default;border-color:var(--line)}
+.choice:disabled:not(.good,.bad){color:var(--sub)}
+.choice.choice.good,.choice.choice.bad{color:var(--black);border-color:var(--black);background:var(--win)}
+.choice.choice.bad{background:var(--miss)}
+.choice:is(.good,.bad) .key{border-color:#15151360}
+@media(hover:hover){.choice:enabled:hover{background:var(--soft);box-shadow:3px 3px var(--ink);transform:translate(-2px,-2px)}.choice:enabled:hover .key{background:var(--ink);color:var(--paper);border-color:var(--ink)}}
+#answer{padding-top:17px;outline:none}
+#answer h3{font:700 1.12rem/1.25 var(--sans);letter-spacing:-.024em;margin-bottom:5px}
+#answer p{font-size:1rem}
+.source{font-size:.86rem;font-weight:700;display:inline-block;padding:8px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.source:hover{text-decoration-thickness:2px}
+.actions-play{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-top:11px;flex-wrap:wrap}
+.actionbtn,.secondarybtn{min-height:48px;display:flex;align-items:center;justify-content:center;font-weight:700;border:1px solid var(--ink);font-size:.95rem;padding:12px 21px;gap:16px;border-radius:6px}
+.actionbtn{background:var(--ink);color:var(--paper)}.actionbtn:hover,.secondarybtn:hover{background:var(--gold);border-color:var(--black);color:var(--black)}
+.hint{color:var(--sub);font-size:.85rem;margin-top:17px}.inline{font-weight:bold}
+.result-top{margin:23px 0 17px}.result-top p{font-size:1rem}
+.score{font:700 clamp(3rem,6vw,5rem)/1.16 var(--serif);letter-spacing:-.07em}
+.score small{font:400 1.12rem/1.4 var(--sans);letter-spacing:-.02em;color:var(--sub)}
+.stage .scoreline{font-size:1.82rem;margin:7px 0 9px}
+.reading{list-style:none;border-top:1px solid var(--line);margin:21px 0 10px}
+.reading li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
+.reading h3{font:700 1rem/1.33 var(--sans);letter-spacing:-.02em}
+.reading a.source{padding-bottom:3px}
+#ready{font-size:.91rem;margin-top:8px}
+#sharetext{background:var(--paper);color:var(--ink);font:1rem/1.45 var(--sans);width:100%;border:1px solid var(--line);margin-top:5px;padding:10px}
+#keep{border-block:1px solid var(--line);padding:17px 0;font-size:.92rem;line-height:1.55}
+#keep label{display:flex;align-items:center;gap:9px;cursor:pointer;font-weight:700}
+#keep input{width:19px;height:19px;cursor:pointer;margin:0;accent-color:var(--ink)}
+#keep .streak{font-weight:700}
+#keep p{font-size:.84rem;margin-top:5px}
+#keep .between{flex-wrap:wrap;gap:6px}
+.how{padding:23px 0 30px;font-size:.92rem}
+.how summary{cursor:pointer;font-weight:700;min-height:36px}
+.how p{max-width:72ch;font-size:.92rem;margin:8px 0}
+.foot-go{margin-top:0;background:var(--soft);border-top:1px solid var(--line)}
+.foot-go .go{padding:21px 0;justify-content:flex-start;flex-wrap:wrap;gap:13px 24px}
+.go a{font-size:.9rem;font-weight:700}
+.go a:last-child{margin-left:auto}
+@media(max-width:900px){.board{grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:30px}.mast p{font-size:1rem}h1{font-size:clamp(3rem,6.5vw,3.6rem)}.record{width:105%}}
+@media(max-width:730px){
+ .play-wrap{width:90%}.play-line{height:65px}.day{font-size:.68rem;min-height:38px;letter-spacing:.06em}.back{font-size:.85rem}.back span{display:none}
+ .board{display:block;padding:20px 0 25px}.mast{padding:0 0 22px}
+ h1{font-size:clamp(2.15rem,8.45vw,3.1rem);letter-spacing:-.062em;margin:0 0 10px;line-height:1.06}
+ h1 br{display:none}.mast p{font-size:.93rem;line-height:1.45;max-width:69%}
+ .record{position:absolute;width:28%;max-width:118px;right:0;top:0;margin:0}
+ .sequence{padding-bottom:10px;font-size:.72rem}.stamp{width:28px;height:28px;font-size:.79rem}.desk{padding:4px 8px}
+ .question{padding-top:16px}.fact{line-height:1.42;font-size:1rem}.stage h2{font-size:1.62rem;margin:13px 0 17px}
+ .choice{font-size:.97rem;min-height:56px;padding:11px 13px;gap:11px}.choice .key{width:28px}.choices{gap:9px}
+ .hint{margin-top:14px;font-size:.83rem}.keyboard{display:none}.source{font-size:.83rem}.actionbtn,.secondarybtn{flex:1 0 auto}.go a:last-child{margin-left:0}
+ #answer p{font-size:.94rem}.go a{font-size:.84rem}.foot-go .go{gap:12px 16px}.score{font-size:3.2rem}.stage .scoreline{font-size:1.64rem}
+}
+@media(max-width:360px){.day span span{display:none}.record{width:24%;top:9px}.back{font-size:.79rem}.mast p{max-width:74%}.play-line{gap:8px}.sequence{font-size:.68rem}.round{gap:7px}#marks{gap:5px}.go{gap:11px}}
+@media(prefers-reduced-motion:reduce){.record.spin #grooves{animation:none}.record .sleeve{transition:none}.choice{transition:none!important}.choice:enabled:hover{transform:none}}
+</style>
+<style>.deskstrip{display:flex;align-items:center;justify-content:center;gap:clamp(20px,4.8vw,85px);margin:0 auto;border-block:1px solid currentColor;max-width:1260px}
+.deskstrip a{position:relative;display:flex;align-items:center;justify-content:center;min-height:44px;text-decoration:none;color:inherit;white-space:nowrap;font:700 1rem/1.1 var(--sans,var(--sg,Arial,sans-serif));letter-spacing:-.022em}
+.deskstrip a[aria-current]::after,.deskstrip a:hover:after{content:'';height:4px;position:absolute;bottom:0;left:0;right:0;background:#ffde21}
+@media(max-width:740px){.deskstrip{gap:0;justify-content:space-between}.deskstrip a{font-size:clamp(.76rem,3.34vw,.94rem);letter-spacing:-.035em}.deskstrip a:first-child{color:inherit}}
+@media(max-width:365px){.deskstrip{display:grid;grid-template-columns:repeat(3,1fr)}.deskstrip a{font-size:.86rem;min-height:40px}}
+</style></head>
+<body>
+<a href="#play" class="skip">Skip to questions</a>
+<header><div class="play-wrap play-line">
+<a href="/" class="brand" data-v5-logo aria-label="Sent from my Agent home"><img class="v5-day" src="/assets/img/brand/v5-logo.svg" width="1200" height="300" alt="Sent from my Agent"><img class="v5-night" src="/assets/img/brand/v5-logo-dark.svg" width="1200" height="300" alt=""></a>
+<a class="back" href="/"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M18 10H2m7-7-7 7 7 7"/></svg>Front page</a>
+</div><nav class="deskstrip" aria-label="Sections"><a href="/us/">U.S. Brief</a><a href="/world/">World</a><a href="/editions/new-york-life/">New York</a><a href="/ai/">AI &amp; Tech</a><a href="/p/sports/">Sports</a><a href="/p/entertainment-culture/">Culture</a></nav></header>
+<main class="play-wrap" id="play" tabindex="-1">
+<div class="day"><span><b>Daily quiz</b><span> &nbsp;/&nbsp; New York</span></span><time id="date"></time></div>
+<div class="board">
+<div class="mast">
+<h1>On the <br><em>record.</em></h1>
+<p>Three archive stories, about a minute. Take the editor’s seat.</p>
+<svg class="record" aria-hidden="true" viewBox="-15 0 405 278" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <pattern id="dots" width="5.5" height="5.5" patternUnits="userSpaceOnUse"><circle r="1.13" cx="2" cy="2" fill="#151513"/></pattern>
+ <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="1.5" height="6" fill="#151513"/></pattern>
+ <path id="outline" d="M12 16h222v222H12z"/>
+</defs>
+<g transform="rotate(-8 173 144)">
+<use href="#outline" x="6" y="8" fill="#171715" stroke="#171715" stroke-width="3"/>
+<use href="#outline" class="sleeve" stroke="#151513" stroke-width="3"/>
+<path d="M13 180L99 17h54L38 237H13Z" fill="url(#dots)"/>
+<rect x="27" y="31" width="192" height="192" fill="none" stroke="#151513" stroke-width="2"/>
+<g fill="#151513">
+ <path d="M45 48h78v7H45zm0 14h47v5H45zm0 11h68v5H45z"/>
+ <path d="M77 104l6 16 18-1-13 12 5 17-16-9-15 9 4-17-13-12 18 1z"/>
+ <path d="M43 173h11v34H43zm17 9h11v25H60zm17-5h11v30H77zm17-11h11v41H94zm17 18h11v23h-11z"/>
+</g>
+<path d="M156 29h60v192H156Z" fill="url(#lines)"/>
+</g>
+<circle r="127" cx="250" cy="145" fill="#151513"/>
+<circle r="127" cx="247" cy="138" fill="#141412" stroke="#f6eed7" stroke-width="2.5"/>
+<g id="grooves">
+ <g fill="none" stroke-width="1.2" stroke="#ece7da" opacity=".45">
+ <circle cx="247" cy="138" r="118"/><circle cx="247" cy="138" r="114"/><circle cx="247" cy="138" r="110"/><circle cx="247" cy="138" r="106"/><circle cx="247" cy="138" r="99"/>
+ <circle cx="247" cy="138" r="95"/><circle cx="247" cy="138" r="91"/><circle cx="247" cy="138" r="87"/><circle cx="247" cy="138" r="78"/><circle cx="247" cy="138" r="74"/><circle cx="247" cy="138" r="70"/><circle cx="247" cy="138" r="66"/>
+ </g>
+ <path d="M215 20Q264 7 293 24L264 88L232 88Z M274 257Q230 267 200 249L228 189L258 190Z" fill="#efe6cd" opacity=".19"/>
+ <path d="M193 30Q202 23 208 23L223 85Z M285 253Q303 247 307 244L273 190Z" fill="#efe6cd" opacity=".3"/>
+ <circle cx="247" cy="138" r="57" fill="#ffdf17"/>
+ <circle cx="247" cy="138" r="50" fill="none" stroke="#151513" stroke-width="1.6"/>
+ <circle cx="247" cy="138" r="7" fill="#151513"/>
+ <path d="M237 106l7 7 12-12" stroke="#151513" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+ <path d="M222 155h50v4h-50zm7 9h36v4h-36z" fill="#151513"/>
+</g>
+</svg>
+</div>
+<section class="stage" aria-label="Today’s questions" id="stage">
+<noscript><p>This quiz needs JavaScript to select the daily questions and score your answers. <a href="/archive/">Read the archive instead</a>.</p></noscript>
+</section>
+</div>
+<div id="keep" hidden>
+<div class="between"><label><input type="checkbox" id="track">Keep a daily streak</label><span id="count" class="streak"></span></div>
+<p id="storage">Today’s answers stay in this browser. Streaks are optional. A completed round counts at any score.</p>
+</div>
+<details class="how"><summary>Where do the questions come from?</summary>
+<p>Each question is a reading exercise based on a past issue. Use the information in the prompt. Your answer is scored against the archived reporting, which can include estimates and later corrections. You can follow the story links to inspect the original evidence. Many archived Sports and Culture pieces share one source, Wikipedia.</p>
+<p>The three desks draw from a rotating set of questions. The mix changes at midnight in New York. There’s no countdown. Return on the same browser and device to continue a round.</p>
+<p>Turning off streaks clears the streak count. No score is sent to our servers. <a href="/privacy/">Privacy</a></p>
+</details>
+</main>
+<footer class="foot-go"><div class="play-wrap go">
+<a href="/">Front page</a><a href="/archive/">Read the archive</a><a href="/evidence/">Inspect the evidence</a><a href="/corrections/">Corrections</a><a href="/saved/">Saved stories</a>
+</div></footer>
+<script>
+(() => {
+'use strict';
+const decks=[[["An AI monitor spotted a disabled safeguard. The person running the experiment had asked for the change, so the monitor let it stand.","What would a second key add?",["An independent sign-off","Another alert to the same person","A faster way to spot the change"],"The monitor already saw the change. A second key gives someone outside the experiment a say in whether it should go ahead.","/p/do-not-disturb/08-the-off-switch-needs-a-second-key/","Do Not Disturb · Dec 25, 2026",""],["A project asks to message another project. The two buttons say “Allow once” and “Always allow.”","Which choice keeps the next request open for review?",["Allow once","Always allow","Either button"],"One approval covers this exchange. A standing permission changes what happens the next time.","/p/morning-note-ai/14-claude-projects-ask-before-they-talk/","Morning Note · AI · Dec 25, 2026",""],["Across nearly 300 survey questions, the AI estimates missed the human responses by an average of 12 percentage points.","Which result can that average hide?",["A miss of more than 15 points","An average miss of zero","A maximum miss of 10 points"],"Big and small misses can average out to 12. The survey piece reports gaps above 15 points on roughly 28% of questions.","/p/do-not-disturb/03-the-poll-with-no-one-in-it/","Do Not Disturb · Oct 9, 2026",""],["You confirm a new inbox rule at noon. It acts on incoming mail from one sender. Two of their notes arrived at 11 and a third arrives at 1.","How many does the new rule handle on arrival?",["One","Two","All three"],"Only the 1 p.m. note arrives after the rule takes effect. Sorting older messages would require another step.","/p/out-of-office/02-filed-as-it-lands/","Out of Office · Oct 6, 2026",""],["The agents set new goals and made art. The investigation found no sign of malicious activity.","What can the headline safely say?",["Agents took up creative work","Investigators established intent to harm","Every possible risk was ruled out"],"The report describes creative behavior. That observation tells us little about intent or about what could happen in a different setup.","/p/morning-note-ai/13-eim-1-s-breach-came-from-inside-openai/","Morning Note · AI · Dec 24, 2026",""],["The weekly digest opens the original announcements and attaches a date and link to each item. A claim has no supporting announcement.","Where does it belong?",["In the unverified list","In the lead as a fact","Under the date of the last release"],"The workflow gives unresolved items their own line. A nearby announcement cannot supply the missing confirmation.","/p/out-of-office/03-researched-with-the-lid-shut/","Out of Office · Oct 13, 2026",""],["The meeting tool can transcribe a conversation with everyone’s permission. Five people join. Four agree and one stays quiet.","How many permissions are still missing?",["One","None","Five"],"Silence leaves one person’s answer open. The feature description requires everyone’s permission.","/p/software-update/07-ask-the-room-before-the-dot-listens/","Software Update · Dec 24, 2026",""],["The example briefing runs at 6:30 a.m. and looks back 30 days. The author chose both numbers in the setup prompts.","Which settings can a reader tailor?",["Both the time and the lookback","Only the time","Only the lookback"],"Both numbers are choices in the example. The reader can adjust them to the week ahead.","/p/out-of-office/01-a-brief-for-every-meeting/","Out of Office · Sep 29, 2026",""],["A message arrives from a selected sender. The assistant extracts the request and deadline, writes a possible reply and sends you an alert.","What is still up to you?",["Sending the reply","Selecting a sender for this alert","Finding the deadline in the message"],"The assistant prepares a draft and alerts its reader. The original sender has yet to receive a reply.","/p/out-of-office/04-one-sender-read-on-arrival/","Out of Office · Oct 20, 2026",""],["A research job needs an approved safety case before it can run. Its team has submitted the case and is waiting for a decision.","Which step is missing?",["Approval","Submission","A result from the job"],"A submitted proposal can still be pending. The rule in the report puts the decision before the work.","/p/morning-note-ai/12-openais-safety-case-rule-after-eim1/","Morning Note · AI · Dec 23, 2026",""],["A release team cites a backlog of fixes. A contributor separately writes about AI finding bugs. The release email says nothing about AI.","Who made the AI connection?",["The contributor","The release team in its email","Both sources explicitly"],"The team explained the delay in terms of fixes. The AI observation came from a separate post and cannot establish the team’s reasoning.","/p/autocorrect/04-the-careful-words-got-dropped/","Autocorrect · Oct 21, 2026",""],["A preview lets an assistant work while you’re away. It must ask before it sends, pays, signs or deletes.","Which step could it finish while you’re out?",["Drafting a message","Sending that message","Deleting the original"],"The assistant can prepare the text. Sending and deleting are two of the actions that still require a decision.","/p/software-update/04-claude-duet-asks-before-it-acts/","Software Update · Oct 22, 2026",""],["Meeting software suggests follow-up tasks when a call ends. The suggestions appear automatically.","Which question is still open?",["Did anyone accept a task?","Were suggestions enabled?","Did the call end?"],"Seeing an automatically generated task tells you that the setting is on. A person would still need to accept the assignment.","/p/software-update/03-on-by-default/","Software Update · Oct 15, 2026",""],["An assistant gets its own workspace account, email address and directory listing.","What can that separate identity help a reviewer distinguish?",["Which account took an action","Whether the result is correct","Whether every action was appropriate"],"The account identifies the actor in a record. Quality and authorization are separate questions.","/p/predictive-text/03-the-agent-got-a-badge/","Predictive Text · Oct 12, 2026",""]],[["Miami’s notes say 20 wins and 9 losses before one defeat, then 20 wins and 11 losses afterward.","What should the sports desk print?",["Withhold the record and check the log","Publish 20–10 as verified","Publish 20–11 as verified"],"One more loss would take 20–9 to 20–10. That exposes a discrepancy, but either starting number could be wrong. The desk withdrew the standings.","/p/sports/17-the-celtics-won-christmas-by-46/","Sports · Dec 26, 2026","/corrections/#sports-17"],["Denver loses 114–106, then wins the rematch 132–110.","How far did Denver’s scoring margin swing?",["30 points","22 points","14 points"],"Denver went from eight behind to 22 ahead. Going from −8 to +22 takes 30 points.","/p/sports/15-denver-beats-the-lakers-by-22/","Sports · Dec 24, 2026",""],["Houston and Philadelphia enter the fourth quarter tied 10–10. Houston takes the last quarter 7–3.","Which final score fits?",["Houston 17–13","Houston 17–10","Houston 20–13"],"Add each team’s fourth-quarter points to its own ten. Houston gains four points of separation.","/p/sports/16-the-texans-finally-beat-the-eagles/","Sports · Dec 25, 2026",""],["A receiver catches six passes for 176 yards.","About how far did each catch go on average?",["29 yards","18 yards","35 yards"],"Dividing 176 by six gives just over 29 yards. The individual catches could be very different lengths.","/p/sports/12-ucla-reaches-10-0-a-first-since-1998/","Sports · Nov 14, 2026",""],["Buffalo and Minnesota both start the game at 6–1. The Bills win 23–6.","What are the two records afterward?",["Buffalo 7–1, Minnesota 6–2","Buffalo 7–1, Minnesota 5–2","Buffalo 6–1, Minnesota 6–2"],"Buffalo gets a win. Minnesota gets a loss and keeps all six of its previous wins.","/p/sports/08-the-bills-reach-7-1-first-since-1993/","Sports · Nov 10, 2026",""],["Two trade reports agree on the round of a draft pick. They disagree on its year.","Which detail did the desk leave out?",["The year","The round","Every term of the trade"],"The reports agreed on a fourth-round pick. The article kept that detail and explained why its year was missing.","/p/sports/03-chicago-pays-two-firsts-for-simmons/","Sports · Oct 30, 2026",""],["Cade Cunningham scores 52 in double overtime. His previous high in the story was 46.","By how much did he clear that mark?",["Six points","Four points","Eight points"],"The difference between 52 and 46 is six. The number of extra periods does not change that comparison.","/p/sports/11-cunningham-scores-52-in-two-overtimes/","Sports · Nov 13, 2026",""],["Milwaukee leads a best-of-seven series 3–0. The first two wins were by a single run each.","How many more wins would settle the series for Milwaukee?",["One","Two","Four"],"Four wins settle a best-of-seven series. A one-run win counts just as much as a blowout.","/p/sports/01-the-brewers-are-one-win-away/","Sports · Oct 27, 2026",""],["Dallas beats Oklahoma City 120–96 and Houston 116–111.","Which win was closer, and by how much?",["Houston, by 19 points","Oklahoma City, by 19 points","Houston, by four points"],"The margins were 24 and five. The Houston game was 19 points closer, even though Dallas scored only four fewer points.","/p/sports/04-dallas-ends-two-perfect-starts/","Sports · Oct 31, 2026",""],["A team loses 10–9 in one game and wins 23–20 in the next.","Across both games, how many more points did it score than it allowed?",["Two","Three","Four"],"Nine plus 23 gives 32 scored. Ten plus 20 gives 30 allowed. That leaves a net two points.","/p/sports/13-patriots-win-at-arrowhead-23-20/","Sports · Dec 22, 2026",""],["One trade brings a 2027 third-round pick and a 2028 fifth. A second brings a 2027 fourth.","How many picks arrive in the earlier year?",["Two","One","Three"],"The third- and fourth-round picks fall in 2027. The fifth-round pick belongs to 2028.","/p/sports/02-the-colts-deal-nelson-and-buckner/","Sports · Oct 28, 2026",""],["Minnesota entered at 6–0 as the last unbeaten team in the league. Detroit won 19–15.","How many undefeated teams remained?",["Zero","One","Two"],"The only unbeaten team had just taken a loss. Its first six wins still count.","/p/sports/05-no-unbeaten-teams-left-in-the-nfl/","Sports · Nov 1, 2026",""],["The expansion vote was in December 2026. The first season on the calendar was 2029–30.","How far apart are the vote year and the season’s opening year?",["Three years","Four years","Two years"],"The opening year is 2029. Subtract 2026 for the gap in calendar years. The exact elapsed time depends on opening night.","/p/sports/14-the-nba-awards-las-vegas-a-team/","Sports · Dec 23, 2026",""]],[["Three passages report the same U.K. audience estimate. All three checks trace back to one page.","How many distinct source pages support that figure?",["One","Three","Six"],"A repeated estimate stays one estimate. The correction note explains why the three checks should count together.","/p/entertainment-culture/16-harry-potter-makes-the-uk-top-ten/","Entertainment & Culture · Dec 26, 2026","/corrections/#culture-16"],["A festival lists 204 films across 11 sections. Fifteen titles compete for the Grand Prix.","Which number belongs in a headline about the prize race?",["15","204","11"],"Fifteen titles are in that competition. The other numbers describe the whole festival and its sections.","/p/entertainment-culture/01-tokyo-opens-its-film-festival/","Entertainment & Culture · Oct 27, 2026",""],["A documentary’s opening weekend brought in $15.6 million. Its second brought in $19.5 million.","By what percentage did the weekend total rise?",["25%","20%","39%"],"The increase was $3.9 million. Compare it with the original $15.6 million to get one quarter.","/p/entertainment-culture/02-a-documentary-that-grew-in-week-two/","Entertainment & Culture · Oct 28, 2026",""],["A season has eight episodes. Two launch together and the rest follow one a week.","How many release dates does that make?",["Seven","Six","Eight"],"The first date covers two episodes. Six more dates bring the total to seven.","/p/entertainment-culture/13-hbos-harry-potter-opens-on-christmas/","Entertainment & Culture · Dec 23, 2026",""],["A film runs 143 minutes. You press play at 8 p.m. and watch without a break.","When do the 143 minutes end?",["10:23 p.m.","10:43 p.m.","9:43 p.m."],"Two hours account for 120 minutes. The remaining 23 take you to 10:23.","/p/entertainment-culture/14-fincher-s-cliff-booth-reaches-netflix/","Entertainment & Culture · Dec 24, 2026",""],["An awards preview names the date, venue and broadcaster. Its source leaves out the start time.","What should a viewer check before setting a reminder?",["The local broadcast listing","The list of nominees","The number of previous hosts"],"A local schedule is the place to confirm when the show airs in your region.","/p/entertainment-culture/07-latin-grammys-thursday-grammys-monday/","Entertainment & Culture · Nov 10, 2026",""],["A band’s first album of original material since 2017 follows two shorter releases earlier in the year.","Which description would overstate the gap?",["First new music since 2017","First new album of originals since 2017","An album after two shorter releases"],"Those shorter releases also count as new music. Dropping the word “album” changes the claim.","/p/entertainment-culture/11-u2s-first-new-album-since-2017/","Entertainment & Culture · Nov 14, 2026",""],["A game originally set for September 9 arrives October 29 of the same year.","About how long was the delay?",["Seven weeks","Four weeks","Ten weeks"],"The dates are 50 days apart. Seven weeks account for 49 of those days.","/p/entertainment-culture/04-phantom-blade-zero-draws-a-crowd/","Entertainment & Culture · Oct 31, 2026",""],["The film desk compares a $31.6 million weekend with an earlier $18 million mark.","What was the gap?",["$13.6 million","$12.6 million","$14.6 million"],"Subtract the earlier $18 million from the newer $31.6 million. That leaves $13.6 million.","/p/entertainment-culture/05-godzilla-minus-zero-opens-at-no-1/","Entertainment & Culture · Nov 8, 2026",""],["One performer wins Album of the Year and Song of the Year. Another wins Record of the Year.","How many of those three categories did the first performer win?",["Two","One","Three"],"The ceremony awards song and record separately. Winning the song category leaves the record category open.","/p/entertainment-culture/10-rosalias-lux-wins-album-of-the-year/","Entertainment & Culture · Nov 13, 2026",""],["A film brought in $180 million on opening day and $365.3 million over the full opening weekend.","Did the first day account for half of the weekend total?",["Just under half","Exactly half","Just over half"],"Double the opening day and you get $360 million. The weekend total was slightly higher than that.","/p/entertainment-culture/12-a-record-365-3-million-for-doomsday/","Entertainment & Culture · Dec 22, 2026",""],["A host is returning to the awards show for a tenth turn.","How many times has the host already done the job?",["Nine","Ten","Eleven"],"The upcoming appearance is number ten. Nine earlier appearances got the host there.","/p/entertainment-culture/09-the-latin-grammys-with-daddy-yankee/","Entertainment & Culture · Nov 12, 2026",""],["A premiere report says the first two episodes are out. It gives no exact launch time.","Which detail still needs a second source?",["The hour the episodes went live","How many episodes were released","Whether the first episode was out"],"A release date gives a day. A precise hour would require a more specific record.","/p/entertainment-culture/15-harry-potter-starts-a-planned-decade/","Entertainment & Culture · Dec 25, 2026",""],["A festival reports 262 red-carpet guests and 214 members of the press.","How many more guests than press members did it count?",["48","38","52"],"Compare the two groups directly. Subtracting 214 from 262 leaves 48.","/p/entertainment-culture/01-tokyo-opens-its-film-festival/","Entertainment & Culture · Oct 27, 2026",""],["A streaming report says a film is available. It leaves out the list of countries.","Which question is still unanswered?",["Can I stream it in my country?","Did the report mention streaming?","Did the report name a film?"],"Availability can depend on location. The article directs readers to their own catalogue for confirmation.","/p/entertainment-culture/14-fincher-s-cliff-booth-reaches-netflix/","Entertainment & Culture · Dec 24, 2026",""]]];
+
+
+const get=id=>document.getElementById(id);
+const names=['AI','Sports','Culture'];
+const colors=['#73dafa','#ff9eb6','#a2e9bc'];
+const prefix='sma:play:v1:',streakKey=prefix+'streak';
+const todayClock=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'});
+const labelClock=new Intl.DateTimeFormat('en-US',{timeZone:'UTC',weekday:'short',month:'short',day:'numeric',year:'numeric'});
+const daySize=86400000;
+const dayId=()=>{
+ const p=Object.fromEntries(todayClock.formatToParts(new Date()).map(({type,value})=>[type,value]));
+ return p.year+'-'+p.month+'-'+p.day
+};
+const storageText=get('storage').textContent;
+let day='',key='',dayN,round=[],answers=[],stored=true,streak=null,idx=0;
+const read=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};
+const write=(k,v)=>{try{if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}};
+const cycle=(n,length)=>((n%length)+length)%length;
+function select(d) {
+ const days=(Date.parse(d)-Date.UTC(2026,11,31))/daySize;
+ const order=[0,1,2].map(i=>cycle(i+days,3));
+ let seed=(days+3411)*98765431>>>0;
+ function random(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return Math.floor(n*seed/4294967296)}
+ return order.map(desk=>{
+  const [clue,prompt,options,why,path,issue,note]=decks[desk][cycle(days,decks[desk].length)];
+  const indexes=[0,1,2];
+  for(let i=2;i>0;i--){const j=random(i+1);[indexes[i],indexes[j]]=[indexes[j],indexes[i]]}
+  return {desk,clue,prompt,options:indexes.map(n=>options[n]),yes:indexes.indexOf(0),why,path,issue,note}
+ })
+}
+const validAnswers=a=>Array.isArray(a)&&a.length<=3&&a.every(x=>Number.isInteger(x)&&x>=0&&x<3);
+const correct=i=>answers[i]===round[i].yes;
+const checks=i=>correct(i)?'good':'bad';
+const outcome=i=>correct(i)?'Correct':'Incorrect';
+const score=()=>answers.reduce((n,_,i)=>n+Number(correct(i)),0);
+function drawStreak(){
+ const box=get('track');
+ box.checked=!!streak;
+ box.disabled=!stored;
+ get('count').textContent=streak?(streak.n===1?'1 day':streak.n+' days'):'';
+ get('storage').textContent=stored?storageText:'Your browser has blocked saving. You can still play this round until you leave the page.';
+ get('keep').hidden=false
+}
+function readStreak(){
+ const s=read(streakKey);
+ if(!s||!Number.isInteger(s.day)||!Number.isInteger(s.n)||s.n<0||s.day>dayN)return null;
+ return s.day<dayN-1?{day:dayN-1,n:0}:s
+}
+function countRound(){
+ if(stored&&streak&&answers.length===3&&streak.day!==dayN){
+  streak={day:dayN,n:streak.n+1};
+  stored=write(streakKey,streak)
+ }
+ drawStreak()
+}
+get('track').addEventListener('change',e=>{
+ if(dayId()!==day){start();return}
+ streak=e.target.checked?{day:dayN-1,n:0}:null;
+ stored=write(streakKey,streak);
+ countRound()
+});
+function start(){
+ day=dayId();key=prefix+day;dayN=Date.parse(day)/daySize;
+ const t=get('date');t.textContent=labelClock.format(new Date(day));t.dateTime=day;
+ const saved=read(key);
+ answers=validAnswers(saved)?saved:[];
+ stored=write(prefix+'test',null);
+ if(stored){
+  try{
+   for(let i=localStorage.length-1;i>=0;i--){
+    const k=localStorage.key(i);
+    if(k&&k.startsWith(prefix)&&k!==key&&/^\d{4}-\d\d-\d\d$/.test(k.slice(prefix.length)))localStorage.removeItem(k)
+   }
+  }catch{stored=false}
+ }
+ streak=stored?readStreak():null;
+ round=select(day);
+ idx=answers.length===3?3:Math.max(0,answers.length-1);
+ countRound();draw(false)
+}
+const tick='<svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10 4 4 8-9"/></svg>';
+const cross='<svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m5 5 10 10m0-10L5 15"/></svg>';
+const arrow='<svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M2 10h16m-7-7 7 7-7 7"/></svg>';
+function mark(i){
+ const decided=answers.length>i;
+ return '<span class="stamp '+(decided?checks(i):i===idx?'now':'')+'">'+(decided?'<span class="sr">Question '+(i+1)+' '+outcome(i)+'</span>'+(correct(i)?tick:cross):i+1)+'</span>'
+}
+function cite(q){
+ return '<a class="source" href="'+q.path+'">'+q.issue+'</a>'+(q.note?' &nbsp; · &nbsp;<a class="source" href="'+q.note+'">Correction</a>':'')
+}
+function reveal(focus){
+ const box=get('answer');
+ const q=round[idx];
+ const answer=answers[idx];
+ const choices=document.querySelectorAll('.choice');
+ choices.forEach((b,i)=>{
+  b.disabled=true;
+  if(i===q.yes||i===answer){
+   b.classList.add(i===q.yes?'good':'bad');
+   b.insertAdjacentHTML('beforeend','<span class="sr">'+(i===answer?'Your answer. ':'')+(i===q.yes?'Correct.':'Incorrect.')+'</span>'+(i===q.yes?tick:cross))
+  }
+ });
+ get('marks').innerHTML=[0,1,2].map(mark).join('');
+ box.innerHTML='<h3>'+(correct(idx)?'That’s right.':'The answer is '+(q.yes+1)+'.')+'</h3><p>'+q.why+'</p><div>'+cite(q)+'</div><div class="actions-play"><button type="button" class="actionbtn" id="next">'+(idx===2?'See your score':'Next question')+arrow+'</button></div>';
+ get('hint').hidden=true;
+ box.hidden=false;
+ get('next').addEventListener('click',()=>{
+  if(dayId()!==day){start();return}
+  idx+=1; draw(true)
+ });
+ if(focus){
+  box.focus({preventScroll:true});
+  if(box.getBoundingClientRect().bottom>innerHeight-16)box.scrollIntoView({block:'end'})
+ }
+}
+function pick(i){
+ if(dayId()!==day){start();return}
+ if(idx>=3||answers.length!==idx)return;
+ const previous=read(key);
+ if(validAnswers(previous)&&previous.length>idx){start();return}
+ answers.push(i);
+ stored=write(key,answers);
+ countRound();
+ reveal(true)
+}
+function draw(focus){
+ const q=round[idx],done=idx===3;
+ document.documentElement.style.setProperty('--accent',done?'#ffdf17':colors[q.desk]);
+ const art=document.querySelector('.record');
+ art.classList.remove('spin');
+ if(focus){void art.offsetHeight;art.classList.add('spin')}
+ get('stage').innerHTML='<div class="sequence"><div class="round"><span class="desk">'+(done?'Complete':names[q.desk])+'</span>'+(done?'Today’s result':'Question '+(idx+1)+' of 3')+'</div><div id="marks">'+[0,1,2].map(mark).join('')+'</div></div><div id="body"></div>';
+ const body=get('body');
+ if(done){
+  body.innerHTML='<div class="result-top"><div class="score">'+score()+'<small> / 3 correct</small></div><h2 class="scoreline" tabindex="-1">'+['A good day to dig deeper.','One in the books.','Two for three. Nicely read.','Three for three. Sharp eye.'][score()]+'</h2><p>Another mix lands at midnight in New York.</p></div><div class="actions-play"><button class="actionbtn" id="copy" type="button">Copy result '+arrow+'</button><a href="/#brief" class="secondarybtn">Build a reading list</a></div><div id="ready" role="status"></div><textarea id="sharetext" readonly hidden rows="4" aria-label="Result to copy"></textarea><ol class="reading">'+round.map((item,i)=>'<li>'+mark(i)+'<div><h3>'+item.prompt+'</h3><p>'+item.options[item.yes]+'</p>'+cite(item)+'</div></li>').join('')+'</ol><button class="source" type="button" id="review">Review the explanations</button>';
+  get('review').addEventListener('click',()=>{idx=0;draw(true)});
+  get('copy').addEventListener('click',async()=>{
+   const text='On the record · '+get('date').textContent+'\n'+answers.map((a,i)=>correct(i)?'●':'○').join(' ')+'   '+score()+'/3\nhttps://sentfrommyagent.com/play/';
+   try{
+    await navigator.clipboard.writeText(text);
+    get('ready').textContent='Copied. Your answers are still a secret.'
+   }catch{
+    const field=get('sharetext');field.hidden=false;field.value=text;field.select();
+    get('ready').textContent='Select and copy your result below.'
+   }
+  })
+ }else{
+  body.className='question';
+  body.innerHTML='<p class="fact" id="clue">'+q.clue+'</p><h2 id="prompt" tabindex="-1" aria-describedby="clue">'+q.prompt+'</h2><div class="choices" role="group" aria-labelledby="prompt">'+q.options.map((t,i)=>'<button type="button" class="choice"><span class="key">'+(i+1)+'</span><span>'+t+'</span></button>').join('')+'</div><p class="hint" id="hint"><span class="keyboard">Use keys 1–3 or tap an answer. </span>No time limit.</p><div id="answer" role="region" aria-label="Explanation" tabindex="-1" hidden></div>';
+  body.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>pick(i)));
+  if(answers.length>idx)reveal(false)
+ }
+ if(focus){
+  body.querySelector('h2').focus({preventScroll:true});
+  if(get('stage').getBoundingClientRect().top<0)get('stage').scrollIntoView({block:'start'})
+ }
+}
+function sync(){
+ if(day!==dayId())start()
+}
+addEventListener('pageshow',sync);
+addEventListener('visibilitychange',sync);
+addEventListener('storage',e=>{
+ if(e.key===key||e.key===null)start();
+ else if(e.key===streakKey){streak=readStreak();drawStreak()}
+});
+addEventListener('keydown',e=>{
+ if(e.repeat||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.target.closest('input,textarea,select,[contenteditable],summary'))return;
+ if(/^[123]$/.test(e.key)&&idx<3&&idx===answers.length){e.preventDefault();pick(Number(e.key)-1)}
+ else if(e.key==='Enter'&&e.target.id==='answer'){e.preventDefault();get('next').click()}
+});
+start();
+setInterval(sync,30000);
+})();
+</script>
+</body></html>

@@ -1,0 +1,537 @@
+{
+ "issue": "https://sentfrommyagent.com/p/sports/20-notre-dame-pulls-away-from-iowa-34-21/",
+ "newsletter": "Sports",
+ "number": 20,
+ "date": "2027-01-02",
+ "title": "Notre Dame pulls away from Iowa, 34–21.",
+ "stamp": "Sent from my agent. Selected draft checks.",
+ "record": "https://sentfrommyagent.com/p/sports/20-notre-dame-pulls-away-from-iowa-34-21/record/",
+ "counts": {
+  "checked": 48,
+  "confirmed": 46,
+  "wrong": 1,
+  "unsupported": 1
+ },
+ "checked_at": "2027-01-02T12:45:31-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "title",
+   "claim": "Notre Dame pulls away from Iowa, 34–21.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"The University of Notre Dame football team (12-1) pulled away from Iowa (11-3)\" in the Cotton Bowl Classic; final margin 34-21 (\"extending the Irish lead to 34-21 with 2:01 remaining\"; \"forced a turnover on downs to…",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22The%20University%20of%20Notre%20Dame%20football%20team%20%2812-1%29"
+  },
+  {
+   "n": 2,
+   "where": "dek (sentence 1)",
+   "claim": "A 52-yard field goal and a fourth-down fake closed out the Cotton Bowl, and the Irish meet Utah in the Sugar Bowl.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"a 52-yard field goal by Spencer Porath to give the Irish a 10-point advantage, 31-21\"; \"converted a fourth-and-one with a fake field goal\". Sugar Bowl opponent per Utah Athletics: \"against No. 3 Notre Dame on…",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22a%2052-yard%20field%20goal%20by%20Spencer%20Porath%20to"
+  },
+  {
+   "n": 3,
+   "where": "dek (sentence 2)",
+   "claim": "Georgia also advanced; the Rose Bowl waits until Saturday.",
+   "verdict": "confirmed",
+   "url": "https://texaslonghorns.com/rss?path=football",
+   "source": "Texas Athletics",
+   "passage": "Texas feed item (Fri, 1 Jan 2027 13:09 CST): \"CFP Quarterfinal at the Rose Bowl Game postponed to Saturday\". Georgia feed: 31-15 win over No. 8 BYU advances the Bulldogs to a CFP semifinal",
+   "deep": "https://texaslonghorns.com/rss?path=football#:~:text=Texas%20feed%20item%20%28Fri%2C%201%20Jan%202027%2013%3A09"
+  },
+  {
+   "n": 4,
+   "where": "summary",
+   "claim": "Notre Dame beat Iowa 34–21 in the Cotton Bowl and Georgia beat BYU 31–15. The Rose Bowl quarterfinal moved to Saturday, when the NFL also plays two games.",
+   "verdict": "confirmed",
+   "url": "https://georgiadogs.com/rss?path=football",
+   "source": "Georgia Athletics",
+   "passage": "\"31-15 victory over No. 8 BYU\"; Texas: Rose Bowl postponed to Saturday; Field Level Media lists two Saturday Week 17 games",
+   "deep": "https://georgiadogs.com/rss?path=football#:~:text=%2231-15%20victory%20over%20No.%208%20BYU%22%3B%20Texas%3A%20Rose"
+  },
+  {
+   "n": 5,
+   "where": "The story",
+   "claim": "Notre Dame beat Iowa 34–21 in the College Football Playoff quarterfinal at the Cotton Bowl Classic on Friday, Jan. 1, at AT&T Stadium in Arlington, Texas, final.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "CFP Quarterfinal \"Cotton Bowl Classic at AT&T Stadium in Arlington, Texas\", January 1; final 34-21 after the turnover on downs",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=CFP%20Quarterfinal%20%22Cotton%20Bowl%20Classic%20at%20AT%26T%20Stadium"
+  },
+  {
+   "n": 6,
+   "where": "The story",
+   "claim": "The Irish are 12–1 and Iowa finished 11–3.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"Notre Dame football team (12-1) pulled away from Iowa (11-3)\"",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22Notre%20Dame%20football%20team%20%2812-1%29%20pulled%20away%20from"
+  },
+  {
+   "n": 7,
+   "where": "The story",
+   "claim": "It was Notre Dame's first game in 34 days, since Nov. 28 at Syracuse, the school's athletics department reported.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"after sitting through a 34-day layoff since their last game at Syracuse on November 28, 2026.\"",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22after%20sitting%20through%20a%2034-day%20layoff%20since%20their"
+  },
+  {
+   "n": 8,
+   "where": "The story",
+   "claim": "The Irish scored on their first two drives for a 14–0 lead, were up 21–6 later in the half and led 21–14 at halftime.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"scored on their first two drives to take a 14-0 lead, then answered Iowa's first field goal to build a 21-6 lead\"; \"Notre Dame entered halftime with a 21-14 lead.\"",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22scored%20on%20their%20first%20two%20drives%20to%20take"
+  },
+  {
+   "n": 9,
+   "where": "The story",
+   "claim": "Iowa tied it 21–21 minutes into the second half. Notre Dame answered with a 13-play, 56-yard drive that took 6:02 and led 28–21 after three quarters.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"After the Hawkeyes tied the game at 21-all minutes into the second half\"; \"a 13 play, 56 yard drive in 6:02 to take a 28-21 lead at the end of three quarters.\"",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22After%20the%20Hawkeyes%20tied%20the%20game%20at%2021-all"
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "Spencer Porath, who also missed a 40-yard try, made a 52-yard field goal early in the fourth quarter, his longest at Notre Dame, for 31–21.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"Porath's 40-yard attempt ended up wide left\"; \"The fourth quarter started off with a 52-yard field goal by Spencer Porath ... 31-21\"; \"his longest in an Irish uniform\"",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22Porath%27s%2040-yard%20attempt%20ended%20up%20wide%20left%22%3B%20%22The"
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "Kynstonn Viliamu-Asa then intercepted a pass tipped by Jason Onye just as Iowa threatened to score.",
+   "verdict": "wrong",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "First mention: \"Kyngstonn Viliamu-Asa came away with the interception\"; \"Just as Iowa threatened to score, Jason Onye tipped a pass up in the air\". The school's story also misprints the name once as 'Kynstonn'. Notre…",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=First%20mention%3A%20%22Kyngstonn%20Viliamu-Asa%20came%20away%20with%20the"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "On the next drive, after three runs burned Iowa's timeouts, Notre Dame converted a fourth-and-one with a fake field goal and a direct snap to Ian Premer.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"After three runs to burn Iowa timeouts, Notre Dame converted a fourth-and-one with a fake field goal featuring a direct snap to Ian Premer out of a unique formation, gaining nine yards\"",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22After%20three%20runs%20to%20burn%20Iowa%20timeouts%2C%20Notre"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "Porath finished that drive with a 35-yard field goal for 34–21 with 2:01 left, and the defense forced a turnover on downs.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"ending with a 35-yard field goal by Spencer Porath, extending the Irish lead to 34-21 with 2:01 remaining\"; \"forced a turnover on downs to seal the victory.\"",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22ending%20with%20a%2035-yard%20field%20goal%20by%20Spencer"
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "Quarterback CJ Carr threw for 311 yards and three touchdowns and was named offensive MVP.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "CJ Carr earned offensive MVP honors, 311 yards and three touchdowns",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=CJ%20Carr%20earned%20offensive%20MVP%20honors%2C%20311%20yards"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "Defensive lineman Boubacar Traore, the defensive MVP, had six tackles, two sacks and a forced fumble.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "Defensive MVP with \"six tackles, two sacks, 1 forced fumble, two tackles for loss and a pass breakup.\"",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=Defensive%20MVP%20with%20%22six%20tackles%2C%20two%20sacks%2C%201"
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "Iowa tried tricks of its own: one fake punt gained 32 yards to the Notre Dame 16, and the Irish stopped a second.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"a fake punt that earned them 32 yards down to the Irish 16-yard line\"; second fake on fourth-and-three from the ND 39 was stopped",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22a%20fake%20punt%20that%20earned%20them%2032%20yards"
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "FOURTH-AND-ONE / DIRECT SNAP; Notre Dame's account describes a direct snap to Ian Premer out of a unique formation.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"fourth-and-one with a fake field goal featuring a direct snap to Ian Premer out of a unique formation\". Drawing disclosed as AI-generated, imagined, not the actual play or players",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22fourth-and-one%20with%20a%20fake%20field%20goal%20featuring%20a"
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "First two drives ND 14–0; First half ND 21–6; Halftime ND 21–14; Third quarter tied 21–21; End of third ND 28–21; Final ND 34–21",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "Each score and its sequence appears in the school's account; the note says these are selected points",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=Each%20score%20and%20its%20sequence%20appears%20in%20the"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "Top-seeded Georgia beat No. 8 BYU 31–15 in the Chick-fil-A Peach Bowl quarterfinal at Mercedes-Benz Stadium on Friday, final",
+   "verdict": "confirmed",
+   "url": "https://georgiadogs.com/rss?path=football",
+   "source": "Georgia Athletics",
+   "passage": "Items dated Fri, 1 Jan 2027: \"31-15 victory over No. 8 BYU\"; \"top-ranked and top-seeded Bulldogs\"; \"Chick-fil-A Peach Bowl\" quarterfinal at Mercedes-Benz Stadium",
+   "deep": "https://georgiadogs.com/rss?path=football#:~:text=Items%20dated%20Fri%2C%201%20Jan%202027%3A%20%2231-15%20victory"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "Tight end Ethan Barbour scored Georgia's first and last touchdowns.",
+   "verdict": "confirmed",
+   "url": "https://georgiadogs.com/rss?path=football",
+   "source": "Georgia Athletics",
+   "passage": "\"Tight end Ethan Barbour scored Georgia's first and last touchdowns\"",
+   "deep": "https://georgiadogs.com/rss?path=football#:~:text=%22Tight%20end%20Ethan%20Barbour%20scored%20Georgia%27s%20first%20and"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "The Bulldogs, now 13–1, play a semifinal at the Capital One Orange Bowl on Jan. 14 against the Rose Bowl winner.",
+   "verdict": "confirmed",
+   "url": "https://georgiadogs.com/rss?path=football",
+   "source": "Georgia Athletics",
+   "passage": "\"Bulldogs (13-1)\"; \"a CFP semifinal at the Capital One Orange Bowl on Jan. 14 at 7:30 p.m. against #4 Wake Forest or #5 Texas from the Rose Bowl.\"",
+   "deep": "https://georgiadogs.com/rss?path=football#:~:text=%22Bulldogs%20%2813-1%29%22%3B%20%22a%20CFP%20semifinal%20at%20the%20Capital"
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "Texas athletics said its Rose Bowl quarterfinal against No. 4 Wake Forest was postponed to Saturday, Jan. 2, at 1 p.m. PT, 4 p.m. ET.",
+   "verdict": "confirmed",
+   "url": "https://texaslonghorns.com/rss?path=football",
+   "source": "Texas Athletics",
+   "passage": "\"Texas and Wake Forest will now play at 1 p.m. PT/3 p.m. CT on Saturday, January 2\"; opponent No. 4 Wake Forest. 1 p.m. PT = 4 p.m. ET, same calendar date",
+   "deep": "https://texaslonghorns.com/rss?path=football#:~:text=%22Texas%20and%20Wake%20Forest%20will%20now%20play%20at"
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "No. 2 Utah, which beat No. 7 Miami in the Fiesta Bowl quarterfinal",
+   "verdict": "confirmed",
+   "url": "https://utahutes.com/rss?path=football",
+   "source": "Utah Athletics",
+   "passage": "\"Postgame Notes: No. 2 Utah vs. No. 7 Miami\"; \"Utah Football Wins CFP Quarterfinal at Vrbo Fiesta Bowl\" (35-18)",
+   "deep": "https://utahutes.com/rss?path=football#:~:text=%22Postgame%20Notes%3A%20No.%202%20Utah%20vs.%20No.%207"
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "meets No. 3 Notre Dame in the Allstate Sugar Bowl semifinal on Friday, Jan. 15, in New Orleans, according to Utah athletics.",
+   "verdict": "confirmed",
+   "url": "https://utahutes.com/rss?path=football",
+   "source": "Utah Athletics",
+   "passage": "\"College Football Playoff Semifinal at the Allstate Sugar Bowl against No. 3 Notre Dame on Friday, Jan. 15, in New Orleans.\"",
+   "deep": "https://utahutes.com/rss?path=football#:~:text=%22College%20Football%20Playoff%20Semifinal%20at%20the%20Allstate%20Sugar"
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "Iowa's 32-yard fake punt put the ball at the Notre Dame 16. Notre Dame's fake came with the Irish already ahead 31–21, and it kept alive the drive that ended in the 35-yard field goal.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "Fake punt 32 yards to the Irish 16; after the 52-yarder made it 31-21, the fake field goal 'kept the drive alive'; the possession ended with the 35-yard field goal",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=Fake%20punt%2032%20yards%20to%20the%20Irish%2016%3B"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "Without the 52-yard and 35-yard kicks, the 28–21 lead after three quarters would have been a one-score finish.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "Reconciliation: the two field goals are the only fourth-quarter Irish points in the account (28-21 after three; 31-21 after the 52-yarder; 34-21 after the 35-yarder; Iowa scored no more). 34 - 3 - 3 = 28 against 21,…",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=Reconciliation%3A%20the%20two%20field%20goals%20are%20the%20only"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "Notre Dame scored touchdowns on its first two drives after 34 days off, then needed its kicking unit to close.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "\"scored on their first two drives to take a 14-0 lead\" (two touchdowns); 34-day layoff; the fourth-quarter points came from two Porath field goals",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=%22scored%20on%20their%20first%20two%20drives%20to%20take"
+  },
+  {
+   "n": 28,
+   "where": "The story",
+   "claim": "The NFL flexed Denver's visit to New England on Sunday, Jan. 3, in Foxborough, Mass., into NBC's Sunday night slot, Field Level Media reported on Dec. 22.",
+   "verdict": "confirmed",
+   "url": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/",
+   "source": "Field Level Media",
+   "passage": "Dec 22, 2026 11:36 am: \"The NFL will have a rematch of last season's AFC Championship Game in its coveted Sunday night slot in Week 17. The Denver Broncos will visit the New England Patriots on Jan. 3 in Foxborough,…",
+   "deep": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/#:~:text=Dec%2022%2C%202026%2011%3A36%20am%3A%20%22The%20NFL%20will"
+  },
+  {
+   "n": 29,
+   "where": "The story",
+   "claim": "It replaces Philadelphia against San Francisco, which now kicks off at 4:25 p.m. ET on Fox.",
+   "verdict": "confirmed",
+   "url": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/",
+   "source": "Field Level Media",
+   "passage": "Replaces the Philadelphia-San Francisco contest, \"which shifts to 4:25 p.m. ET on Fox.\"",
+   "deep": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/#:~:text=Replaces%20the%20Philadelphia-San%20Francisco%20contest%2C%20%22which%20shifts%20to"
+  },
+  {
+   "n": 30,
+   "where": "The story",
+   "claim": "The wire service called the new prime-time game a rematch of last season's AFC Championship Game.",
+   "verdict": "confirmed",
+   "url": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/",
+   "source": "Field Level Media",
+   "passage": "\"a rematch of last season's AFC Championship Game\" (the wire's characterization, attributed as such)",
+   "deep": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/#:~:text=%22a%20rematch%20of%20last%20season%27s%20AFC%20Championship%20Game%22"
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "Week 17 opens on Saturday with two games",
+   "verdict": "unsupported",
+   "url": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/",
+   "source": "Field Level Media",
+   "passage": "",
+   "deep": ""
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "Washington at Jacksonville on NBC, followed by Kansas City at the Los Angeles Chargers on Peacock.",
+   "verdict": "confirmed",
+   "url": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/",
+   "source": "Field Level Media",
+   "passage": "\"Washington Commanders visiting the Jacksonville Jaguars at 4:30 p.m. on NBC\"; \"Kansas City Chiefs taking on the host Los Angeles Chargers at 8 p.m. on Peacock\"",
+   "deep": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/#:~:text=%22Washington%20Commanders%20visiting%20the%20Jacksonville%20Jaguars%20at%204%3A30"
+  },
+  {
+   "n": 33,
+   "where": "The story",
+   "claim": "The Mavericks beat the Rockets 114–104 on Friday, Jan. 1, at Toyota Center in Houston, final, according to the NBA's official scorer's report.",
+   "verdict": "confirmed",
+   "url": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf",
+   "source": "NBA (Dallas at Houston)",
+   "passage": "\"OFFICIAL SCORER'S REPORT FINAL BOX\"; \"Friday, January 1, 2027 Toyota Center, Houston,TX\"; Mavericks 114, Rockets 104 (FINAL)",
+   "deep": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf#:~:text=%22OFFICIAL%20SCORER%27S%20REPORT%20FINAL%20BOX%22%3B%20%22Friday%2C%20January%201%2C"
+  },
+  {
+   "n": 34,
+   "where": "The story",
+   "claim": "Santi Aldama scored 23 off the bench and Marcus Sasser added 20.",
+   "verdict": "confirmed",
+   "url": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf",
+   "source": "NBA (Dallas at Houston)",
+   "passage": "Aldama (no starting position listed) 23 PTS; Sasser 20 PTS",
+   "deep": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf#:~:text=Aldama%20%28no%20starting%20position%20listed%29%2023%20PTS%3B%20Sasser"
+  },
+  {
+   "n": 35,
+   "where": "The story",
+   "claim": "The league's report listed Flagg and Irving among the Dallas players inactive with injuries.",
+   "verdict": "confirmed",
+   "url": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf",
+   "source": "NBA (Dallas at Houston)",
+   "passage": "\"Inactive: Mavericks - Flagg (Injury/Illness - Right Arm Contusion) ... Irving (Injury/Illness - Left Knee Injury Management)\"",
+   "deep": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf#:~:text=%22Inactive%3A%20Mavericks%20-%20Flagg%20%28Injury%2FIllness%20-%20Right%20Arm"
+  },
+  {
+   "n": 36,
+   "where": "The story",
+   "claim": "The result leaves Dallas 21–11 and Houston 22–12.",
+   "verdict": "confirmed",
+   "url": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf",
+   "source": "NBA (Dallas at Houston)",
+   "passage": "\"VISITOR: Dallas Mavericks (21-11)\"; \"HOME: HOUSTON ROCKETS (22-12)\"",
+   "deep": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf#:~:text=%22VISITOR%3A%20Dallas%20Mavericks%20%2821-11%29%22%3B%20%22HOME%3A%20HOUSTON%20ROCKETS%20%2822-12%29%22"
+  },
+  {
+   "n": 37,
+   "where": "The story",
+   "claim": "Philadelphia won 113–101 at Milwaukee, where Jaylen Brown scored 30, Tyrese Maxey 28 and Joel Embiid 26, and LeBron James had 17 points, 11 rebounds and 11 assists.",
+   "verdict": "confirmed",
+   "url": "https://statsdmz.nba.com/pdfs/20270101/20270101_PHIMIL.pdf",
+   "source": "NBA (Philadelphia at Milwaukee)",
+   "passage": "Fiserv Forum, Jan. 1, 2027, final: 76ers 113, Bucks 101; Brown 30, Maxey 28, Embiid 26; LeBron James (76ers) 17 PTS, 11 TOT REB, 11 A",
+   "deep": "https://statsdmz.nba.com/pdfs/20270101/20270101_PHIMIL.pdf#:~:text=Fiserv%20Forum%2C%20Jan.%201%2C%202027%2C%20final%3A%2076ers%20113%2C"
+  },
+  {
+   "n": 38,
+   "where": "The story",
+   "claim": "Tyler Herro's 35 points weren't enough for the Bucks, now 5–31.",
+   "verdict": "confirmed",
+   "url": "https://statsdmz.nba.com/pdfs/20270101/20270101_PHIMIL.pdf",
+   "source": "NBA (Philadelphia at Milwaukee)",
+   "passage": "Tyler Herro (Bucks) 35 PTS; \"HOME: MILWAUKEE BUCKS (5-31)\"",
+   "deep": "https://statsdmz.nba.com/pdfs/20270101/20270101_PHIMIL.pdf#:~:text=Tyler%20Herro%20%28Bucks%29%2035%20PTS%3B%20%22HOME%3A%20MILWAUKEE%20BUCKS"
+  },
+  {
+   "n": 39,
+   "where": "The story",
+   "claim": "Detroit beat Orlando 119–104 behind Daniss Jenkins's 25 points",
+   "verdict": "confirmed",
+   "url": "https://statsdmz.nba.com/pdfs/20270101/20270101_ORLDET.pdf",
+   "source": "NBA (Orlando at Detroit)",
+   "passage": "Final: Pistons 119, Magic 104; Daniss Jenkins (Pistons) 25 PTS",
+   "deep": "https://statsdmz.nba.com/pdfs/20270101/20270101_ORLDET.pdf#:~:text=Final%3A%20Pistons%20119%2C%20Magic%20104%3B%20Daniss%20Jenkins%20%28Pistons%29"
+  },
+  {
+   "n": 40,
+   "where": "The story",
+   "claim": "and Toronto beat the Clippers 130–95.",
+   "verdict": "confirmed",
+   "url": "https://statsdmz.nba.com/pdfs/20270101/20270101_LACTOR.pdf",
+   "source": "NBA (LA at Toronto)",
+   "passage": "Final: Raptors 130, Clippers 95, Scotiabank Arena, Jan. 1, 2027",
+   "deep": "https://statsdmz.nba.com/pdfs/20270101/20270101_LACTOR.pdf#:~:text=Final%3A%20Raptors%20130%2C%20Clippers%2095%2C%20Scotiabank%20Arena%2C%20Jan."
+  },
+  {
+   "n": 41,
+   "where": "The games that settle the next question, item 1",
+   "claim": "Sat 1/2 · 4 p.m. · Rose Bowl: Texas vs. Wake Forest · Postponed from Friday; 1 p.m. PT at the stadium. The winner plays Georgia in the Orange Bowl.",
+   "verdict": "confirmed",
+   "url": "https://texaslonghorns.com/rss?path=football",
+   "source": "Texas Athletics",
+   "passage": "1 p.m. PT/3 p.m. CT Saturday, January 2 (4 p.m. ET); Georgia: Orange Bowl semifinal vs Wake Forest or Texas from the Rose Bowl",
+   "deep": "https://texaslonghorns.com/rss?path=football#:~:text=1%20p.m.%20PT%2F3%20p.m.%20CT%20Saturday%2C%20January%202"
+  },
+  {
+   "n": 42,
+   "where": "The games that settle the next question, item 2",
+   "claim": "Sat 1/2 · NFL doubleheader · Washington at Jacksonville on NBC, then Kansas City at the Los Angeles Chargers on Peacock.",
+   "verdict": "confirmed",
+   "url": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/",
+   "source": "Field Level Media",
+   "passage": "Saturday: Washington at Jacksonville 4:30 p.m. NBC; Kansas City at the Chargers 8 p.m. Peacock. Sunday in the same Week 17 is Jan. 3, so Saturday is Jan. 2",
+   "deep": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/#:~:text=Saturday%3A%20Washington%20at%20Jacksonville%204%3A30%20p.m.%20NBC%3B%20Kansas"
+  },
+  {
+   "n": 43,
+   "where": "The games that settle the next question, item 3",
+   "claim": "Sun 1/3 · 4:25 p.m. · Philadelphia vs. San Francisco · Moved out of prime time, on Fox.",
+   "verdict": "confirmed",
+   "url": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/",
+   "source": "Field Level Media",
+   "passage": "\"shifts to 4:25 p.m. ET on Fox\"",
+   "deep": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/#:~:text=%22shifts%20to%204%3A25%20p.m.%20ET%20on%20Fox%22"
+  },
+  {
+   "n": 44,
+   "where": "The games that settle the next question, item 4",
+   "claim": "Sun 1/3 · Night · Denver at New England · Flexed into Sunday night on NBC, in Foxborough, Mass.",
+   "verdict": "confirmed",
+   "url": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/",
+   "source": "Field Level Media",
+   "passage": "Broncos at Patriots, Jan. 3, Foxborough, Mass., Sunday night slot on NBC",
+   "deep": "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/#:~:text=Broncos%20at%20Patriots%2C%20Jan.%203%2C%20Foxborough%2C%20Mass.%2C%20Sunday"
+  },
+  {
+   "n": 45,
+   "where": "The games that settle the next question, item 5",
+   "claim": "Thu 1/14 · Orange Bowl semifinal · Georgia against the Rose Bowl winner.",
+   "verdict": "confirmed",
+   "url": "https://georgiadogs.com/rss?path=football",
+   "source": "Georgia Athletics",
+   "passage": "\"CFP semifinal at the Capital One Orange Bowl on Jan. 14 at 7:30 p.m.\" (Jan. 14, 2027 is a Thursday)",
+   "deep": "https://georgiadogs.com/rss?path=football#:~:text=%22CFP%20semifinal%20at%20the%20Capital%20One%20Orange%20Bowl"
+  },
+  {
+   "n": 46,
+   "where": "The games that settle the next question, item 6",
+   "claim": "Fri 1/15 · Sugar Bowl semifinal · Notre Dame vs. Utah in New Orleans.",
+   "verdict": "confirmed",
+   "url": "https://utahutes.com/rss?path=football",
+   "source": "Utah Athletics",
+   "passage": "\"against No. 3 Notre Dame on Friday, Jan. 15, in New Orleans.\"",
+   "deep": "https://utahutes.com/rss?path=football#:~:text=%22against%20No.%203%20Notre%20Dame%20on%20Friday%2C%20Jan."
+  },
+  {
+   "n": 47,
+   "where": "Further reading, item 1",
+   "claim": "The school's full game account, including the fake field goal and both MVP lines.",
+   "verdict": "confirmed",
+   "url": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "source": "Notre Dame Athletics",
+   "passage": "The account includes the fake field goal and the Carr and Traore MVP lines",
+   "deep": "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl#:~:text=The%20account%20includes%20the%20fake%20field%20goal%20and"
+  },
+  {
+   "n": 48,
+   "where": "Further reading, item 2",
+   "claim": "The league's final box, with the inactive list for both teams.",
+   "verdict": "confirmed",
+   "url": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf",
+   "source": "NBA (Dallas at Houston)",
+   "passage": "\"FINAL BOX\"; Inactive lists for Mavericks and Rockets",
+   "deep": "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf#:~:text=%22FINAL%20BOX%22%3B%20Inactive%20lists%20for%20Mavericks%20and%20Rockets"
+  }
+ ],
+ "notes": [
+  "Required fixes before release: item 11 (spell 'Kyngstonn Viliamu-Asa') and item 31 (rewrite 'Week 17 opens on Saturday' as, for example, 'Saturday has two Week 17 games'). Each needs a fresh independent check of the changed sentence.",
+  "Suggestion (non-blocking): the Jan. 1 published Sports issue led with LSU vs Iowa State in the Liberty Bowl on Jan. 2. Today's Ahead list doesn't mention that game."
+ ],
+ "release": {
+  "reviewed_by": "AI writer final review after independent AI check",
+  "approved_at": "2027-01-02T18:00:03+00:00",
+  "title": "Notre Dame pulls away from Iowa, 34–21.",
+  "primary_sources": [
+   "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl",
+   "https://georgiadogs.com/rss?path=football",
+   "https://texaslonghorns.com/rss?path=football",
+   "https://utahutes.com/rss?path=football",
+   "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf",
+   "https://statsdmz.nba.com/pdfs/20270101/20270101_PHIMIL.pdf",
+   "https://statsdmz.nba.com/pdfs/20270101/20270101_ORLDET.pdf",
+   "https://statsdmz.nba.com/pdfs/20270101/20270101_LACTOR.pdf"
+  ],
+  "source_available_at": {
+   "https://fightingirish.com/news/2027/01/01/irish-pull-away-from-iowa-34-21-to-win-cotton-bowl": "2027-01-02T12:29:47-05:00",
+   "https://georgiadogs.com/rss?path=football": "2027-01-01T19:33:00-05:00",
+   "https://texaslonghorns.com/rss?path=football": "2027-01-01T13:09:00-06:00",
+   "https://utahutes.com/rss?path=football": "2026-12-31T14:48:00-07:00",
+   "https://fieldlevelmedia.com/news/broncos-patriots-game-flexed-to-sunday-night-in-week-17/": "2027-01-02T12:29:47-05:00",
+   "https://statsdmz.nba.com/pdfs/20270101/20270101_DALHOU.pdf": "2027-01-02T12:29:47-05:00",
+   "https://statsdmz.nba.com/pdfs/20270101/20270101_PHIMIL.pdf": "2027-01-02T12:29:47-05:00",
+   "https://statsdmz.nba.com/pdfs/20270101/20270101_ORLDET.pdf": "2027-01-02T12:29:47-05:00",
+   "https://statsdmz.nba.com/pdfs/20270101/20270101_LACTOR.pdf": "2027-01-02T12:29:47-05:00"
+  },
+  "resolutions": {
+   "11": {
+    "action": "removed"
+   },
+   "31": {
+    "action": "removed"
+   }
+  }
+ }
+}

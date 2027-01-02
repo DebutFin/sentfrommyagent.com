@@ -1,0 +1,933 @@
+{
+ "issue": "https://sentfrommyagent.com/p/morning-note-ai/16-hermes-lets-you-type-a-routine/",
+ "newsletter": "Morning Note · AI",
+ "number": 16,
+ "date": "2027-01-01",
+ "title": "Hermes lets you type a routine.",
+ "stamp": "Sent from my agent. Selected draft checks.",
+ "record": "https://sentfrommyagent.com/p/morning-note-ai/16-hermes-lets-you-type-a-routine/record/",
+ "counts": {
+  "checked": 89,
+  "confirmed": 89,
+  "wrong": 0,
+  "unsupported": 0
+ },
+ "checked_at": "2027-01-01T08:25:43+00:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "title",
+   "claim": "Hermes lets you type a routine.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). The Hermes Agent canary explicitly lists this Desktop feature. The dek narrows it to the test build",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 2,
+   "where": "title",
+   "claim": "Hermes identifies the product offering the feature.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Hermes Agent v1.1.2+canary.20270101T064715Z, draft false, prerelease true, with Hermes Desktop downloads",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Hermes%20Agent%20v1.1.2%2Bcanary.20270101T064715Z%2C%20draft%20false%2C%20prerelease%20true%2C%20with"
+  },
+  {
+   "n": 3,
+   "where": "title",
+   "claim": "The new routine can be requested by typing.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 4,
+   "where": "dek",
+   "claim": "The announcement is for a new test version.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Hermes Agent v1.1.2+canary.20270101T064715Z, draft false, prerelease true, with Hermes Desktop downloads. published_at 2027-01-01T07:21:45Z converts to Jan. 1, 02:21:45 EST (UTC−05:00)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Hermes%20Agent%20v1.1.2%2Bcanary.20270101T064715Z%2C%20draft%20false%2C%20prerelease%20true%2C%20with"
+  },
+  {
+   "n": 5,
+   "where": "dek",
+   "claim": "Text the app supplies and text from the person carry different weight for scheduling.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “the words the Routines page adds never count as consent for a schedule” (eb3e8d77)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cthe%20words%20the%20Routines%20page%20adds%20never"
+  },
+  {
+   "n": 6,
+   "where": "dek",
+   "claim": "Of those two sources of language, the user’s request alone can supply scheduling intent.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). Desktop: “the words the Routines page adds never count as consent for a schedule” (eb3e8d77). The linked consent test compares the typed…",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 7,
+   "where": "summary",
+   "claim": "Hermes Desktop has a test build.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Hermes Agent v1.1.2+canary.20270101T064715Z, draft false, prerelease true, with Hermes Desktop downloads",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Hermes%20Agent%20v1.1.2%2Bcanary.20270101T064715Z%2C%20draft%20false%2C%20prerelease%20true%2C%20with"
+  },
+  {
+   "n": 8,
+   "where": "summary",
+   "claim": "The person can describe the routine in writing.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 9,
+   "where": "summary",
+   "claim": "Routines-page additions cannot supply consent for a schedule.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “the words the Routines page adds never count as consent for a schedule” (eb3e8d77)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cthe%20words%20the%20Routines%20page%20adds%20never"
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "A single word changes the example from one Friday to a repeating Friday.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). Compare “on Friday” with “every Friday” in the fictional pair. The single recurrence word replaces “on”. The linked consent fixture…",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "Nous Research posted Hermes Agent.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "The public NousResearch/hermes-agent release names Hermes Agent v1.1.2+canary.20270101T064715Z",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=The%20public%20NousResearch%2Fhermes-agent%20release%20names%20Hermes%20Agent%20v1.1.2%2Bcanary.20270101T064715Z"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "The release is experimental.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Hermes Agent v1.1.2+canary.20270101T064715Z, draft false, prerelease true, with Hermes Desktop downloads",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Hermes%20Agent%20v1.1.2%2Bcanary.20270101T064715Z%2C%20draft%20false%2C%20prerelease%20true%2C%20with"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "The release date was Jan. 1 in New York.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "published_at 2027-01-01T07:21:45Z converts to Jan. 1, 02:21:45 EST (UTC−05:00)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=published_at%202027-01-01T07%3A21%3A45Z%20converts%20to%20Jan.%201%2C%2002%3A21%3A45%20EST"
+  },
+  {
+   "n": 14,
+   "where": "The story",
+   "claim": "The publication time was 2:21 a.m. ET.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "published_at 2027-01-01T07:21:45Z converts to Jan. 1, 02:21:45 EST (UTC−05:00). The draft reports the minute of publication, distinct from tag creation",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=published_at%202027-01-01T07%3A21%3A45Z%20converts%20to%20Jan.%201%2C%2002%3A21%3A45%20EST"
+  },
+  {
+   "n": 15,
+   "where": "The story",
+   "claim": "Desktop accepts a description of the job.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 16,
+   "where": "The story",
+   "claim": "The typed description can include when it should run.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 17,
+   "where": "The story",
+   "claim": "The Routines page adds words of its own.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “the words the Routines page adds never count as consent for a schedule” (eb3e8d77). Its linked change identifies these as prefatory text",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cthe%20words%20the%20Routines%20page%20adds%20never"
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "Those added words do not count as scheduling permission.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “the words the Routines page adds never count as consent for a schedule” (eb3e8d77)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cthe%20words%20the%20Routines%20page%20adds%20never"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "The illustration concerns a word that changes how often the order repeats.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). The fictional contrast comes from the preceding Friday/every Friday pair. The foreground slip shows the limited version",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "The first label reads FRIDAY and refers to the fictional day of the count.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). Direct XML and render check: FRIDAY is on the front slip, matching the example. This is a prop, not a delivery record",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "The second label reads THIS WEEK and bounds the fictional request.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “the words the Routines page adds never count as consent for a schedule” (eb3e8d77). Direct XML and render check: THIS WEEK matches the one-visit example. The artwork depicts no product setting",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cthe%20words%20the%20Routines%20page%20adds%20never"
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "One labelled Friday slip stands before a stack of slips beside bread in an imagined bakery.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). Checked the SVG and actual rendered scene against the text. The stack represents repeated occurrences, with THIS WEEK on the front",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "The fictional owner wants one count this week and the other slips illustrate recurrence.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). The first two analysis paragraphs specify a single visit. The stack is disclosed as an analogy, with no claim of an actual order or Hermes…",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "The software supplies text on the screen.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “the words the Routines page adds never count as consent for a schedule” (eb3e8d77). Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cthe%20words%20the%20Routines%20page%20adds%20never"
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "A simple daily time can appear in words on a card.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20schedule%20card%20says%20a%20plain%20daily"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "The card can also describe a simple weekday time in words.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20schedule%20card%20says%20a%20plain%20daily"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "The project says a typed routine is saved from its card.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a routine asked for in words is saved from its card” (a8b07b45)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20routine%20asked%20for%20in%20words%20is"
+  },
+  {
+   "n": 28,
+   "where": "The story",
+   "claim": "The app can link to the saved routine.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “link a routine kept from the card, and say the request plainly” (2ef23e02)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Clink%20a%20routine%20kept%20from%20the%20card%2C"
+  },
+  {
+   "n": 29,
+   "where": "The story",
+   "claim": "The saved link uses that save’s returned identifier.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “link a saved routine only by the id its own save returned” (7e37d171)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Clink%20a%20saved%20routine%20only%20by%20the"
+  },
+  {
+   "n": 30,
+   "where": "The story",
+   "claim": "There are two distinct things to inspect in this description, the schedule card and the saved link.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f). Desktop: “link a saved routine only by the id its own save returned” (7e37d171). One schedule display plus one saved link gives the two…",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20schedule%20card%20says%20a%20plain%20daily"
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "The card gives schedule wording to read.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20schedule%20card%20says%20a%20plain%20daily"
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "A link identifies the resulting saved routine.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “link a saved routine only by the id its own save returned” (7e37d171)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Clink%20a%20saved%20routine%20only%20by%20the"
+  },
+  {
+   "n": 33,
+   "where": "The story",
+   "claim": "The release does not report how often ambiguous instructions are understood correctly.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "“say what happens when a typed routine leaves something out” is a documentation entry. The schedule entries and install/chat test table contain no ambiguity accuracy measure",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=%E2%80%9Csay%20what%20happens%20when%20a%20typed%20routine%20leaves"
+  },
+  {
+   "n": 34,
+   "where": "The story",
+   "claim": "The example relies on being able to specify the timing of a task.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). The school, bus, noon count and next Friday are invented conditions",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 35,
+   "where": "The story",
+   "claim": "A request can carry a recurring schedule.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f). The linked documentation includes an every-weekday instruction. The second report is a conditional consequence in the example",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20schedule%20card%20says%20a%20plain%20daily"
+  },
+  {
+   "n": 36,
+   "where": "The story",
+   "claim": "A schedule can specify repetition by day.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f). A seven-day step reaches the following Friday. A school holiday is an exception supplied by the example, with no calendar integration…",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20schedule%20card%20says%20a%20plain%20daily"
+  },
+  {
+   "n": 37,
+   "where": "The story",
+   "claim": "A routine can be saved in the Desktop app apart from the paper order.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a routine asked for in words is saved from its card” (a8b07b45). The Thursday call and physical slip are hypothetical. No claim about automatic cancellation is made",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20routine%20asked%20for%20in%20words%20is"
+  },
+  {
+   "n": 38,
+   "where": "The story",
+   "claim": "The saved routine can be located through its link.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “link a saved routine only by the id its own save returned” (7e37d171). Who has authority to stop work is posed as a human decision",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Clink%20a%20saved%20routine%20only%20by%20the"
+  },
+  {
+   "n": 39,
+   "where": "The story",
+   "claim": "The card can show the schedule in words.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f). That display establishes no school agreement. The proposed assignment of responsibility is analysis",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20schedule%20card%20says%20a%20plain%20daily"
+  },
+  {
+   "n": 40,
+   "where": "The morning in four, item 1",
+   "claim": "Ending dictation via the escape key preserves the words.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “Stop and Esc end a dictation, and dictated words are not lost” (534c8bcc)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9CStop%20and%20Esc%20end%20a%20dictation%2C%20and"
+  },
+  {
+   "n": 41,
+   "where": "The morning in four, item 1",
+   "claim": "Nous Research describes this as a Desktop change in the test release.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Hermes Agent v1.1.2+canary.20270101T064715Z, draft false, prerelease true, with Hermes Desktop downloads. Desktop: “Stop and Esc end a dictation, and dictated words are not lost” (534c8bcc)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Hermes%20Agent%20v1.1.2%2Bcanary.20270101T064715Z%2C%20draft%20false%2C%20prerelease%20true%2C%20with"
+  },
+  {
+   "n": 42,
+   "where": "The morning in four, item 1",
+   "claim": "Esc ends dictation without losing the dictated text.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “Stop and Esc end a dictation, and dictated words are not lost” (534c8bcc)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9CStop%20and%20Esc%20end%20a%20dictation%2C%20and"
+  },
+  {
+   "n": 43,
+   "where": "The morning in four, item 1",
+   "claim": "Stop also ends dictation without losing the dictated text.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “Stop and Esc end a dictation, and dictated words are not lost” (534c8bcc)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9CStop%20and%20Esc%20end%20a%20dictation%2C%20and"
+  },
+  {
+   "n": 44,
+   "where": "The morning in four, item 2",
+   "claim": "The previous chat’s pending approval is left unanswered in the stated scenario.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “a second Enter after asking Hermes never answers the old chat's approval” (b83e834b)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ca%20second%20Enter%20after%20asking%20Hermes%20never"
+  },
+  {
+   "n": 45,
+   "where": "The morning in four, item 2",
+   "claim": "The same Hermes Desktop build states that the second Enter after asking does not answer the old approval.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “a second Enter after asking Hermes never answers the old chat's approval” (b83e834b). Hermes Agent v1.1.2+canary.20270101T064715Z, draft false, prerelease true, with Hermes Desktop downloads",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ca%20second%20Enter%20after%20asking%20Hermes%20never"
+  },
+  {
+   "n": 46,
+   "where": "The morning in four, item 3",
+   "claim": "The Desktop app has a place to review held messages.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “add native /mail page for zero-portal mailbox setup, approvals, held mail, and calendar” (6cd41392)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cadd%20native%20%2Fmail%20page%20for%20zero-portal%20mailbox"
+  },
+  {
+   "n": 47,
+   "where": "The morning in four, item 3",
+   "claim": "The experimental Desktop release adds a native mail page.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Hermes Agent v1.1.2+canary.20270101T064715Z, draft false, prerelease true, with Hermes Desktop downloads. Desktop: “add native /mail page for zero-portal mailbox setup, approvals, held mail, and calendar” (6cd41392)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Hermes%20Agent%20v1.1.2%2Bcanary.20270101T064715Z%2C%20draft%20false%2C%20prerelease%20true%2C%20with"
+  },
+  {
+   "n": 48,
+   "where": "The morning in four, item 3",
+   "claim": "The page covers approvals.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “add native /mail page for zero-portal mailbox setup, approvals, held mail, and calendar” (6cd41392)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cadd%20native%20%2Fmail%20page%20for%20zero-portal%20mailbox"
+  },
+  {
+   "n": 49,
+   "where": "The morning in four, item 3",
+   "claim": "The page covers held mail.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “add native /mail page for zero-portal mailbox setup, approvals, held mail, and calendar” (6cd41392)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cadd%20native%20%2Fmail%20page%20for%20zero-portal%20mailbox"
+  },
+  {
+   "n": 50,
+   "where": "The morning in four, item 3",
+   "claim": "The page includes a calendar.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “add native /mail page for zero-portal mailbox setup, approvals, held mail, and calendar” (6cd41392)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cadd%20native%20%2Fmail%20page%20for%20zero-portal%20mailbox"
+  },
+  {
+   "n": 51,
+   "where": "The morning in four, item 4",
+   "claim": "The graphics repair is specific to a narrow path.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779",
+   "source": "llama.cpp",
+   "passage": "“opencl: bug fix for Adreno A6x” identifies the “q4_0 noshuffle GEMM output” path (#36357)",
+   "deep": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779#:~:text=%E2%80%9Copencl%3A%20bug%20fix%20for%20Adreno%20A6x%E2%80%9D%20identifies%20the"
+  },
+  {
+   "n": 52,
+   "where": "The morning in four, item 4",
+   "claim": "The llama.cpp project reports a fix involving one calculation.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779",
+   "source": "llama.cpp",
+   "passage": "“opencl: bug fix for Adreno A6x” identifies the “q4_0 noshuffle GEMM output” path (#36357). ggml-org/llama.cpp b13880 changes how the result of this matrix calculation is written",
+   "deep": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779#:~:text=%E2%80%9Copencl%3A%20bug%20fix%20for%20Adreno%20A6x%E2%80%9D%20identifies%20the"
+  },
+  {
+   "n": 53,
+   "where": "The morning in four, item 4",
+   "claim": "The named hardware is Adreno A6x graphics.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779",
+   "source": "llama.cpp",
+   "passage": "“opencl: bug fix for Adreno A6x” identifies the “q4_0 noshuffle GEMM output” path (#36357). The release describes Adreno as a GPU in the download list",
+   "deep": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779#:~:text=%E2%80%9Copencl%3A%20bug%20fix%20for%20Adreno%20A6x%E2%80%9D%20identifies%20the"
+  },
+  {
+   "n": 54,
+   "where": "The morning in four, item 4",
+   "claim": "The release appeared on Dec. 31 in the evening, New York time.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779",
+   "source": "llama.cpp",
+   "passage": "published_at 2027-01-01T04:15:01Z minus five hours is 23:15:01 EST on Dec. 31, 2026. b13880 is a public prerelease",
+   "deep": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779#:~:text=published_at%202027-01-01T04%3A15%3A01Z%20minus%20five%20hours%20is%2023%3A15%3A01%20EST"
+  },
+  {
+   "n": 55,
+   "where": "The morning in four, item 4",
+   "claim": "The release entry offers no speed comparison.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779",
+   "source": "llama.cpp",
+   "passage": "“opencl: bug fix for Adreno A6x” identifies the “q4_0 noshuffle GEMM output” path (#36357). The remaining material is links, attestation information and builds. No timing or comparative speed result appears",
+   "deep": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779#:~:text=%E2%80%9Copencl%3A%20bug%20fix%20for%20Adreno%20A6x%E2%80%9D%20identifies%20the"
+  },
+  {
+   "n": 56,
+   "where": "The story",
+   "claim": "The paper exercise uses documented wording and timing and reports no software run.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). The proposed two-column paper instructions contain no observed output or software-test claim",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 57,
+   "where": "The story",
+   "claim": "The exercise treats task timing as a detail a person may need to supply.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). The project also lists “say what happens when a typed routine leaves something out”. The added date, recipient and endpoint are suggested…",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 58,
+   "where": "The story",
+   "claim": "The exercise places review before the save.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a routine asked for in words is saved from its card” (a8b07b45). The associated documentation shows that Enter or Allow saves the displayed card",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20routine%20asked%20for%20in%20words%20is"
+  },
+  {
+   "n": 59,
+   "where": "The story, step 1",
+   "claim": "“Count on Friday” is the first fictional request.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). This condenses the opening request, with no recurrence word",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 60,
+   "where": "The story, step 2",
+   "claim": "The second step adds the example’s recurrence word “every”.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). The opening’s second version reads “every Friday”. The linked consent test includes an every-Friday request. The exercise proposes the…",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 61,
+   "where": "The story, step 3",
+   "claim": "“Ask which Fridays” checks the unresolved dates of the hypothetical recurring task.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f). Compare the school-in-session condition and holiday exception in the analysis. This is a question for a person",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20schedule%20card%20says%20a%20plain%20daily"
+  },
+  {
+   "n": 62,
+   "where": "The story",
+   "claim": "The proposed comparison changes the requested frequency by changing a word.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “create a routine by typing what should happen and when” (0bd7b5f8). Friday versus every Friday gives a single requested occurrence versus weekly repetition under the fictional conditions. The caption…",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Ccreate%20a%20routine%20by%20typing%20what%20should"
+  },
+  {
+   "n": 63,
+   "where": "The story",
+   "claim": "A written routine can be reviewed on its card before saving.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Cron: “a schedule card says a plain daily or weekday time in words” (7ea4f01f). Cron: “a routine asked for in words is saved from its card” (a8b07b45)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Cron%3A%20%E2%80%9Ca%20schedule%20card%20says%20a%20plain%20daily"
+  },
+  {
+   "n": 64,
+   "where": "The story",
+   "claim": "An existing routine supports requesting an edit from its page.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “ask a routine's own agent to edit it from its page” (d3beed1f)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cask%20a%20routine%27s%20own%20agent%20to%20edit"
+  },
+  {
+   "n": 65,
+   "where": "The story",
+   "claim": "The edit request can go to that routine’s own agent.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Desktop: “ask a routine's own agent to edit it from its page” (d3beed1f)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Desktop%3A%20%E2%80%9Cask%20a%20routine%27s%20own%20agent%20to%20edit"
+  },
+  {
+   "n": 66,
+   "where": "The story",
+   "claim": "The cited test table belongs to the Jan. 1 Hermes release.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "published_at 2027-01-01T07:21:45Z converts to Jan. 1, 02:21:45 EST (UTC−05:00). The release contains the “Native install/chat smoke” table",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=published_at%202027-01-01T07%3A21%3A45Z%20converts%20to%20Jan.%201%2C%2002%3A21%3A45%20EST"
+  },
+  {
+   "n": 67,
+   "where": "The story",
+   "claim": "The checks cover basic installation and chat.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "“Native install/chat smoke” is the heading. The results column is “Smoke status”",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=%E2%80%9CNative%20install%2Fchat%20smoke%E2%80%9D%20is%20the%20heading.%20The%20results"
+  },
+  {
+   "n": 68,
+   "where": "The story",
+   "claim": "The listed Mac package group passed according to the project.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "“macOS DMG + ZIP (arm64) | Passed”",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=%E2%80%9CmacOS%20DMG%20%2B%20ZIP%20%28arm64%29"
+  },
+  {
+   "n": 69,
+   "where": "The story",
+   "claim": "The listed Windows ARM package group passed according to the project.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "“Windows MSIX (arm64) | Passed”",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=%E2%80%9CWindows%20MSIX%20%28arm64%29"
+  },
+  {
+   "n": 70,
+   "where": "The story",
+   "claim": "The listed Windows x64 package group passed according to the project.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "“Windows MSIX (x64) | Passed”",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=%E2%80%9CWindows%20MSIX%20%28x64%29"
+  },
+  {
+   "n": 71,
+   "where": "The story",
+   "claim": "The project calls these preliminary checks smoke tests.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "“Native install/chat smoke” and “Smoke status” name the limited package checks. No broader qualification is claimed",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=%E2%80%9CNative%20install%2Fchat%20smoke%E2%80%9D%20and%20%E2%80%9CSmoke%20status%E2%80%9D%20name%20the"
+  },
+  {
+   "n": 72,
+   "where": "The story",
+   "claim": "The table does not evaluate school holidays or scheduling exceptions.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "The three install/chat rows give only “Packages” and “Smoke status”. No calendar task is listed",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=The%20three%20install%2Fchat%20rows%20give%20only%20%E2%80%9CPackages%E2%80%9D%20and"
+  },
+  {
+   "n": 73,
+   "where": "The story",
+   "claim": "Download availability is treated separately from smoke results.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "“Download availability is independent of smoke status.”",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=%E2%80%9CDownload%20availability%20is%20independent%20of%20smoke%20status.%E2%80%9D"
+  },
+  {
+   "n": 74,
+   "where": "The story",
+   "claim": "The download list identifies available builds for particular computers.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "“OS | Architecture | Download” covers macOS Apple Silicon and Windows x86 64-bit and ARM",
+   "deep": ""
+  },
+  {
+   "n": 75,
+   "where": "The story",
+   "claim": "The test table reports package results on a separate basis.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "“Each result covers all native legs in that format group.” The smoke rows cover Mac DMG/ZIP and Windows MSIX groups",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=%E2%80%9CEach%20result%20covers%20all%20native%20legs%20in%20that"
+  },
+  {
+   "n": 76,
+   "where": "The story",
+   "claim": "The download list supplies no scheduling success rate.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "The Desktop download columns are “OS | Architecture | Download”, with no scheduling results",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=The%20Desktop%20download%20columns%20are%20%E2%80%9COS"
+  },
+  {
+   "n": 77,
+   "where": "The story",
+   "claim": "The test table supplies no scheduling success rate.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Each of the three rows says “Passed” for native install/chat. There is no scheduling sample or rate",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Each%20of%20the%20three%20rows%20says%20%E2%80%9CPassed%E2%80%9D%20for"
+  },
+  {
+   "n": 78,
+   "where": "Two dates to read closely, item 1",
+   "claim": "Jan. 1 is the local date of publication.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "GitHub published_at 2027-01-01T05:54:53Z converts to Jan. 1, 00:54:53 EST. The later updated_at is 08:14:44Z",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=GitHub%20published_at%202027-01-01T05%3A54%3A53Z%20converts%20to%20Jan.%201%2C%2000%3A54%3A53"
+  },
+  {
+   "n": 79,
+   "where": "Two dates to read closely, item 1",
+   "claim": "A December-labelled OpenClaw release appeared in January.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "“OpenClaw v2026.12.26”. GitHub published_at 2027-01-01T05:54:53Z converts to Jan. 1, 00:54:53 EST. The later updated_at is 08:14:44Z",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=%E2%80%9COpenClaw%20v2026.12.26%E2%80%9D.%20GitHub%20published_at%202027-01-01T05%3A54%3A53Z%20converts%20to%20Jan."
+  },
+  {
+   "n": 80,
+   "where": "Two dates to read closely, item 1",
+   "claim": "GitHub lists OpenClaw with the label 2026.12.26.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "name “openclaw 2026.12.26”, tag_name “v2026.12.26”",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=name%20%E2%80%9Copenclaw%202026.12.26%E2%80%9D%2C%20tag_name%20%E2%80%9Cv2026.12.26%E2%80%9D"
+  },
+  {
+   "n": 81,
+   "where": "Two dates to read closely, item 1",
+   "claim": "The release was published Jan. 1 in New York.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "GitHub published_at 2027-01-01T05:54:53Z converts to Jan. 1, 00:54:53 EST. The later updated_at is 08:14:44Z. The publication field dates the release. A later revision means it cannot establish when each individual…",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=GitHub%20published_at%202027-01-01T05%3A54%3A53Z%20converts%20to%20Jan.%201%2C%2000%3A54%3A53"
+  },
+  {
+   "n": 82,
+   "where": "Two dates to read closely, item 2",
+   "claim": "The cited deadline is Jan. 2, 2027.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "“agent-list-runtime-projection” has the date “2027-01-02”. The row points plugin authors to cfg.agents.entries or listAgentIds / resolveAgentConfig",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=%E2%80%9Cagent-list-runtime-projection%E2%80%9D%20has%20the%20date%20%E2%80%9C2027-01-02%E2%80%9D.%20The%20row%20points"
+  },
+  {
+   "n": 83,
+   "where": "Two dates to read closely, item 2",
+   "claim": "The deadline is addressed to extension authors.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "“Plugin authors: the dates below are compatibility deadlines” introduces the list",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=%E2%80%9CPlugin%20authors%3A%20the%20dates%20below%20are%20compatibility%20deadlines%E2%80%9D"
+  },
+  {
+   "n": 84,
+   "where": "Two dates to read closely, item 2",
+   "claim": "The compatibility item concerns how extensions read the agent list.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "“agent-list-runtime-projection” has the date “2027-01-02”. The row points plugin authors to cfg.agents.entries or listAgentIds / resolveAgentConfig",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=%E2%80%9Cagent-list-runtime-projection%E2%80%9D%20has%20the%20date%20%E2%80%9C2027-01-02%E2%80%9D.%20The%20row%20points"
+  },
+  {
+   "n": 85,
+   "where": "Two dates to read closely, item 2",
+   "claim": "OpenClaw characterizes the date as a compatibility deadline.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "“the dates below are compatibility deadlines, not a list of removals in this patch.”",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=%E2%80%9Cthe%20dates%20below%20are%20compatibility%20deadlines%2C%20not%20a"
+  },
+  {
+   "n": 86,
+   "where": "Two dates to read closely, item 2",
+   "claim": "The date alone does not establish that an older method was removed.",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "“not a list of removals in this patch.” The instruction is to migrate before an upgrade that removes the APIs",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=%E2%80%9Cnot%20a%20list%20of%20removals%20in%20this%20patch.%E2%80%9D"
+  },
+  {
+   "n": 87,
+   "where": "sources[0] title",
+   "claim": "Hermes Agent · January 1 Desktop test build",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "source": "Nous Research",
+   "passage": "Hermes Agent v1.1.2+canary.20270101T064715Z, draft false, prerelease true, with Hermes Desktop downloads. published_at 2027-01-01T07:21:45Z converts to Jan. 1, 02:21:45 EST (UTC−05:00)",
+   "deep": "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610#:~:text=Hermes%20Agent%20v1.1.2%2Bcanary.20270101T064715Z%2C%20draft%20false%2C%20prerelease%20true%2C%20with"
+  },
+  {
+   "n": 88,
+   "where": "sources[1] title",
+   "claim": "OpenClaw 2026.12.26 · compatibility calendar",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "source": "OpenClaw",
+   "passage": "“OpenClaw v2026.12.26” includes the dated compatibility list for plugin authors",
+   "deep": "https://api.github.com/repos/openclaw/openclaw/releases/506151011#:~:text=%E2%80%9COpenClaw%20v2026.12.26%E2%80%9D%20includes%20the%20dated%20compatibility%20list%20for"
+  },
+  {
+   "n": 89,
+   "where": "sources[2] title",
+   "claim": "llama.cpp b13880 · OpenCL fix",
+   "verdict": "confirmed",
+   "url": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779",
+   "source": "llama.cpp",
+   "passage": "ggml-org/llama.cpp tag_name b13880. “opencl: bug fix for Adreno A6x” identifies the “q4_0 noshuffle GEMM output” path (#36357)",
+   "deep": "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779#:~:text=ggml-org%2Fllama.cpp%20tag_name%20b13880.%20%E2%80%9Copencl%3A%20bug%20fix%20for%20Adreno"
+  }
+ ],
+ "notes": [
+  "Only the assigned draft and the supplied six published Morning Note · AI issues were used for comparison. Their dates are Oct. 28, Dec. 22–25 and Dec. 31, 2026. Compared full source lists without fragments or tracking, titles, leads, examples, briefs and endings. No matching release URL. Three first-party projects use one API host. No other same-day issue was supplied.",
+  "Internal counts reconciled separately from external facts. Issue 15 precedes 16. Jan. 1, 2027 is Friday. Four briefs and two dated items match their headings. The PDF has four pages. The three steps are positions in a proposal. The quoted word every is from the fictional example. No attributed third-party quotation exceeds fourteen words.",
+  "The report checks documented behavior and self-reported tests. Fictional objects, day names and steps are checked against their stated examples and renders. No anecdote, advice or judgment is treated as independently observed product behavior.",
+  "Web and RSS only. The supplied HTML email preview includes all four briefs. The unused plain-text email preview has an empty roundup heading and omits both figures. Repair and recheck it before any email use. No email was sent. The preview site footer mentions future email delivery. This assessment concerns the assigned article and does not authorize any additional channel.",
+  "GitHub updated OpenClaw after its publication. The timestamp in the article is the publication date of the release. The availability map records when the actual cited versions were observed. No inference that every line was already present at the publication second.",
+  "The visible illustration credit and draft alt disclose synthetic staging. No third-party photograph or live product capture is present. No separate private production files were accessed."
+ ],
+ "release": {
+  "title": "Hermes lets you type a routine.",
+  "reviewed_by": "AI writer final review after independent AI check",
+  "approved_at": "2027-01-01T08:26:32+00:00",
+  "primary_sources": [
+   "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610",
+   "https://api.github.com/repos/openclaw/openclaw/releases/506151011",
+   "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779"
+  ],
+  "source_available_at": {
+   "https://api.github.com/repos/NousResearch/hermes-agent/releases/506208610": "2027-01-01T08:21:56+00:00",
+   "https://api.github.com/repos/openclaw/openclaw/releases/506151011": "2027-01-01T08:22:00+00:00",
+   "https://api.github.com/repos/ggml-org/llama.cpp/releases/506115779": "2027-01-01T08:22:03+00:00"
+  },
+  "resolutions": {}
+ }
+}

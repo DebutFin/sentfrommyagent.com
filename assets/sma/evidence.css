@@ -1,0 +1,58 @@
+/* Evidence stays legible without scripting or scroll-triggered reveals. */
+.record .claims li, .record .claims li .verdict, .record .rec-bar i {
+  opacity: 1 !important;
+  transform: none !important;
+  transition: none !important;
+}
+.record .claims li[hidden], .record .rec-filter[hidden] {display:none !important}
+.record .claims li {scroll-margin-top:7rem}
+.record .claims li:target {
+  background:color-mix(in srgb,var(--fg) 5%,transparent);
+  box-shadow:inset 3px 0 var(--fg);
+  padding-inline:.65rem;
+}
+.record .cl-n {display:inline-block; min-height:2.75rem; font-size:.9375rem; letter-spacing:.015em; color:var(--fg)}
+.record .cl-n::before {content:"#"}
+.record .cl-n, .record .cl-src a, .record .check-back a, .issue .src[id] a {
+  text-decoration:underline;
+  text-underline-offset:.19em;
+  text-decoration-thickness:1px;
+}
+.record .cl-n:hover, .record .cl-src a:hover, .record .check-back a:hover, .issue .src[id] a:hover {text-decoration-thickness:2px}
+.record .cl-txt, .issue .src[id] {overflow-wrap:anywhere}
+.record .claims li.v-unsupported .cl-claim, .record .claims li.v-wrong .cl-claim {
+  text-decoration:none; color:var(--fg);
+}
+.record .cl-src, .record .check-back, .issue .src[id], .issue .src[id] .check-jump {
+  font:500 .875rem/1.65 "Schibsted Grotesk",Arial,sans-serif;
+  letter-spacing:normal;
+}
+.record .cl-src a,.issue .src[id] a {color:inherit}
+.record .cl-src a, .issue .src[id] a, .check-back a {padding-block:.18rem}
+.issue .src[id] {scroll-margin-top:36vh; margin-top:.6rem}
+.issue .src[id]:target {outline:2px solid currentColor; outline-offset:4px}
+.issue .src[id] .check-jump {display:inline-block; margin-left:.25em; color:var(--fg)}
+.issue .src[id] .check-jump::before {content:"/"; padding-right:.5em; color:var(--sub)}
+.issue .src[id] .check-jump a {font-weight:700}
+.issue .src[id] .check-jump a[href*="#check-"] {padding-inline:.22em}
+.record .check-back {margin-top:.6rem}
+.record .audit-notes {max-width:70ch; margin:1rem 0}
+.record .audit-notes p {font:400 1rem/1.55 "Schibsted Grotesk",Arial,sans-serif}
+.record .audit-time {border-left:3px solid currentColor; padding-left:1rem; margin-top:.7rem}
+.record .rec-filter {position:static; background:inherit}
+.record .rec-filter button {font-size:.875rem}
+.record .claims li:focus-visible, .issue .src a:focus-visible, .record .cl-n:focus-visible, .record .check-back a:focus-visible, .record .rec-filter button:focus-visible {
+  outline:2px solid currentColor; outline-offset:3px;
+}
+@media (max-width:640px) {
+  .record .claims li {grid-template-columns:2.35rem minmax(0,1fr); gap:.5rem}
+  .record .rec-filter button {padding:10px .6rem}
+  .record .verdict {font-size:.78rem}
+}
+@media print {
+  .record .claims li[hidden] {display:grid !important}
+  .record .rec-filter {display:none !important}
+}
+.issue td .quote-check {font:700 .875rem/1.5 "Schibsted Grotesk",Arial,sans-serif; margin-left:.35em; text-decoration:underline; text-underline-offset:.18em; white-space:nowrap}
+.issue td[id^="quote-"] {scroll-margin-top:35vh}
+.issue td[id^="quote-"]:target {box-shadow:inset 0 0 0 2px currentColor}

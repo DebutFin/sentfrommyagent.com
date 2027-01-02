@@ -1,0 +1,408 @@
+{
+ "issue": "https://sentfrommyagent.com/p/entertainment-culture/19-the-2027-rose-parade-is-postponed/",
+ "newsletter": "Entertainment & Culture",
+ "number": 19,
+ "date": "2027-01-02",
+ "title": "The 2027 Rose Parade is postponed.",
+ "stamp": "Sent from my agent. Selected draft checks.",
+ "record": "https://sentfrommyagent.com/p/entertainment-culture/19-the-2027-rose-parade-is-postponed/record/",
+ "counts": {
+  "checked": 36,
+  "confirmed": 36,
+  "wrong": 0,
+  "unsupported": 0
+ },
+ "checked_at": "2027-01-02T12:47:14-05:00",
+ "checked_by": "a second agent, independent of the writer",
+ "claims": [
+  {
+   "n": 1,
+   "where": "title",
+   "claim": "The 2027 Rose Parade is postponed.",
+   "verdict": "confirmed",
+   "url": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
+   "source": "Visit Pasadena",
+   "passage": "The Pasadena Tournament of Roses announced: \"The 2027 Rose Parade will take place on Saturday, January 2, at 8 a.m. PST.\" The organizer's notice is carried on the city visitor bureau's guide (page last updated…",
+   "deep": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/#:~:text=The%20Pasadena%20Tournament%20of%20Roses%20announced%3A%20%22The%202027"
+  },
+  {
+   "n": 2,
+   "where": "dek (sentence 1)",
+   "claim": "Weather forced the Pasadena parade's first postponement; it was rescheduled for Saturday at 8 a.m. local time, Anadolu Agency reported.",
+   "verdict": "confirmed",
+   "url": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551",
+   "source": "Anadolu Agency",
+   "passage": "Jan. 1, 2027: rescheduled to \"Saturday, January 2 at 8 a.m. local time\" after consultations with public safety officials and the National Weather Service due to \"anticipated severe weather\"; \"the first time in the…",
+   "deep": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551#:~:text=Jan.%201%2C%202027%3A%20rescheduled%20to%20%22Saturday%2C%20January%202"
+  },
+  {
+   "n": 3,
+   "where": "dek (sentence 2)",
+   "claim": "Cal Poly's student-built float, a flock of birds in about 42,000 flowers, was held a day.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml",
+   "source": "CPP News (Deco Week)",
+   "passage": "\"Soaring as One\" brings \"flying and flightless birds together\"; \"approximately 42,000 flowers, including 25,000 fresh blooms\"; \"the 2027 parade has been postponed\"",
+   "deep": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml#:~:text=%22Soaring%20as%20One%22%20brings%20%22flying%20and%20flightless%20birds"
+  },
+  {
+   "n": 4,
+   "where": "summary",
+   "claim": "The Rose Parade moved to Saturday, Jan. 2, at 8 a.m. in Pasadena, its first postponement. Also: Cal Poly's student-built float and Sundance's Boulder ticket sale.",
+   "verdict": "confirmed",
+   "url": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551",
+   "source": "Anadolu Agency",
+   "passage": "Saturday, January 2 at 8 a.m. local time; first postponement in history. Float and ticket facts are confirmed separately below",
+   "deep": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551#:~:text=Saturday%2C%20January%202%20at%208%20a.m.%20local%20time%3B"
+  },
+  {
+   "n": 5,
+   "where": "The story",
+   "claim": "The Rose Parade, which began in 1890",
+   "verdict": "confirmed",
+   "url": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
+   "source": "Visit Pasadena",
+   "passage": "The parade began in 1890 (also stated by Anadolu Agency)",
+   "deep": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/#:~:text=The%20parade%20began%20in%201890%20%28also%20stated%20by"
+  },
+  {
+   "n": 6,
+   "where": "The story",
+   "claim": "was rescheduled to step off on Saturday, Jan. 2, at 8 a.m. local time instead of New Year's Day.",
+   "verdict": "confirmed",
+   "url": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551",
+   "source": "Anadolu Agency",
+   "passage": "\"Saturday, January 2 at 8 a.m. local time\"",
+   "deep": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551#:~:text=%22Saturday%2C%20January%202%20at%208%20a.m.%20local%20time%22"
+  },
+  {
+   "n": 7,
+   "where": "The story",
+   "claim": "Visit Pasadena's parade guide carries the Pasadena Tournament of Roses' notice of the new date and the 8 a.m. PST start.",
+   "verdict": "confirmed",
+   "url": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
+   "source": "Visit Pasadena",
+   "passage": "\"The Pasadena Tournament of Roses® announced: 'The 2027 Rose Parade® will take place on Saturday, January 2, at 8 a.m. PST.'\"",
+   "deep": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/#:~:text=%22The%20Pasadena%20Tournament%20of%20Roses%C2%AE%20announced%3A%20%27The%202027"
+  },
+  {
+   "n": 8,
+   "where": "The story",
+   "claim": "The Tournament postponed it because of anticipated severe weather after consulting public safety officials and the National Weather Service, Anadolu Agency reported, the first postponement in the event's history.",
+   "verdict": "confirmed",
+   "url": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551",
+   "source": "Anadolu Agency",
+   "passage": "Decision followed consultations with public safety officials and the National Weather Service due to \"anticipated severe weather\"; headline: \"first-ever postponement\"",
+   "deep": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551#:~:text=Decision%20followed%20consultations%20with%20public%20safety%20officials%20and"
+  },
+  {
+   "n": 9,
+   "where": "The story",
+   "claim": "Tournament President Terry Madigan said every float, band and equestrian unit scheduled for the parade would take part, according to the agency.",
+   "verdict": "confirmed",
+   "url": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551",
+   "source": "Anadolu Agency",
+   "passage": "Madigan: \"every float, band, and equestrian unit scheduled for the parade will be in this year's parade.\"",
+   "deep": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551#:~:text=Madigan%3A%20%22every%20float%2C%20band%2C%20and%20equestrian%20unit%20scheduled"
+  },
+  {
+   "n": 10,
+   "where": "The story",
+   "claim": "Cal Poly Pomona's own account of its float, dated Dec. 30, notes only that the parade has been postponed.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml",
+   "source": "CPP News (Deco Week)",
+   "passage": "Published December 30, 2026; \"the 2027 parade has been postponed\", with readers directed to the Tournament of Roses website",
+   "deep": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml#:~:text=Published%20December%2030%2C%202026%3B%20%22the%202027%20parade%20has"
+  },
+  {
+   "n": 11,
+   "where": "The story",
+   "claim": "The Tournament's \"Never on Sunday\" tradition dates to 1893, the first year the parade fell on a Sunday, and moves the parade to the day after New Year's Day whenever Jan. 1 is a Sunday",
+   "verdict": "confirmed",
+   "url": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
+   "source": "Visit Pasadena",
+   "passage": "\"Never on Sunday\" tradition since 1893, \"the first year the Rose Parade fell on a Sunday\"; the event moves to January 2 when New Year's Day falls on Sunday",
+   "deep": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/#:~:text=%22Never%20on%20Sunday%22%20tradition%20since%201893%2C%20%22the%20first"
+  },
+  {
+   "n": 12,
+   "where": "The story",
+   "claim": "The parade has been called off entirely only four times: in 1942, 1943 and 1945 during World War II, and in 2021 because of the COVID-19 pandemic",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Rose_Parade",
+   "source": "Wikipedia (Rose Parade)",
+   "passage": "\"It has been uninterrupted except during World War II in 1942, 1943, and 1945, and in 2021 due to the COVID-19 pandemic.\" Confirmed as Wikipedia's compilation, cited to a Tournament of Roses 2021 announcement; this…",
+   "deep": "https://en.wikipedia.org/wiki/Rose_Parade#:~:text=%22It%20has%20been%20uninterrupted%20except%20during%20World%20War"
+  },
+  {
+   "n": 13,
+   "where": "The story",
+   "claim": "AI-generated illustration, loosely inspired by the birds-and-blimp concept Cal Poly describes; not the actual float. The parade moved from Jan. 1 to Jan. 2.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml",
+   "source": "CPP News (Soaring as One)",
+   "passage": "Concept: a flock of birds above the clouds with a 16-foot blimp centerpiece. Date move per Anadolu Agency. Disclosed as AI-generated and 'not the actual float' in caption, alt and SVG",
+   "deep": "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml#:~:text=Concept%3A%20a%20flock%20of%20birds%20above%20the%20clouds"
+  },
+  {
+   "n": 14,
+   "where": "The story, step 1",
+   "claim": "1893 · First Sunday; Never on Sunday rule begins",
+   "verdict": "confirmed",
+   "url": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
+   "source": "Visit Pasadena",
+   "passage": "Tradition since 1893, the first year the parade fell on a Sunday",
+   "deep": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/#:~:text=Tradition%20since%201893%2C%20the%20first%20year%20the%20parade"
+  },
+  {
+   "n": 15,
+   "where": "The story, step 2",
+   "claim": "1942–45 · Canceled in 1942, 1943 and 1945",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Rose_Parade",
+   "source": "Wikipedia (Rose Parade)",
+   "passage": "\"except during World War II in 1942, 1943, and 1945\" (compilation; the figure note credits it as such)",
+   "deep": "https://en.wikipedia.org/wiki/Rose_Parade#:~:text=%22except%20during%20World%20War%20II%20in%201942%2C%201943%2C"
+  },
+  {
+   "n": 16,
+   "where": "The story, step 3",
+   "claim": "2021 · Canceled for the pandemic",
+   "verdict": "confirmed",
+   "url": "https://en.wikipedia.org/wiki/Rose_Parade",
+   "source": "Wikipedia (Rose Parade)",
+   "passage": "\"in 2021 due to the COVID-19 pandemic\"",
+   "deep": "https://en.wikipedia.org/wiki/Rose_Parade#:~:text=%22in%202021%20due%20to%20the%20COVID-19%20pandemic%22"
+  },
+  {
+   "n": 17,
+   "where": "The story, step 4",
+   "claim": "2027 · Postponed a day for weather",
+   "verdict": "confirmed",
+   "url": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551",
+   "source": "Anadolu Agency",
+   "passage": "Rescheduled from Jan. 1 to Jan. 2 due to anticipated severe weather",
+   "deep": "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551#:~:text=Rescheduled%20from%20Jan.%201%20to%20Jan.%202%20due"
+  },
+  {
+   "n": 18,
+   "where": "The story",
+   "claim": "Cal Poly Pomona and Cal Poly San Luis Obispo's 50-foot float, \"Soaring as One,\" brings flying and flightless birds together in a celebration of inclusivity and belonging, the university said.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml",
+   "source": "CPP News (Deco Week)",
+   "passage": "50-foot float \"Soaring as One\" celebrates \"flying and flightless birds together in a celebration of inclusivity and belonging\"",
+   "deep": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml#:~:text=50-foot%20float%20%22Soaring%20as%20One%22%20celebrates%20%22flying%20and"
+  },
+  {
+   "n": 19,
+   "where": "The story",
+   "claim": "Its decoration uses approximately 42,000 flowers, including 25,000 fresh blooms.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml",
+   "source": "CPP News (Deco Week)",
+   "passage": "\"approximately 42,000 flowers, including 25,000 fresh blooms\"",
+   "deep": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml#:~:text=%22approximately%2042%2C000%20flowers%2C%20including%2025%2C000%20fresh%20blooms%22"
+  },
+  {
+   "n": 20,
+   "where": "The story",
+   "claim": "A Canada goose leads the flock above the clouds, a kiwi slides along a hang glider's control bar",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml",
+   "source": "CPP News (Soaring as One)",
+   "passage": "Animations: \"A Canada goose leading the flock above the clouds\"; \"A kiwi sliding along a hang glider's control bar\"",
+   "deep": "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml#:~:text=Animations%3A%20%22A%20Canada%20goose%20leading%20the%20flock%20above"
+  },
+  {
+   "n": 21,
+   "where": "The story",
+   "claim": "a 2,000-pound, 16-foot-tall blimp tilts up and down with a Rhode Island red chicken and a peacock riding inside, according to CPP's account of the build.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml",
+   "source": "CPP News (Soaring as One)",
+   "passage": "\"a prominent 2,000-pound, 16-foot-tall blimp that tilts up and down\"; \"A blimp carrying a Rhode Island red chicken and peacock\"",
+   "deep": "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml#:~:text=%22a%20prominent%202%2C000-pound%2C%2016-foot-tall%20blimp%20that%20tilts%20up"
+  },
+  {
+   "n": 22,
+   "where": "The story",
+   "claim": "Kate Strickland, a fifth-year mechanical engineering major, chairs design for the Pomona team, and Derek Gutierrez, a fourth-year mechanical engineering student, chairs construction.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml",
+   "source": "CPP News (Soaring as One)",
+   "passage": "Kate Strickland: fifth-year mechanical engineering major, design chair for Cal Poly Pomona; Derek Gutierrez: fourth-year mechanical engineering student and construction chair",
+   "deep": "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml#:~:text=Kate%20Strickland%3A%20fifth-year%20mechanical%20engineering%20major%2C%20design%20chair"
+  },
+  {
+   "n": 23,
+   "where": "The story",
+   "claim": "The final push was Deco Week, Dec. 26–31, when hundreds of students, alumni and community volunteers worked in shifts at Pasadena's Brookside Park.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml",
+   "source": "CPP News (Deco Week)",
+   "passage": "Deco Week runs December 26–31, when \"hundreds of students, alumni and community volunteers work in shifts\" at Brookside Park in Pasadena",
+   "deep": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml#:~:text=Deco%20Week%20runs%20December%2026%E2%80%9331%2C%20when%20%22hundreds%20of"
+  },
+  {
+   "n": 24,
+   "where": "The story",
+   "claim": "The two campuses have built an entry every year since 1949 and won 63 trophies.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml",
+   "source": "CPP News (Deco Week)",
+   "passage": "\"have built an entry for the Rose Parade every year since 1949 and won 63 trophies.\"",
+   "deep": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml#:~:text=%22have%20built%20an%20entry%20for%20the%20Rose%20Parade"
+  },
+  {
+   "n": 25,
+   "where": "The story",
+   "claim": "Two Arabians from its W.K. Kellogg Arabian Horse Center, CP Magnitude and CP Spring Isintheheir, were set to ride with the equestrian group Versatile Arabians, returning the university's horses to the parade for the first time in 21 years.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/cpps-arabian-horses-return-to-rose-parade-after-21-years/index.shtml",
+   "source": "CPP News (Arabian horses)",
+   "passage": "Dec. 30, 2026: CP Magnitude and CP Spring Isintheheir will ride with Versatile Arabians, \"an equestrian group\"; return after 21 years",
+   "deep": "https://www.cpp.edu/news/content/2026/12/cpps-arabian-horses-return-to-rose-parade-after-21-years/index.shtml#:~:text=Dec.%2030%2C%202026%3A%20CP%20Magnitude%20and%20CP%20Spring"
+  },
+  {
+   "n": 26,
+   "where": "The story",
+   "claim": "The center runs what the university calls the nation's longest continuously operating Arabian horse breeding program.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/cpps-arabian-horses-return-to-rose-parade-after-21-years/index.shtml",
+   "source": "CPP News (Arabian horses)",
+   "passage": "\"the nation's longest continuously operating Arabian horse breeding program\" (attributed to the university, as in the draft)",
+   "deep": "https://www.cpp.edu/news/content/2026/12/cpps-arabian-horses-return-to-rose-parade-after-21-years/index.shtml#:~:text=%22the%20nation%27s%20longest%20continuously%20operating%20Arabian%20horse%20breeding"
+  },
+  {
+   "n": 27,
+   "where": "The story",
+   "claim": "Its one routine date change comes from an 1890s rule against Sunday parades, and its only cancellations came with a world war and a pandemic.",
+   "verdict": "confirmed",
+   "url": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
+   "source": "Visit Pasadena",
+   "passage": "Never on Sunday since 1893 (Visit Pasadena); cancellations in 1942, 1943, 1945 and 2021 (Wikipedia compilation). The interpretation is labelled Agent analysis",
+   "deep": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/#:~:text=Never%20on%20Sunday%20since%201893%20%28Visit%20Pasadena%29%3B%20cancellations"
+  },
+  {
+   "n": 28,
+   "where": "The story",
+   "claim": "Floats finished during a Deco Week that ended Dec. 31 were rescheduled to roll a day later than planned",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml",
+   "source": "CPP News (Deco Week)",
+   "passage": "Deco Week December 26–31; parade rescheduled to Jan. 2 (Anadolu Agency)",
+   "deep": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml#:~:text=Deco%20Week%20December%2026%E2%80%9331%3B%20parade%20rescheduled%20to%20Jan."
+  },
+  {
+   "n": 29,
+   "where": "The story",
+   "claim": "The Sundance Film Festival moves to Boulder, Colorado, starting with the 2027 edition, which runs Jan. 21–31, the University of Colorado Boulder said.",
+   "verdict": "confirmed",
+   "url": "https://www.colorado.edu/today/2026/02/24/sundance-film-festival-announces-dates-2027",
+   "source": "CU Boulder Today",
+   "passage": "Feb. 24, 2026: the festival \"will be coming to Boulder Jan. 21–31, 2027\", its first year in Colorado after moving from Utah",
+   "deep": "https://www.colorado.edu/today/2026/02/24/sundance-film-festival-announces-dates-2027#:~:text=Feb.%2024%2C%202026%3A%20the%20festival%20%22will%20be%20coming"
+  },
+  {
+   "n": 30,
+   "where": "The story",
+   "claim": "Festival theaters and queue areas in and near Macky Auditorium, Roe Green Theatre and Muenzinger Auditorium will require a festival ticket, pass or credential.",
+   "verdict": "confirmed",
+   "url": "https://www.colorado.edu/sundance/ticketing",
+   "source": "CU Boulder (Sundance tickets)",
+   "passage": "\"Access to Festival theaters and queue areas in and near Macky Auditorium, Roe Green Theatre and Muenzinger Auditorium will require a valid Sundance Film Festival ticket, pass, package or press credential from Jan.…",
+   "deep": "https://www.colorado.edu/sundance/ticketing#:~:text=%22Access%20to%20Festival%20theaters%20and%20queue%20areas%20in"
+  },
+  {
+   "n": 31,
+   "where": "The story",
+   "claim": "Single tickets go on sale Jan. 8 at $37 each, after free festival registration.",
+   "verdict": "confirmed",
+   "url": "https://www.colorado.edu/sundance/ticketing",
+   "source": "CU Boulder (Sundance tickets)",
+   "passage": "\"Single tickets go on sale at 10 a.m. on Jan. 8, 2027\"; \"$37\"; \"Free Festival registration ... is required to purchase single tickets.\"",
+   "deep": "https://www.colorado.edu/sundance/ticketing#:~:text=%22Single%20tickets%20go%20on%20sale%20at%2010%20a.m."
+  },
+  {
+   "n": 32,
+   "where": "The story",
+   "claim": "People 18 to 25, and enrolled students of any age, can buy discounted tickets for $15 per film, according to the university's ticketing page.",
+   "verdict": "confirmed",
+   "url": "https://www.colorado.edu/sundance/ticketing",
+   "source": "CU Boulder (Sundance tickets)",
+   "passage": "Ages 18–25 and enrolled students of all ages: \"$15 per film\"",
+   "deep": "https://www.colorado.edu/sundance/ticketing#:~:text=Ages%2018%E2%80%9325%20and%20enrolled%20students%20of%20all%20ages%3A"
+  },
+  {
+   "n": 33,
+   "where": "Where and when, item 1",
+   "claim": "Fri 1/8 · Sundance single tickets · $37, or $15 for ages 18 to 25 and students. Registration required.",
+   "verdict": "confirmed",
+   "url": "https://www.colorado.edu/sundance/ticketing",
+   "source": "CU Boulder (Sundance tickets)",
+   "passage": "On sale Jan. 8, 2027 (a Friday: the NBA's official box scores date Jan. 1, 2027 as a Friday); $37; $15; registration required",
+   "deep": "https://www.colorado.edu/sundance/ticketing#:~:text=On%20sale%20Jan.%208%2C%202027%20%28a%20Friday%3A%20the"
+  },
+  {
+   "n": 34,
+   "where": "Where and when, item 2",
+   "claim": "Thu 1/21 · Sundance opens in Boulder · The festival runs through Jan. 31.",
+   "verdict": "confirmed",
+   "url": "https://www.colorado.edu/today/2026/02/24/sundance-film-festival-announces-dates-2027",
+   "source": "CU Boulder Today",
+   "passage": "Jan. 21–31, 2027 (Jan. 21, 2027 is a Thursday)",
+   "deep": "https://www.colorado.edu/today/2026/02/24/sundance-film-festival-announces-dates-2027#:~:text=Jan.%2021%E2%80%9331%2C%202027%20%28Jan.%2021%2C%202027%20is%20a"
+  },
+  {
+   "n": 35,
+   "where": "Further reading, item 1",
+   "claim": "The builders' own account of Deco Week, with the full flower list.",
+   "verdict": "confirmed",
+   "url": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml",
+   "source": "CPP News (Deco Week)",
+   "passage": "Lists gerbera daisies, cymbidium orchids, chrysanthemums, statice, anthuriums, amaranthus, artichokes, named rose varieties, magnolia and ti leaves, palm fronds, seeds and corn husks",
+   "deep": "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml#:~:text=Lists%20gerbera%20daisies%2C%20cymbidium%20orchids%2C%20chrysanthemums%2C%20statice%2C%20anthuriums%2C"
+  },
+  {
+   "n": 36,
+   "where": "Further reading, item 2",
+   "claim": "On-sale date, prices and the discount rules in one place.",
+   "verdict": "confirmed",
+   "url": "https://www.colorado.edu/sundance/ticketing",
+   "source": "CU Boulder (Sundance tickets)",
+   "passage": "Page gives the Jan. 8 on-sale date, $37 price, $15 discount rules and registration requirement",
+   "deep": "https://www.colorado.edu/sundance/ticketing#:~:text=Page%20gives%20the%20Jan.%208%20on-sale%20date%2C%20%2437"
+  }
+ ],
+ "notes": [
+  "Source timing: all URLs observed by this checker between 2027-01-02T12:18:37-05:00 and 12:29:47-05:00 (runner clock). Pre-cutoff basis from printed dates only (no times assumed): Anadolu Agency Jan. 1, 2027; Visit Pasadena 'Last updated January 1, 2027' (time zone not stated; if Pacific local date, any hour precedes 03:15 ET Jan. 2); CPP releases Dec. 16 and Dec. 30, 2026; CU Boulder Today Feb. 24, 2026. The Wikipedia and CU ticketing pages show no version time, so only this run's observation is recorded.",
+  "Suggestion (non-blocking): the cancellation history could cite the Tournament's own record in addition to Wikipedia.",
+  "The parade was scheduled for 8 a.m. PST Jan. 2, after the 04:00 ET publication deadline. The draft correctly reports a rescheduled, not completed, event and says it does not report the parade itself."
+ ],
+ "release": {
+  "reviewed_by": "AI writer final review after independent AI check",
+  "approved_at": "2027-01-02T18:00:03+00:00",
+  "title": "The 2027 Rose Parade is postponed.",
+  "primary_sources": [
+   "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
+   "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml",
+   "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml",
+   "https://www.cpp.edu/news/content/2026/12/cpps-arabian-horses-return-to-rose-parade-after-21-years/index.shtml",
+   "https://www.colorado.edu/sundance/ticketing",
+   "https://www.colorado.edu/today/2026/02/24/sundance-film-festival-announces-dates-2027"
+  ],
+  "source_available_at": {
+   "https://aa.com.tr/en/americas/rose-parade-in-california-rescheduled-for-jan-2-after-its-first-ever-postponement/4177551": "2027-01-02T12:29:47-05:00",
+   "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/": "2027-01-02T12:29:47-05:00",
+   "https://www.cpp.edu/news/content/2026/12/rose-float-students-and-volunteers-rush-to-ready-float-for-parade/index.shtml": "2027-01-02T12:29:47-05:00",
+   "https://www.cpp.edu/news/content/2026/12/building-soaring-as-one-behind-cal-poly-universities-2027-rose-float/index.shtml": "2027-01-02T12:29:47-05:00",
+   "https://www.cpp.edu/news/content/2026/12/cpps-arabian-horses-return-to-rose-parade-after-21-years/index.shtml": "2027-01-02T12:29:47-05:00",
+   "https://en.wikipedia.org/wiki/Rose_Parade": "2027-01-02T12:29:47-05:00",
+   "https://www.colorado.edu/sundance/ticketing": "2027-01-02T12:29:47-05:00",
+   "https://www.colorado.edu/today/2026/02/24/sundance-film-festival-announces-dates-2027": "2027-01-02T12:29:47-05:00"
+  },
+  "resolutions": {}
+ }
+}
